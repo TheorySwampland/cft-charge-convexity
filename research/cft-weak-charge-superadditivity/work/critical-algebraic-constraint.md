@@ -123,7 +123,7 @@ and the two cross-channel parameters \(g_{\rm diff}=2\), \(g_{\rm sum}=3\). Its 
 
 The inverse construction fixes an algebraic matrix \(\widehat K=4\pi K\). Its physical \(K\) therefore contains the required inverse \(\pi\), and, when invertible, its canonical quartic coupling is \(G=-2\pi\widehat K^{-1}\). This permits a stationary planar branch and a positive matched coefficient, but it cannot coincide with an isolated algebraic zero of the same rational leading RG system. The obstruction is already visible from the nonzero signed trace and does not require rescanning its beta functions.
 
-This leaves the example's main inference intact: stationary planar matching alone does not enforce a nonpositive coefficient. A complete fixed-point construction must add information beyond that stationarity. A parity-protected or otherwise null-trace completion is a plausible way to avoid the particular obstruction proved here, but no such admissible CFT is supplied by this note.
+This leaves the example's main inference intact: stationary planar matching alone does not enforce a nonpositive coefficient. A complete fixed-point construction must add information beyond that stationarity. The later [parity-doubled charged flip](critical-flip.md) gives a protected null-trace planar repair, and [nearby algebraic couplings](critical-flip-moduli.md) also have positive local matching. This avoids the particular signed-trace obstruction proved here. Their beta functions remain nonzero, so no admissible CFT follows.
 
 ## Scope
 

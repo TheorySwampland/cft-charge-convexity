@@ -230,7 +230,7 @@ This is the same tree-level mechanism for several massive chirals. It requires a
 
 On a unit-speed Reeb helix every weight-one holomorphic $A$ obeys $\mathcal C A=0$, so this tree interaction vanishes. It therefore does not create a common BPS reference-energy shift that could reverse (7) upon ordinary vacuum subtraction. Heavy-multiplet anomaly matching and loop Casimir terms are separate contributions and have not been computed here.
 
-The consequence for [the Paneitz obstruction](kahler-matching-paneitz.md) is precise: an allowed positive Paneitz contribution need not occur alone in healthy matching. This concrete heavy-chiral exchange fixes additional superconformal coefficients that turn its full tree contribution nonpositive. Whether loop matching or a different UV mechanism can generate a positive total constant remains open.
+The consequence for [the Paneitz obstruction](kahler-matching-paneitz.md) is precise: an allowed positive Paneitz contribution need not occur alone in healthy matching. This concrete heavy-chiral exchange fixes additional superconformal coefficients that turn its full tree contribution nonpositive. The subsequent [heavy-pair loop](kahler-loop-determinant.md) also has a nonpositive complete finite threshold for a globally regular scalar holomorphic mass, after metric matching and vacuum subtraction. More general mass bundles, matrices, and a full conformal UV realization remain open.
 
 ## Reproduction
 
