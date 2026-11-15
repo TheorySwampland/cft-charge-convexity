@@ -177,3 +177,5 @@ An infinite tensor product of nontrivial CFT factors cannot evade the fixed-theo
 ## Remaining question
 
 The product route leaves a sharp distinction. Full factor superadditivity has an exact arithmetic closure theorem, and finite ordinary free matter satisfies it. Weak factor superadditivity alone has no such sequence-level closure. A general CFT proof needs additional local-QFT control of how spectra in different charge residues are related; a product-based counterexample must realize a genuine failure of that control in actual CFT spectra.
+
+The later [linear-tail structure theorem](product-tail.md) establishes closure under broader asymptotic hypotheses, including a common-slope result with arbitrary vanishing remainders. Its [analytic obstruction](product-tail-obstruction.md) also removes the old example's different odd/even leading slopes: an exactly balanced impurity can expose exponentially small residue oscillations even when every inverse-power coefficient vanishes. The physical realization of that remainder remains open; [protected superdescendants](protected-residue.md) instead have exactly fixed affine energies.

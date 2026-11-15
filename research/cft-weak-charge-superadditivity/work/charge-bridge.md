@@ -127,3 +127,5 @@ The last point is a constraint on how that result is used, not evidence that a u
 ## Next question
 
 A useful quantitative target is a lower bound on the normalized charged spectral moment \(Z_q(t)\), or a bound on the first appreciable charged spectral weight, that is uniform in the external ground-state charge. Polynomial upper bounds on OPE coefficients, existence of arbitrarily high-spin towers, and support alone each leave a normalization or onset gap. Even a successful residue bridge must subsequently be supplemented by information controlling the exact superadditivity defect.
+
+The subsequent [moment-limit analysis](charge-moment-limit.md) computes the optimized moment under a local-cyclicity premise and proves a sharper obstruction in the stated bounded graded-net framework: preparations approaching its exact spectral optimum have success probability tending to zero. It also separates a lower-moment residue bridge from an upper-moment superadditivity estimate. Neither cyclicity nor thermal nuclearity supplies the missing quantitative sign information.

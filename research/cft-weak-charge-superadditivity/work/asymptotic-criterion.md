@@ -231,3 +231,5 @@ Thus switching among finitely many branches cannot spoil the property if each br
 ## Remaining CFT gap
 
 These results reduce one technical issue to a concrete target: obtain uniform increment control, or a finite asymptotic expansion accurate through an \(O(q^{p-1})\) remainder, on an occupied charge sublattice. A leading superlinear law alone does not settle the exact quantifiers. No argument here derives such control from locality, unitarity, the stress tensor, the OPE, or the other axioms in the problem, and no claim is made that known EFT phases exhaust the admissible theories.
+
+For asymptotically linear finite products, the later [product-tail theorem](product-tail.md) supplies a different reduction to finitely many impurity remainders. Its [analytic counterexample](product-tail-obstruction.md) shows that all-zero formal inverse-power series cannot replace an exact affine statement at saturation: exponentially small oscillations can still decide the exact inequality. This does not contradict the nonzero-leading-term criteria above.
