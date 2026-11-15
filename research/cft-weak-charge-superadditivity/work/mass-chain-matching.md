@@ -221,7 +221,7 @@ G_\theta=\frac1{\sqrt2},\qquad
 \mu_*=\frac1{\sqrt2}.
 \]
 
-The computed coefficient \(B=-0.05892556509887886\) agrees numerically with \(-\sqrt2/24\); the equality has not been proved analytically here. The scalar and fermion pieces are approximately \(-0.12816310409\) and \(+0.06923753899\). The numerical leading-coefficient integral agrees with the exact spectral formula within \(1.05\times10^{-13}\). The displayed scan is evidence at those points, not a proof of negativity for every ratio.
+The computed coefficient \(B=-0.05892556509887886=-\sqrt2/24\) has subsequently been proved exactly in [matrix-sign.md](matrix-sign.md), which also proves nonpositivity for every ratio in this source-free family. The scalar and fermion pieces are approximately \(-0.12816310409\) and \(+0.06923753899\). The numerical leading-coefficient integral agrees with the exact spectral formula within \(1.05\times10^{-13}\). The sign theorem uses an exact determinant reduction and a sum-of-squares identity; it does not infer the family-wide result from the displayed scan.
 
 For \(N\) copies, the physical charge is \(Q=4N\Lambda G_\theta\mu_*\). Evaluating the correction on the leading stationary saddle gives
 

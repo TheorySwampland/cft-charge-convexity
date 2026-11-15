@@ -1,0 +1,50 @@
+{
+  "scope": "Analytic cone expansion directs three stationary source-family tests outside the earlier grid. Positive source values disprove monotonicity as a general shortcut; negative coefficients at these points do not establish a universal sign.",
+  "cone_expansion": {
+    "constant": "(16*d**4 + 24*d**2 + 1)/(4*(4*d**2 + 1)**2)",
+    "quadratic": "-4*d**2*(4*a**2*d**4 + a**2*d**2 - 3*a**2 + 8*a*d**4 + 26*a*d**2 + 4*d**4 + 9*d**2 - 1)/(4*d**2 + 1)**4",
+    "directed_sample_quadratic": "4432153/142805000",
+    "source_leading_coefficient": "4432153/81965000"
+  },
+  "row": [
+    {
+      "a": 0.008,
+      "b": -1.0,
+      "c": 1.0,
+      "d": 0.1,
+      "kappa": 0.2,
+      "tau": 0.8121675764552589,
+      "cone": 0.2882613265130517,
+      "mu": 0.931272575636564,
+      "F_A": 0.0022891360655257907,
+      "B_doubled": -31.17250572473508,
+      "quadrature_error_doubled_sum": 1.65275407368468e-09
+    },
+    {
+      "a": 0.008,
+      "b": -1.0,
+      "c": 1.0,
+      "d": 0.1,
+      "kappa": 0.5,
+      "tau": 0.32659298359825534,
+      "cone": 0.29640076795883963,
+      "mu": 0.9183967582020851,
+      "F_A": 0.019364692941245445,
+      "B_doubled": -26.74833328509768,
+      "quadrature_error_doubled_sum": 1.8628342344426653e-10
+    },
+    {
+      "a": 0.008,
+      "b": -1.0,
+      "c": 1.0,
+      "d": 0.1,
+      "kappa": 1.0,
+      "tau": 0.17651043271557643,
+      "cone": 0.30342992811989716,
+      "mu": 0.9076967850502504,
+      "F_A": -0.5577138852444392,
+      "B_doubled": -82.0306527347516,
+      "quadrature_error_doubled_sum": 1.402035153287695e-09
+    }
+  ]
+}

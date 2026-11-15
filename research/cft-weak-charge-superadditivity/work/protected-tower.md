@@ -97,3 +97,5 @@ f((m+n)q_0)=sN!-\epsilon
 This is an abstract spectral sequence, not a CFT construction. Its role is to isolate the inference that fails: protected towers impose upper bounds, and upper bounds alone do not control the superadditivity of the full minimum. It has no supplied local OPE, current, stress tensor or correlation function realization.
 
 The protected route consequently proves an exact subclass statement and identifies its missing hypothesis for generic compact flavor circles. It does not resolve the full conjecture or the unprotected minimally supersymmetric candidate discussed in [the Wess–Zumino note](wess-zumino-candidate.md).
+
+There is also an exact physical example of the full-spectrum gap, beyond the abstract sequence above: [the SQCD comparison](kahler-flavor-projection.md#exact-sqcd-comparison) gives a charge-two flavor-current scalar below the scalar matter chiral-ring minimum in a four-dimensional SCFT. That scalar is itself in a shortened current multiplet; the example refutes identification with the chiral-ring minimum, not every possible protected-spectrum criterion.
