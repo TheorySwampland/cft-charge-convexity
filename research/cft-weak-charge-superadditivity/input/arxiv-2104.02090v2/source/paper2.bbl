@@ -1,0 +1,868 @@
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{100}
+
+\bibitem{Polyakov}
+``\href{https://authors.library.caltech.edu/5456/1/hrst.mit.edu/hrs/renormalization/Polyakov/index.html}{History
+  of Recent Science and Technology Project, The Physics of Scale, Interview
+  with Alexander Polyakov},'' February, 2003.
+
+\bibitem{osterwalder1973}
+K.~Osterwalder and R.~Schrader, ``{Axioms for Euclidean Green's functions},''
+  {\em Comm. Math. Phys.} {\bfseries 31} no.~2, (1973) 83--112.
+
+\bibitem{osterwalder1975}
+K.~Osterwalder and R.~Schrader, ``{Axioms for Euclidean Green's functions.
+  II},'' {\em Comm. Math. Phys.} {\bfseries 42} no.~3, (1975) 281--305.
+
+\bibitem{Hartman:2015lfa}
+T.~Hartman, S.~Jain, and S.~Kundu, ``{Causality Constraints in Conformal Field
+  Theory},'' \href{http://dx.doi.org/10.1007/JHEP05(2016)099}{{\em JHEP}
+  {\bfseries 05} (2016) 099},
+\href{http://arxiv.org/abs/1509.00014}{{\ttfamily arXiv:1509.00014 [hep-th]}}.
+%%CITATION = ARXIV:1509.00014;%%.
+
+\bibitem{Streater:1989vi}
+R.~F. Streater and A.~S. Wightman, {\em {PCT, spin and statistics, and all
+  that}}.
+\newblock Benjamin, New York,
+1964.
+\newblock
+%%CITATION = INSPIRE-290343;%%.
+
+\bibitem{Haag:1963dh}
+R.~Haag and D.~Kastler, ``{An Algebraic approach to quantum field theory},''
+  \href{http://dx.doi.org/10.1063/1.1704187}{{\em J. Math. Phys.} {\bfseries 5}
+  (1964) 848--861}.
+
+\bibitem{Haag:1992hx}
+R.~Haag, {\em {Local quantum physics: Fields, particles, algebras}}.
+\newblock Springer, 1992.
+
+\bibitem{Zamolodchikov:1978xm}
+A.~B. Zamolodchikov and A.~B. Zamolodchikov, ``{Factorized S-Matrices in
+  Two-Dimensions as the Exact Solutions of Certain Relativistic Quantum Field
+  Models},'' \href{http://dx.doi.org/10.1016/0003-4916(79)90391-9}{{\em Annals
+  Phys.} {\bfseries 120} (1979) 253--291}.
+
+\bibitem{Belavin:1984vu}
+A.~A. Belavin, A.~M. Polyakov, and A.~B. Zamolodchikov, ``{Infinite conformal
+  symmetry in two-dimensional quantum field theory},''
+\href{http://dx.doi.org/10.1016/0550-3213(84)90052-X}{{\em Nucl. Phys.}
+  {\bfseries B241} (1984) 333--380}.
+%%CITATION = NUPHA,B241,333;%%.
+
+\bibitem{Rattazzi:2008pe}
+R.~Rattazzi, V.~S. Rychkov, E.~Tonni, and A.~Vichi, ``{Bounding scalar operator
+  dimensions in 4D CFT},''
+  \href{http://dx.doi.org/10.1088/1126-6708/2008/12/031}{{\em JHEP} {\bfseries
+  12} (2008) 031},
+\href{http://arxiv.org/abs/0807.0004}{{\ttfamily arXiv:0807.0004 [hep-th]}}.
+%%CITATION = ARXIV:0807.0004;%%.
+
+\bibitem{ElShowk:2012ht}
+S.~El-Showk, M.~F. Paulos, D.~Poland, S.~Rychkov, D.~Simmons-Duffin, and
+  A.~Vichi, ``{Solving the 3D Ising Model with the Conformal Bootstrap},''
+  \href{http://dx.doi.org/10.1103/PhysRevD.86.025022}{{\em Phys. Rev.}
+  {\bfseries D86} (2012) 025022},
+\href{http://arxiv.org/abs/1203.6064}{{\ttfamily arXiv:1203.6064 [hep-th]}}.
+%%CITATION = ARXIV:1203.6064;%%.
+
+\bibitem{El-Showk:2014dwa}
+S.~El-Showk, M.~F. Paulos, D.~Poland, S.~Rychkov, D.~Simmons-Duffin, and
+  A.~Vichi, ``{Solving the 3d Ising Model with the Conformal Bootstrap II.
+  c-Minimization and Precise Critical Exponents},''
+  \href{http://dx.doi.org/10.1007/s10955-014-1042-7}{{\em J. Stat. Phys.}
+  {\bfseries 157} (2014) 869},
+\href{http://arxiv.org/abs/1403.4545}{{\ttfamily arXiv:1403.4545 [hep-th]}}.
+%%CITATION = ARXIV:1403.4545;%%.
+
+\bibitem{Kos:2014bka}
+F.~Kos, D.~Poland, and D.~Simmons-Duffin, ``{Bootstrapping Mixed Correlators in
+  the 3D Ising Model},'' \href{http://dx.doi.org/10.1007/JHEP11(2014)109}{{\em
+  JHEP} {\bfseries 11} (2014) 109},
+\href{http://arxiv.org/abs/1406.4858}{{\ttfamily arXiv:1406.4858 [hep-th]}}.
+%%CITATION = ARXIV:1406.4858;%%.
+
+\bibitem{Simmons-Duffin:2015qma}
+D.~Simmons-Duffin, ``{A Semidefinite Program Solver for the Conformal
+  Bootstrap},'' \href{http://dx.doi.org/10.1007/JHEP06(2015)174}{{\em JHEP}
+  {\bfseries 06} (2015) 174},
+\href{http://arxiv.org/abs/1502.02033}{{\ttfamily arXiv:1502.02033 [hep-th]}}.
+%%CITATION = ARXIV:1502.02033;%%.
+
+\bibitem{Kos:2016ysd}
+F.~Kos, D.~Poland, D.~Simmons-Duffin, and A.~Vichi, ``{Precision Islands in the
+  Ising and $O(N)$ Models},''
+  \href{http://dx.doi.org/10.1007/JHEP08(2016)036}{{\em JHEP} {\bfseries 08}
+  (2016) 036},
+\href{http://arxiv.org/abs/1603.04436}{{\ttfamily arXiv:1603.04436 [hep-th]}}.
+%%CITATION = ARXIV:1603.04436;%%.
+
+\bibitem{Kos:2013tga}
+F.~Kos, D.~Poland, and D.~Simmons-Duffin, ``{Bootstrapping the $O(N)$ vector
+  models},'' \href{http://dx.doi.org/10.1007/JHEP06(2014)091}{{\em JHEP}
+  {\bfseries 06} (2014) 091},
+\href{http://arxiv.org/abs/1307.6856}{{\ttfamily arXiv:1307.6856 [hep-th]}}.
+%%CITATION = ARXIV:1307.6856;%%.
+
+\bibitem{Kos:2015mba}
+F.~Kos, D.~Poland, D.~Simmons-Duffin, and A.~Vichi, ``{Bootstrapping the O(N)
+  Archipelago},'' \href{http://dx.doi.org/10.1007/JHEP11(2015)106}{{\em JHEP}
+  {\bfseries 11} (2015) 106},
+\href{http://arxiv.org/abs/1504.07997}{{\ttfamily arXiv:1504.07997 [hep-th]}}.
+%%CITATION = ARXIV:1504.07997;%%.
+
+\bibitem{Chester:2019ifh}
+S.~M. Chester, W.~Landry, J.~Liu, D.~Poland, D.~Simmons-Duffin, N.~Su, and
+  A.~Vichi, ``{Carving out OPE space and precise $O(2)$ model critical
+  exponents},''
+\href{http://arxiv.org/abs/1912.03324}{{\ttfamily arXiv:1912.03324 [hep-th]}}.
+%%CITATION = ARXIV:1912.03324;%%.
+
+\bibitem{Chester:2020iyt}
+S.~M. Chester, W.~Landry, J.~Liu, D.~Poland, D.~Simmons-Duffin, N.~Su, and
+  A.~Vichi, ``{Bootstrapping Heisenberg Magnets and their Cubic Instability},''
+  \href{http://arxiv.org/abs/2011.14647}{{\ttfamily arXiv:2011.14647
+  [hep-th]}}.
+
+\bibitem{RMP}
+D.~Poland, S.~Rychkov, and A.~Vichi, ``{The Conformal Bootstrap: Theory,
+  Numerical Techniques, and Applications},''
+  \href{http://dx.doi.org/10.1103/RevModPhys.91.015002}{{\em Rev. Mod. Phys.}
+  {\bfseries 91} (2019) 015002},
+\href{http://arxiv.org/abs/1805.04405}{{\ttfamily arXiv:1805.04405 [hep-th]}}.
+%%CITATION = ARXIV:1805.04405;%%.
+
+\bibitem{Paulos:2016fap}
+M.~F. Paulos, J.~Penedones, J.~Toledo, B.~C. van Rees, and P.~Vieira, ``{The
+  S-matrix bootstrap. Part I: QFT in AdS},''
+  \href{http://dx.doi.org/10.1007/JHEP11(2017)133}{{\em JHEP} {\bfseries 11}
+  (2017) 133},
+\href{http://arxiv.org/abs/1607.06109}{{\ttfamily arXiv:1607.06109 [hep-th]}}.
+%%CITATION = ARXIV:1607.06109;%%.
+
+\bibitem{Paulos:2016but}
+M.~F. Paulos, J.~Penedones, J.~Toledo, B.~C. van Rees, and P.~Vieira, ``{The
+  S-matrix bootstrap II: two dimensional amplitudes},''
+  \href{http://dx.doi.org/10.1007/JHEP11(2017)143}{{\em JHEP} {\bfseries 11}
+  (2017) 143},
+\href{http://arxiv.org/abs/1607.06110}{{\ttfamily arXiv:1607.06110 [hep-th]}}.
+%%CITATION = ARXIV:1607.06110;%%.
+
+\bibitem{Paulos:2017fhb}
+M.~F. Paulos, J.~Penedones, J.~Toledo, B.~C. van Rees, and P.~Vieira, ``{The
+  S-matrix bootstrap. Part III: higher dimensional amplitudes},''
+  \href{http://dx.doi.org/10.1007/JHEP12(2019)040}{{\em JHEP} {\bfseries 12}
+  (2019) 040},
+\href{http://arxiv.org/abs/1708.06765}{{\ttfamily arXiv:1708.06765 [hep-th]}}.
+%%CITATION = ARXIV:1708.06765;%%.
+
+\bibitem{Cordova:2018uop}
+L.~Cordova and P.~Vieira, ``{Adding flavour to the S-matrix bootstrap},''
+  \href{http://dx.doi.org/10.1007/JHEP12(2018)063}{{\em JHEP} {\bfseries 12}
+  (2018) 063},
+\href{http://arxiv.org/abs/1805.11143}{{\ttfamily arXiv:1805.11143 [hep-th]}}.
+%%CITATION = ARXIV:1805.11143;%%.
+
+\bibitem{Guerrieri:2019rwp}
+A.~L. Guerrieri, J.~Penedones, and P.~Vieira, ``{Bootstrapping QCD Using Pion
+  Scattering Amplitudes},''
+  \href{http://dx.doi.org/10.1103/PhysRevLett.122.241604}{{\em Phys. Rev.
+  Lett.} {\bfseries 122} no.~24, (2019) 241604},
+\href{http://arxiv.org/abs/1810.12849}{{\ttfamily arXiv:1810.12849 [hep-th]}}.
+%%CITATION = ARXIV:1810.12849;%%.
+
+\bibitem{EliasMiro:2019kyf}
+J.~Elias~Miro, A.~L. Guerrieri, A.~Hebbar, J.~Penedones, and P.~Vieira, ``{Flux
+  Tube S-matrix Bootstrap},''
+  \href{http://dx.doi.org/10.1103/PhysRevLett.123.221602}{{\em Phys. Rev.
+  Lett.} {\bfseries 123} no.~22, (2019) 221602},
+\href{http://arxiv.org/abs/1906.08098}{{\ttfamily arXiv:1906.08098 [hep-th]}}.
+%%CITATION = ARXIV:1906.08098;%%.
+
+\bibitem{Cordova:2019lot}
+L.~Cordova, Y.~He, M.~Kruczenski, and P.~Vieira, ``{The O(N) S-matrix
+  Monolith},'' \href{http://dx.doi.org/10.1007/JHEP04(2020)142}{{\em JHEP}
+  {\bfseries 04} (2020) 142},
+\href{http://arxiv.org/abs/1909.06495}{{\ttfamily arXiv:1909.06495 [hep-th]}}.
+%%CITATION = ARXIV:1909.06495;%%.
+
+\bibitem{Karateev:2019ymz}
+D.~Karateev, S.~Kuhn, and J.~Penedones, ``{Bootstrapping Massive Quantum Field
+  Theories},'' \href{http://dx.doi.org/10.1007/JHEP07(2020)035}{{\em JHEP}
+  {\bfseries 07} (2020) 035},
+\href{http://arxiv.org/abs/1912.08940}{{\ttfamily arXiv:1912.08940 [hep-th]}}.
+%%CITATION = ARXIV:1912.08940;%%.
+
+\bibitem{Correia:2020xtr}
+M.~Correia, A.~Sever, and A.~Zhiboedov, ``{An Analytical Toolkit for the
+  S-matrix Bootstrap},''
+\href{http://arxiv.org/abs/2006.08221}{{\ttfamily arXiv:2006.08221 [hep-th]}}.
+%%CITATION = ARXIV:2006.08221;%%.
+
+\bibitem{Guerrieri:2020bto}
+A.~Guerrieri, J.~Penedones, and P.~Vieira, ``{S-matrix Bootstrap for Effective
+  Field Theories: Massless Pions},''
+  \href{http://arxiv.org/abs/2011.02802}{{\ttfamily arXiv:2011.02802
+  [hep-th]}}.
+
+\bibitem{Hebbar:2020ukp}
+A.~Hebbar, D.~Karateev, and J.~Penedones, ``{Spinning S-matrix Bootstrap in
+  4d},'' \href{http://arxiv.org/abs/2011.11708}{{\ttfamily arXiv:2011.11708
+  [hep-th]}}.
+
+\bibitem{Tourkine:2021fqh}
+P.~Tourkine and A.~Zhiboedov, ``{Scattering from production in 2d},''
+  \href{http://arxiv.org/abs/2101.05211}{{\ttfamily arXiv:2101.05211
+  [hep-th]}}.
+
+\bibitem{Sinha:2020win}
+A.~Sinha and A.~Zahed, ``{Crossing Symmetric Dispersion Relations in QFTs},''
+  \href{http://arxiv.org/abs/2012.04877}{{\ttfamily arXiv:2012.04877
+  [hep-th]}}.
+
+\bibitem{Haldar:2021rri}
+P.~Haldar, A.~Sinha, and A.~Zahed, ``{Quantum field theory and the Bieberbach
+  conjecture},'' \href{http://arxiv.org/abs/2103.12108}{{\ttfamily
+  arXiv:2103.12108 [hep-th]}}.
+
+\bibitem{He:2021eqn}
+Y.~He and M.~Kruczenski, ``{S-matrix bootstrap in 3+1 dimensions:
+  regularization and dual convex problem},''
+  \href{http://arxiv.org/abs/2103.11484}{{\ttfamily arXiv:2103.11484
+  [hep-th]}}.
+
+\bibitem{paper1}
+P.~Kravchuk, J.~Qiao, and S.~Rychkov, ``{Distributions in CFT. Part I.
+  Cross-ratio space},'' \href{http://dx.doi.org/10.1007/JHEP05(2020)137}{{\em
+  JHEP} {\bfseries 05} (2020) 137},
+\href{http://arxiv.org/abs/2001.08778}{{\ttfamily arXiv:2001.08778 [hep-th]}}.
+%%CITATION = ARXIV:2001.08778;%%.
+
+\bibitem{Qiao:2020bcs}
+J.~Qiao, ``{Classification of Convergent OPE Channels for Lorentzian CFT
+  Four-Point Functions},''
+\href{http://arxiv.org/abs/2005.09105}{{\ttfamily arXiv:2005.09105 [hep-th]}}.
+%%CITATION = ARXIV:2005.09105;%%.
+
+\bibitem{Rychkov:2020rcd}
+S.~Rychkov, ``{3D Ising Model: a view from the Conformal Bootstrap Island},''
+  \href{http://dx.doi.org/10.5802/crphys.23}{{\em Comptes Rendus Physique}
+  {\bfseries 21} no.~2, (2020) 185--198},
+  \href{http://arxiv.org/abs/2007.14315}{{\ttfamily arXiv:2007.14315
+  [math-ph]}}.
+
+\bibitem{Schwarz:2015fva}
+A.~Schwarz, ``{Axiomatic conformal theory in dimensions $> 2$ and AdS/CT
+  correspondence},'' \href{http://dx.doi.org/10.1007/s11005-016-0866-2}{{\em
+  Lett. Math. Phys.} {\bfseries 106} no.~9, (2016) 1181--1197},
+\href{http://arxiv.org/abs/1509.08064}{{\ttfamily arXiv:1509.08064 [hep-th]}}.
+%%CITATION = ARXIV:1509.08064;%%.
+
+\bibitem{tillmann2004}
+G.~Segal, {\em The definition of CFT},
+  \href{http://dx.doi.org/10.1017/CBO9780511526398.019}{p.~432–575}.
+\newblock Cambridge Univ. Press, 2004.
+
+\bibitem{Mack:1976pa}
+G.~Mack, ``{Convergence of Operator Product Expansions on the Vacuum in
+  Conformal Invariant Quantum Field Theory},''
+\href{http://dx.doi.org/10.1007/BF01609130}{{\em Commun. Math. Phys.}
+  {\bfseries 53} (1977) 155}.
+%%CITATION = CMPHA,53,155;%%.
+
+\bibitem{paper2a}
+P.~Kravchuk, J.~Qiao, and S.~Rychkov, ``{Distributions in CFT III. Spinning
+  Fields in Minkowski space},''. work in progress.
+
+\bibitem{simon1974}
+B.~Simon, {\em {The $P(\phi)_2$ Euclidean (quantum) Theory}}.
+\newblock Princeton University Press, 1974.
+
+\bibitem{Casini:2010bf}
+H.~Casini, ``{Wedge reflection positivity},''
+  \href{http://dx.doi.org/10.1088/1751-8113/44/43/435202}{{\em J. Phys. A}
+  {\bfseries 44} (2011) 435202},
+  \href{http://arxiv.org/abs/1009.3832}{{\ttfamily arXiv:1009.3832 [hep-th]}}.
+
+\bibitem{Hartman:2016lgu}
+T.~Hartman, S.~Kundu, and A.~Tajdini, ``{Averaged Null Energy Condition from
+  Causality},'' \href{http://dx.doi.org/10.1007/JHEP07(2017)066}{{\em JHEP}
+  {\bfseries 07} (2017) 066}, \href{http://arxiv.org/abs/1610.05308}{{\ttfamily
+  arXiv:1610.05308 [hep-th]}}.
+
+\bibitem{Glaser1974}
+V.~Glaser, ``{On the equivalence of the Euclidean and Wightman formulation of
+  field theory},'' \href{http://dx.doi.org/10.1007/BF01645941}{{\em Comm. Math.
+  Phys.} {\bfseries 37} no.~4, (1974) 257--272}.
+
+\bibitem{Poland:2018epd}
+D.~Poland, S.~Rychkov, and A.~Vichi, ``{The Conformal Bootstrap: Theory,
+  Numerical Techniques, and Applications},''
+  \href{http://dx.doi.org/10.1103/RevModPhys.91.015002}{{\em Rev. Mod. Phys.}
+  {\bfseries 91} (2019) 015002},
+\href{http://arxiv.org/abs/1805.04405}{{\ttfamily arXiv:1805.04405 [hep-th]}}.
+%%CITATION = ARXIV:1805.04405;%%.
+
+\bibitem{Minwalla:1997ka}
+S.~Minwalla, ``{Restrictions Imposed by Superconformal Invariance on Quantum
+  Field Theories},'' {\em Adv. Theor. Math. Phys.} {\bfseries 2} (1998)
+  781--846,
+\href{http://arxiv.org/abs/hep-th/9712074}{{\ttfamily arXiv:hep-th/9712074}}.
+%%CITATION = HEP-TH/9712074;%%.
+
+\bibitem{EPFL}
+S.~Rychkov, \href{http://dx.doi.org/10.1007/978-3-319-43626-5}{{\em {EPFL
+  Lectures on Conformal Field Theory in $D\ge 3$ Dimensions}}}.
+\newblock SpringerBriefs in Physics. Springer, 2016.
+\newblock
+\href{http://arxiv.org/abs/1601.05000}{{\ttfamily arXiv:1601.05000 [hep-th]}}.
+\newblock
+%%CITATION = ARXIV:1601.05000;%%.
+
+\bibitem{Yamazaki:2016vqi}
+M.~Yamazaki, ``{Comments on Determinant Formulas for General CFTs},''
+  \href{http://dx.doi.org/10.1007/JHEP10(2016)035}{{\em JHEP} {\bfseries 10}
+  (2016) 035},
+\href{http://arxiv.org/abs/1601.04072}{{\ttfamily arXiv:1601.04072 [hep-th]}}.
+%%CITATION = ARXIV:1601.04072;%%.
+
+\bibitem{Penedones:2015aga}
+J.~Penedones, E.~Trevisani, and M.~Yamazaki, ``{Recursion Relations for
+  Conformal Blocks},'' \href{http://dx.doi.org/10.1007/JHEP09(2016)070}{{\em
+  JHEP} {\bfseries 09} (2016) 070},
+\href{http://arxiv.org/abs/1509.00428}{{\ttfamily arXiv:1509.00428 [hep-th]}}.
+%%CITATION = ARXIV:1509.00428;%%.
+
+\bibitem{jantzen_kontravariante_1977}
+J.~C. Jantzen, ``Kontravariante {Formen} auf induzierten {Darstellungen}
+  halbeinfacher {Lie}-{Algebren},''
+  \href{http://dx.doi.org/10.1007/BF01391218}{{\em Mathematische Annalen}
+  {\bfseries 226} (1977) 53--65}.
+
+\bibitem{Dymarsky:2017xzb}
+A.~Dymarsky, J.~Penedones, E.~Trevisani, and A.~Vichi, ``{Charting the space of
+  3D CFTs with a continuous global symmetry},''
+  \href{http://dx.doi.org/10.1007/JHEP05(2019)098}{{\em JHEP} {\bfseries 05}
+  (2019) 098},
+\href{http://arxiv.org/abs/1705.04278}{{\ttfamily arXiv:1705.04278 [hep-th]}}.
+%%CITATION = ARXIV:1705.04278;%%.
+
+\bibitem{Dymarsky:2017yzx}
+A.~Dymarsky, F.~Kos, P.~Kravchuk, D.~Poland, and D.~Simmons-Duffin, ``{The 3d
+  Stress-Tensor Bootstrap},''
+  \href{http://dx.doi.org/10.1007/JHEP02(2018)164}{{\em JHEP} {\bfseries 02}
+  (2018) 164},
+\href{http://arxiv.org/abs/1708.05718}{{\ttfamily arXiv:1708.05718 [hep-th]}}.
+%%CITATION = ARXIV:1708.05718;%%.
+
+\bibitem{Faulkner:2016mzt}
+T.~Faulkner, R.~G. Leigh, O.~Parrikar, and H.~Wang, ``{Modular Hamiltonians for
+  Deformed Half-Spaces and the Averaged Null Energy Condition},''
+  \href{http://dx.doi.org/10.1007/JHEP09(2016)038}{{\em JHEP} {\bfseries 09}
+  (2016) 038}, \href{http://arxiv.org/abs/1605.08072}{{\ttfamily
+  arXiv:1605.08072 [hep-th]}}.
+
+\bibitem{Kravchuk:2018htv}
+P.~Kravchuk and D.~Simmons-Duffin, ``{Light-ray operators in conformal field
+  theory},'' \href{http://dx.doi.org/10.1007/JHEP11(2018)102}{{\em JHEP}
+  {\bfseries 11} (2018) 102}, \href{http://arxiv.org/abs/1805.00098}{{\ttfamily
+  arXiv:1805.00098 [hep-th]}}.
+
+\bibitem{Caron-Huot:2017vep}
+S.~Caron-Huot, ``{Analyticity in Spin in Conformal Theories},''
+  \href{http://dx.doi.org/10.1007/JHEP09(2017)078}{{\em JHEP} {\bfseries 09}
+  (2017) 078},
+\href{http://arxiv.org/abs/1703.00278}{{\ttfamily arXiv:1703.00278 [hep-th]}}.
+%%CITATION = ARXIV:1703.00278;%%.
+
+\bibitem{Maldacena:2015iua}
+J.~Maldacena, D.~Simmons-Duffin, and A.~Zhiboedov, ``{Looking for a bulk
+  point},'' \href{http://dx.doi.org/10.1007/JHEP01(2017)013}{{\em JHEP}
+  {\bfseries 01} (2017) 013},
+\href{http://arxiv.org/abs/1509.03612}{{\ttfamily arXiv:1509.03612 [hep-th]}}.
+%%CITATION = ARXIV:1509.03612;%%.
+
+\bibitem{brezis}
+H.~Brezis, {\em {Functional Analysis, Sobolev Spaces and Partial Differential
+  Equations}}.
+\newblock Springer, 2010.
+
+\bibitem{Gillioz:2018mto}
+M.~Gillioz, ``{Momentum-space conformal blocks on the light cone},''
+  \href{http://dx.doi.org/10.1007/JHEP10(2018)125}{{\em JHEP} {\bfseries 10}
+  (2018) 125}, \href{http://arxiv.org/abs/1807.07003}{{\ttfamily
+  arXiv:1807.07003 [hep-th]}}.
+
+\bibitem{Gillioz:2019lgs}
+M.~Gillioz, ``{Conformal 3-point functions and the Lorentzian OPE in momentum
+  space},'' \href{http://dx.doi.org/10.1007/s00220-020-03836-8}{{\em Commun.
+  Math. Phys.} {\bfseries 379} no.~1, (2020) 227--259},
+  \href{http://arxiv.org/abs/1909.00878}{{\ttfamily arXiv:1909.00878
+  [hep-th]}}.
+
+\bibitem{gelfandshilov}
+I.~Gelfand and G.~Shilov, {\em Generalized Functions Vol.1: Properties and
+  Operations}.
+\newblock Academic Press, 1964.
+
+\bibitem{Jaffe}
+A.~M. Jaffee, ``High-energy behavior in quantum field theory. i. strictly
+  localizable fields,'' \href{http://dx.doi.org/10.1103/PhysRev.158.1454}{{\em
+  Phys. Rev.} {\bfseries 158} (1967) 1454--1461}.
+
+\bibitem{Dolan:2000ut}
+F.~A. Dolan and H.~Osborn, ``{Conformal four point functions and the operator
+  product expansion},''
+  \href{http://dx.doi.org/10.1016/S0550-3213(01)00013-X}{{\em Nucl. Phys.}
+  {\bfseries B599} (2001) 459--496},
+\href{http://arxiv.org/abs/hep-th/0011040}{{\ttfamily arXiv:hep-th/0011040
+  [hep-th]}}.
+%%CITATION = HEP-TH/0011040;%%.
+
+\bibitem{Dolan:2003hv}
+F.~Dolan and H.~Osborn, ``{Conformal partial waves and the operator product
+  expansion},'' \href{http://dx.doi.org/10.1016/j.nuclphysb.2003.11.016}{{\em
+  Nucl. Phys. B} {\bfseries 678} (2004) 491--507},
+  \href{http://arxiv.org/abs/hep-th/0309180}{{\ttfamily arXiv:hep-th/0309180}}.
+
+\bibitem{Pappadopulo:2012jk}
+D.~Pappadopulo, S.~Rychkov, J.~Espin, and R.~Rattazzi, ``{OPE Convergence in
+  Conformal Field Theory},''
+  \href{http://dx.doi.org/10.1103/PhysRevD.86.105043}{{\em Phys. Rev.}
+  {\bfseries D86} (2012) 105043},
+\href{http://arxiv.org/abs/1208.6449}{{\ttfamily arXiv:1208.6449 [hep-th]}}.
+%%CITATION = ARXIV:1208.6449;%%.
+
+\bibitem{Hogervorst:2013sma}
+M.~Hogervorst and S.~Rychkov, ``{Radial Coordinates for Conformal Blocks},''
+  \href{http://dx.doi.org/10.1103/PhysRevD.87.106004}{{\em Phys. Rev.}
+  {\bfseries D87} (2013) 106004},
+\href{http://arxiv.org/abs/1303.1111}{{\ttfamily arXiv:1303.1111 [hep-th]}}.
+%%CITATION = ARXIV:1303.1111;%%.
+
+\bibitem{Fitzpatrick:2012yx}
+A.~L. Fitzpatrick, J.~Kaplan, D.~Poland, and D.~Simmons-Duffin, ``{The Analytic
+  Bootstrap and AdS Superhorizon Locality},''
+  \href{http://dx.doi.org/10.1007/JHEP12(2013)004}{{\em JHEP} {\bfseries 12}
+  (2013) 004}, \href{http://arxiv.org/abs/1212.3616}{{\ttfamily arXiv:1212.3616
+  [hep-th]}}.
+
+\bibitem{Osgood}
+Wikipedia, ``\href{https://en.wikipedia.org/wiki/Osgood's_lemma}{Osgood's
+  lemma}.''.
+
+\bibitem{lecturesSaclay}
+S.~Rychkov, ``\href{https://courses.ipht.fr/?q=en/node/226}{Lorentzian methods
+  in conformal field theory}.''. Lectures at IPHT Saclay, September-October
+  2019 (videos and lecture notes).
+
+\bibitem{KravchukSchwarz-Pick}
+P.~Kravchuk, ``{A Schwarz-Pick lemma for analytic functions on the forward
+  tube}.''. unpublished.
+
+\bibitem{Luscher:1974ez}
+M.~{L\"uscher} and G.~Mack, ``{Global Conformal Invariance in Quantum Field
+  Theory},''
+\href{http://dx.doi.org/10.1007/BF01608988}{{\em Commun. Math. Phys.}
+  {\bfseries 41} (1975) 203--234}.
+%%CITATION = CMPHA,41,203;%%.
+
+\bibitem{paper3}
+P.~Kravchuk, J.~Qiao, and S.~Rychkov, ``{Distributions in CFT IV. Lorentzian
+  Cylinder},''. work in progress.
+
+\bibitem{Costa:2011mg}
+M.~S. Costa, J.~Penedones, D.~Poland, and S.~Rychkov, ``{Spinning Conformal
+  Correlators},'' \href{http://dx.doi.org/10.1007/JHEP11(2011)071}{{\em JHEP}
+  {\bfseries 11} (2011) 071}, \href{http://arxiv.org/abs/1107.3554}{{\ttfamily
+  arXiv:1107.3554 [hep-th]}}.
+
+\bibitem{Borchers1964}
+H.~J. Borchers, ``{Field operators as $C^\infty$ functions in spacelike
+  directions},'' \href{http://dx.doi.org/10.1007/BF02749678}{{\em Il Nuovo
+  Cimento} {\bfseries 33} no.~6, (1964) 1600--1613}.
+
+\bibitem{jost1979general}
+R.~Jost, {\em {The General Theory of Quantized Fields}}.
+\newblock American Mathematical Society, 1979.
+
+\bibitem{Tomozawa}
+Y.~Tomozawa, ``{Local Commutativity and the Analytic Continuation of the
+  Wightman Function},'' \href{http://dx.doi.org/10.1063/1.1703896}{{\em J.
+  Math. Phys.} {\bfseries 4} no.~10, (1963) 1240--1252}.
+
+\bibitem{bogolubov2012general}
+N.~Bogolubov, A.~Logunov, A.~Oksak, and I.~Todorov, {\em General Principles of
+  Quantum Field Theory}.
+\newblock Springer, 2012.
+
+\bibitem{Hogervorst:2013kva}
+M.~Hogervorst, H.~Osborn, and S.~Rychkov, ``{Diagonal Limit for Conformal
+  Blocks in $d$ Dimensions},''
+  \href{http://dx.doi.org/10.1007/JHEP08(2013)014}{{\em JHEP} {\bfseries 08}
+  (2013) 014}, \href{http://arxiv.org/abs/1305.1321}{{\ttfamily arXiv:1305.1321
+  [hep-th]}}.
+
+\bibitem{KravchukCB}
+P.~Kravchuk.
+\newblock unpublished.
+
+\bibitem{Gillioz:2020wgw}
+M.~Gillioz, ``{Conformal partial waves in momentum space},''
+  \href{http://arxiv.org/abs/2012.09825}{{\ttfamily arXiv:2012.09825
+  [hep-th]}}.
+
+\bibitem{Mack:1975je}
+G.~Mack, ``{All unitary ray representations of the conformal group SU(2,2) with
+  positive energy},'' \href{http://dx.doi.org/10.1007/BF01613145}{{\em Commun.
+  Math. Phys.} {\bfseries 55} (1977) 1}.
+
+\bibitem{Mackey1}
+G.~W. Mackey, {\em {Unitary Group Representations in Physics, Probability and
+  Number Theory}}.
+\newblock Benjamin-Cummings, 1979.
+
+\bibitem{Vladimirov2}
+V.~S. Vladimirov, {\em {Methods of the theory of generalized functions}}.
+\newblock CRC Press, 2002.
+
+\bibitem{funcan}
+F.~Riesz and B.~Sz.-Nagy, {\em Functional analysis}.
+\newblock Frederick Ungar Publishing Co., New York, 1955.
+\newblock Translated by Leo F. Boron.
+
+\bibitem{Zinoviev1995}
+Y.~M. Zinoviev, ``{Equivalence of Euclidean and Wightman field theories},''
+  \href{http://dx.doi.org/10.1007/BF02099461}{{\em Comm. Math. Physics}
+  {\bfseries 174} no.~1, (1995) 1--27}.
+
+\bibitem{Post}
+Wikipedia,
+  ``\href{https://en.wikipedia.org/wiki/Inverse_Laplace_transform\#Post's_inversion_formula}{Post's
+  inversion formula}.''.
+
+\bibitem{GJS_os_axiom}
+J.~Glimm, A.~Jaffe, and T.~Spencer, ``{The Wightman Axioms and Particle
+  Structure in the $P(\phi)_2$ Quantum Field Model},'' {\em Annals of
+  Mathematics} {\bfseries 100} no.~3, (1974) 585--632.
+
+\bibitem{Glimm:1981xz}
+J.~Glimm and A.~M. Jaffe, {\em {Quantum Physics. A Functional Integral Point of
+  View, 2nd ed.}}
+\newblock New York, Usa: Springer,
+1987.
+\newblock
+%%CITATION = INSPIRE-171716;%%.
+
+\bibitem{Abdesselam:2016npc}
+A.~Abdesselam, ``{A Second-Quantized Kolmogorov-Chentsov Theorem via the
+  Operator Product Expansion},''
+  \href{http://dx.doi.org/10.1007/s00220-019-03665-4}{{\em Commun. Math. Phys.}
+  {\bfseries 376} no.~1, (2020) 555--608},
+  \href{http://arxiv.org/abs/1604.05259}{{\ttfamily arXiv:1604.05259
+  [math.PR]}}.
+
+\bibitem{Epstein:1966yea}
+H.~Epstein, ``{Some analytic properties of scattering amplitudes in quantum
+  field theory},'' in {\em {8th Brandeis University Summer Institute in
+  Theoretical Physics}: {Particle symmetries and axiomatic field theory}},
+  M.~Chretien and S.~Deser, eds., pp.~1--128.
+\newblock Gordon and Breach, 1966.
+
+\bibitem{PetrEnvelope}
+P.~Kravchuk, ``{Analytic completion of 4pt functions in CFT}.''. unpublished.
+
+\bibitem{Caron-Huot:2020nem}
+S.~Caron-Huot and J.~Sandor, ``{Conformal Regge Theory at Finite Boost},''
+  \href{http://arxiv.org/abs/2008.11759}{{\ttfamily arXiv:2008.11759
+  [hep-th]}}.
+
+\bibitem{Eckmann:1979vq}
+J.~P. Eckmann and H.~Epstein, ``{Time Ordered Products and Schwinger
+  Functions},'' \href{http://dx.doi.org/10.1007/BF01197509}{{\em Commun. Math.
+  Phys.} {\bfseries 64} (1979) 95--130}.
+
+\bibitem{talkSimons}
+S.~Rychkov,
+  ``\href{https://www.simonsfoundation.org/event/simons-collaboration-on-the-nonperturbative-bootstrap-annual-meeting-2019/}{CFT
+  Osterwalder-Schrader Theorem}.''. Talk at the Simons Collaboration on the
+  Nonperturbative Bootstrap Annual Meeting (November 7-8, 2019).
+
+\bibitem{seminarAntti}
+S.~Rychkov,
+  ``\href{https://www.youtube.com/channel/UC4b4DnOK-jrttpYss9zsddw}{CFT
+  Osterwalder-Schrader Theorem}.''. Analysis, Quantum Fields, and Probability
+  seminar (Nov 8, 2020).
+
+\bibitem{DSDLorentzian}
+D.~Simmons-Duffin,
+  ``\href{https://gitlab.com/davidsd/lorentzian-cft-notes}{Conformal Field
+  Theory in Lorentzian Signature},''. Lectures at TASI 2019.
+
+\bibitem{Hofman:2008ar}
+D.~M. Hofman and J.~Maldacena, ``{Conformal collider physics: Energy and charge
+  correlations},'' \href{http://dx.doi.org/10.1088/1126-6708/2008/05/012}{{\em
+  JHEP} {\bfseries 05} (2008) 012},
+\href{http://arxiv.org/abs/0803.1467}{{\ttfamily arXiv:0803.1467 [hep-th]}}.
+%%CITATION = ARXIV:0803.1467;%%.
+
+\bibitem{Cordova:2017zej}
+C.~Cordova, J.~Maldacena, and G.~J. Turiaci, ``{Bounds on OPE Coefficients from
+  Interference Effects in the Conformal Collider},''
+  \href{http://dx.doi.org/10.1007/JHEP11(2017)032}{{\em JHEP} {\bfseries 11}
+  (2017) 032}, \href{http://arxiv.org/abs/1710.03199}{{\ttfamily
+  arXiv:1710.03199 [hep-th]}}.
+
+\bibitem{Cordova:2017dhq}
+C.~Cordova and K.~Diab, ``{Universal Bounds on Operator Dimensions from the
+  Average Null Energy Condition},''
+  \href{http://dx.doi.org/10.1007/JHEP02(2018)131}{{\em JHEP} {\bfseries 02}
+  (2018) 131}, \href{http://arxiv.org/abs/1712.01089}{{\ttfamily
+  arXiv:1712.01089 [hep-th]}}.
+
+\bibitem{Komargodski:2012ek}
+Z.~Komargodski and A.~Zhiboedov, ``{Convexity and Liberation at Large Spin},''
+  \href{http://dx.doi.org/10.1007/JHEP11(2013)140}{{\em JHEP} {\bfseries 11}
+  (2013) 140},
+\href{http://arxiv.org/abs/1212.4103}{{\ttfamily arXiv:1212.4103 [hep-th]}}.
+%%CITATION = ARXIV:1212.4103;%%.
+
+\bibitem{Qiao:2017xif}
+J.~Qiao and S.~Rychkov, ``{A tauberian theorem for the conformal bootstrap},''
+  \href{http://dx.doi.org/10.1007/JHEP12(2017)119}{{\em JHEP} {\bfseries 12}
+  (2017) 119}, \href{http://arxiv.org/abs/1709.00008}{{\ttfamily
+  arXiv:1709.00008 [hep-th]}}.
+
+\bibitem{Simmons-Duffin:2016wlq}
+D.~Simmons-Duffin, ``{The Lightcone Bootstrap and the Spectrum of the 3d Ising
+  CFT},'' \href{http://dx.doi.org/10.1007/JHEP03(2017)086}{{\em JHEP}
+  {\bfseries 03} (2017) 086},
+\href{http://arxiv.org/abs/1612.08471}{{\ttfamily arXiv:1612.08471 [hep-th]}}.
+%%CITATION = ARXIV:1612.08471;%%.
+
+\bibitem{Liu:2020tpf}
+J.~Liu, D.~Meltzer, D.~Poland, and D.~Simmons-Duffin, ``{The Lorentzian
+  inversion formula and the spectrum of the 3d O(2) CFT},''
+  \href{http://dx.doi.org/10.1007/JHEP09(2020)115}{{\em JHEP} {\bfseries 09}
+  (2020) 115}, \href{http://arxiv.org/abs/2007.07914}{{\ttfamily
+  arXiv:2007.07914 [hep-th]}}.
+
+\bibitem{Caron-Huot:2020ouj}
+S.~Caron-Huot, Y.~Gobeil, and Z.~Zahraee, ``{The leading trajectory in the 2+1D
+  Ising CFT},'' \href{http://arxiv.org/abs/2007.11647}{{\ttfamily
+  arXiv:2007.11647 [hep-th]}}.
+
+\bibitem{Hofman:2016awc}
+D.~M. Hofman, D.~Li, D.~Meltzer, D.~Poland, and F.~Rejon-Barrera, ``{A Proof of
+  the Conformal Collider Bounds},''
+  \href{http://dx.doi.org/10.1007/JHEP06(2016)111}{{\em JHEP} {\bfseries 06}
+  (2016) 111}, \href{http://arxiv.org/abs/1603.03771}{{\ttfamily
+  arXiv:1603.03771 [hep-th]}}.
+
+\bibitem{Hartman:2016dxc}
+T.~Hartman, S.~Jain, and S.~Kundu, ``{A New Spin on Causality Constraints},''
+  \href{http://dx.doi.org/10.1007/JHEP10(2016)141}{{\em JHEP} {\bfseries 10}
+  (2016) 141}, \href{http://arxiv.org/abs/1601.07904}{{\ttfamily
+  arXiv:1601.07904 [hep-th]}}.
+
+\bibitem{Polchinski:1999yd}
+J.~Polchinski, L.~Susskind, and N.~Toumbas, ``{Negative energy, superluminosity
+  and holography},'' \href{http://dx.doi.org/10.1103/PhysRevD.60.084006}{{\em
+  Phys. Rev. D} {\bfseries 60} (1999) 084006},
+  \href{http://arxiv.org/abs/hep-th/9903228}{{\ttfamily arXiv:hep-th/9903228}}.
+
+\bibitem{Gary:2009ae}
+M.~Gary, S.~B. Giddings, and J.~Penedones, ``{Local bulk S-matrix elements and
+  CFT singularities},''
+  \href{http://dx.doi.org/10.1103/PhysRevD.80.085005}{{\em Phys. Rev. D}
+  {\bfseries 80} (2009) 085005},
+  \href{http://arxiv.org/abs/0903.4437}{{\ttfamily arXiv:0903.4437 [hep-th]}}.
+
+\bibitem{Heemskerk:2009pn}
+I.~Heemskerk, J.~Penedones, J.~Polchinski, and J.~Sully, ``{Holography from
+  Conformal Field Theory},''
+  \href{http://dx.doi.org/10.1088/1126-6708/2009/10/079}{{\em JHEP} {\bfseries
+  10} (2009) 079}, \href{http://arxiv.org/abs/0907.0151}{{\ttfamily
+  arXiv:0907.0151 [hep-th]}}.
+
+\bibitem{Penedones:2010ue}
+J.~Penedones, ``{Writing CFT correlation functions as AdS scattering
+  amplitudes},'' \href{http://dx.doi.org/10.1007/JHEP03(2011)025}{{\em JHEP}
+  {\bfseries 03} (2011) 025}, \href{http://arxiv.org/abs/1011.1485}{{\ttfamily
+  arXiv:1011.1485 [hep-th]}}.
+
+\bibitem{Okuda:2010ym}
+T.~Okuda and J.~Penedones, ``{String scattering in flat space and a scaling
+  limit of Yang-Mills correlators},''
+  \href{http://dx.doi.org/10.1103/PhysRevD.83.086001}{{\em Phys. Rev. D}
+  {\bfseries 83} (2011) 086001},
+  \href{http://arxiv.org/abs/1002.2641}{{\ttfamily arXiv:1002.2641 [hep-th]}}.
+
+\bibitem{zamolodchikov1987conformal}
+A.~B. {Zamolodchikov}, ``{Conformal symmetry in two-dimensional space:
+  Recursion representation of conformal block},''
+  \href{http://dx.doi.org/10.1007/BF01022967}{{\em Theor. Math. Phys}
+  {\bfseries 73} no.~1, (Oct., 1987) 1088--1093}.
+
+\bibitem{Simmons-Duffin:2017nub}
+D.~Simmons-Duffin, D.~Stanford, and E.~Witten, ``{A spacetime derivation of the
+  Lorentzian OPE inversion formula},''
+  \href{http://dx.doi.org/10.1007/JHEP07(2018)085}{{\em JHEP} {\bfseries 07}
+  (2018) 085}, \href{http://arxiv.org/abs/1711.03816}{{\ttfamily
+  arXiv:1711.03816 [hep-th]}}.
+
+\bibitem{Liu:2018jhs}
+J.~Liu, E.~Perlmutter, V.~Rosenhaus, and D.~Simmons-Duffin, ``{$d$-dimensional
+  SYK, AdS Loops, and $6j$ Symbols},''
+  \href{http://dx.doi.org/10.1007/JHEP03(2019)052}{{\em JHEP} {\bfseries 03}
+  (2019) 052}, \href{http://arxiv.org/abs/1808.00612}{{\ttfamily
+  arXiv:1808.00612 [hep-th]}}.
+
+\bibitem{Cardona:2018dov}
+C.~Cardona and K.~Sen, ``{Anomalous dimensions at finite conformal spin from
+  OPE inversion},'' \href{http://dx.doi.org/10.1007/JHEP11(2018)052}{{\em JHEP}
+  {\bfseries 11} (2018) 052}, \href{http://arxiv.org/abs/1806.10919}{{\ttfamily
+  arXiv:1806.10919 [hep-th]}}.
+
+\bibitem{Albayrak:2019gnz}
+S.~Albayrak, D.~Meltzer, and D.~Poland, ``{More Analytic Bootstrap:
+  Nonperturbative Effects and Fermions},''
+  \href{http://dx.doi.org/10.1007/JHEP08(2019)040}{{\em JHEP} {\bfseries 08}
+  (2019) 040}, \href{http://arxiv.org/abs/1904.00032}{{\ttfamily
+  arXiv:1904.00032 [hep-th]}}.
+
+\bibitem{Cardona:2018qrt}
+C.~Cardona, S.~Guha, S.~K. Kanumilli, and K.~Sen, ``{Resummation at finite
+  conformal spin},'' \href{http://dx.doi.org/10.1007/JHEP01(2019)077}{{\em
+  JHEP} {\bfseries 01} (2019) 077},
+  \href{http://arxiv.org/abs/1811.00213}{{\ttfamily arXiv:1811.00213
+  [hep-th]}}.
+
+\bibitem{Iliesiu:2018zlz}
+L.~Iliesiu, M.~Kolo\u{g}lu, and D.~Simmons-Duffin, ``{Bootstrapping the 3d
+  Ising model at finite temperature},''
+  \href{http://dx.doi.org/10.1007/JHEP12(2019)072}{{\em JHEP} {\bfseries 12}
+  (2019) 072}, \href{http://arxiv.org/abs/1811.05451}{{\ttfamily
+  arXiv:1811.05451 [hep-th]}}.
+
+\bibitem{Iliesiu:2018fao}
+L.~Iliesiu, M.~Kolo\u{g}lu, R.~Mahajan, E.~Perlmutter, and D.~Simmons-Duffin,
+  ``{The Conformal Bootstrap at Finite Temperature},''
+  \href{http://dx.doi.org/10.1007/JHEP10(2018)070}{{\em JHEP} {\bfseries 10}
+  (2018) 070}, \href{http://arxiv.org/abs/1802.10266}{{\ttfamily
+  arXiv:1802.10266 [hep-th]}}.
+
+\bibitem{Albayrak:2020rxh}
+S.~Albayrak, D.~Meltzer, and D.~Poland, ``{The Inversion Formula and 6j Symbol
+  for 3d Fermions},'' \href{http://dx.doi.org/10.1007/JHEP09(2020)148}{{\em
+  JHEP} {\bfseries 09} (2020) 148},
+  \href{http://arxiv.org/abs/2006.07374}{{\ttfamily arXiv:2006.07374
+  [hep-th]}}.
+
+\bibitem{Kologlu:2019mfz}
+M.~Kologlu, P.~Kravchuk, D.~Simmons-Duffin, and A.~Zhiboedov, ``{The light-ray
+  OPE and conformal colliders},''
+  \href{http://dx.doi.org/10.1007/JHEP01(2021)128}{{\em JHEP} {\bfseries 01}
+  (2021) 128}, \href{http://arxiv.org/abs/1905.01311}{{\ttfamily
+  arXiv:1905.01311 [hep-th]}}.
+
+\bibitem{Kologlu:2019bco}
+M.~Kologlu, P.~Kravchuk, D.~Simmons-Duffin, and A.~Zhiboedov, ``{Shocks,
+  Superconvergence, and a Stringy Equivalence Principle},''
+  \href{http://dx.doi.org/10.1007/JHEP11(2020)096}{{\em JHEP} {\bfseries 11}
+  (2020) 096}, \href{http://arxiv.org/abs/1904.05905}{{\ttfamily
+  arXiv:1904.05905 [hep-th]}}.
+
+\bibitem{Chang:2020qpj}
+C.-H. Chang, M.~Kologlu, P.~Kravchuk, D.~Simmons-Duffin, and A.~Zhiboedov,
+  ``{Transverse spin in the light-ray OPE},''
+  \href{http://arxiv.org/abs/2010.04726}{{\ttfamily arXiv:2010.04726
+  [hep-th]}}.
+
+\bibitem{Dixon:2019uzg}
+L.~J. Dixon, I.~Moult, and H.~X. Zhu, ``{Collinear limit of the energy-energy
+  correlator},'' \href{http://dx.doi.org/10.1103/PhysRevD.100.014009}{{\em
+  Phys. Rev. D} {\bfseries 100} no.~1, (2019) 014009},
+  \href{http://arxiv.org/abs/1905.01310}{{\ttfamily arXiv:1905.01310
+  [hep-ph]}}.
+
+\bibitem{Korchemsky:2019nzm}
+G.~P. Korchemsky, ``{Energy correlations in the end-point region},''
+  \href{http://dx.doi.org/10.1007/JHEP01(2020)008}{{\em JHEP} {\bfseries 01}
+  (2020) 008}, \href{http://arxiv.org/abs/1905.01444}{{\ttfamily
+  arXiv:1905.01444 [hep-th]}}.
+
+\bibitem{Brower:2006ea}
+R.~C. Brower, J.~Polchinski, M.~J. Strassler, and C.-I. Tan, ``{The Pomeron and
+  gauge/string duality},''
+  \href{http://dx.doi.org/10.1088/1126-6708/2007/12/005}{{\em JHEP} {\bfseries
+  12} (2007) 005},
+\href{http://arxiv.org/abs/hep-th/0603115}{{\ttfamily arXiv:hep-th/0603115
+  [hep-th]}}.
+%%CITATION = HEP-TH/0603115;%%.
+
+\bibitem{Cornalba:2007fs}
+L.~Cornalba, ``{Eikonal methods in AdS/CFT: Regge theory and multi-reggeon
+  exchange},''
+\href{http://arxiv.org/abs/0710.5480}{{\ttfamily arXiv:0710.5480 [hep-th]}}.
+%%CITATION = ARXIV:0710.5480;%%.
+
+\bibitem{Cornalba:2008qf}
+L.~Cornalba, M.~S. Costa, and J.~Penedones, ``{Eikonal Methods in AdS/CFT: BFKL
+  Pomeron at Weak Coupling},''
+  \href{http://dx.doi.org/10.1088/1126-6708/2008/06/048}{{\em JHEP} {\bfseries
+  06} (2008) 048},
+\href{http://arxiv.org/abs/0801.3002}{{\ttfamily arXiv:0801.3002 [hep-th]}}.
+%%CITATION = ARXIV:0801.3002;%%.
+
+\bibitem{Costa:2012cb}
+M.~S. Costa, V.~Goncalves, and J.~Penedones, ``{Conformal Regge theory},''
+  \href{http://dx.doi.org/10.1007/JHEP12(2012)091}{{\em JHEP} {\bfseries 12}
+  (2012) 091},
+\href{http://arxiv.org/abs/1209.4355}{{\ttfamily arXiv:1209.4355 [hep-th]}}.
+%%CITATION = ARXIV:1209.4355;%%.
+
+\bibitem{Gillioz:2019iye}
+M.~Gillioz, X.~Lu, M.~A. Luty, and G.~Mikaberidze, ``{Convergent Momentum-Space
+  OPE and Bootstrap Equations in Conformal Field Theory},''
+  \href{http://dx.doi.org/10.1007/JHEP03(2020)102}{{\em JHEP} {\bfseries 03}
+  (2020) 102}, \href{http://arxiv.org/abs/1912.05550}{{\ttfamily
+  arXiv:1912.05550 [hep-th]}}.
+
+\bibitem{Gillioz:2016jnn}
+M.~Gillioz, X.~Lu, and M.~A. Luty, ``{Scale Anomalies, States, and Rates in
+  Conformal Field Theory},''
+  \href{http://dx.doi.org/10.1007/JHEP04(2017)171}{{\em JHEP} {\bfseries 04}
+  (2017) 171}, \href{http://arxiv.org/abs/1612.07800}{{\ttfamily
+  arXiv:1612.07800 [hep-th]}}.
+
+\bibitem{Gillioz:2018kwh}
+M.~Gillioz, X.~Lu, and M.~A. Luty, ``{Graviton Scattering and a Sum Rule for
+  the c Anomaly in 4D CFT},''
+  \href{http://dx.doi.org/10.1007/JHEP09(2018)025}{{\em JHEP} {\bfseries 09}
+  (2018) 025}, \href{http://arxiv.org/abs/1801.05807}{{\ttfamily
+  arXiv:1801.05807 [hep-th]}}.
+
+\bibitem{Gillioz:2020mdd}
+M.~Gillioz, M.~Meineri, and J.~Penedones, ``{A scattering amplitude in
+  Conformal Field Theory},''
+  \href{http://dx.doi.org/10.1007/JHEP11(2020)139}{{\em JHEP} {\bfseries 11}
+  (2020) 139}, \href{http://arxiv.org/abs/2003.07361}{{\ttfamily
+  arXiv:2003.07361 [hep-th]}}.
+
+\bibitem{Vladimirov}
+V.~S. Vladimirov, {\em {Methods of the theory of functions of many complex
+  variables}}.
+\newblock MIT Press: Cambridge, Massachusetts, 1966.
+
+\bibitem{seeley_1964}
+R.~T. Seeley, ``{Extension of $C^\infty$ Functions Defined in a Half Space},''
+  \href{http://dx.doi.org/10.2307/2034761}{{\em Proc.~Am.~Math.~Soc.}
+  {\bfseries 15} no.~4, (1964) 625}.
+
+\bibitem{wiki:Whitney_extension_theorem}
+Wikipedia,
+  ``{\href{https://en.wikipedia.org/wiki/Whitney_extension_theorem\#Extension_in_a_half_space}{Whitney
+  extension theorem}}.''.
+
+\end{thebibliography}\endgroup
