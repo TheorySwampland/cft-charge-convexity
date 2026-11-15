@@ -225,6 +225,8 @@ The density beta function is a concrete finite-\(N\) RG result, but not the comp
 
 The accompanying channel classification is maintained separately in [quartic channel](quartic-channel.md). Ordered contractions that are algebraically nonzero need their own large-\(N\) graph count before being called leading beta contributions. In particular, an open three-vertex contraction with no closed vector index loop can first appear at order \(N^{-2}\) in a beta function rather than order \(N^{-1}\).
 
+The subsequent [noncommuting calculation](noncommuting-running.md) performs that extension using the complete Jordan bilinear algebra and the charged critical limit. Its weak-coupling contraction is independently calibrated by [quartic running](quartic-running.md). The density formula here remains its commuting restriction; its rank-normal result alone is not a no-go theorem for the larger coupled model.
+
 The present result establishes failure of the restricted mediator ansatz as a generally closed density theory. It does not exclude special fixed points after adding the charged channel and all required couplings. Such a fixed point requires a simultaneous zero of the enlarged system.
 
 ## Reproduction

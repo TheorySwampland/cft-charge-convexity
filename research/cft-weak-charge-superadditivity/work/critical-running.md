@@ -146,7 +146,9 @@ The noncommuting chain couples the critical singlets to several vector bilinears
 
 The multi-flavor beta functions in [Aharony–Sharon, Section 6.2](https://arxiv.org/html/1905.07146#S6.SS2), impose a larger \(U(N_f)\) flavor symmetry and only two invariant quartics. They do not directly describe the four density structures above together with the critical charged channel. Its self-duality arguments likewise do not identify a fixed point of the present mass-chain action.
 
-## Missing calculation
+## Subsequent calculation
+
+The program below has now been carried out at leading \(1/N\) in [noncommuting running](noncommuting-running.md), using the complete [quartic channel](quartic-channel.md) and its [exact cubic calibration](quartic-running.md). The chosen source sample is not a zero; a bounded search finds other coupled [critical candidates](critical-fixed-point.md). Their self-consistent quantum branches and finite-\(N\) CFT interpretation remain separate requirements. The following formulation records the ingredients that were needed for this extension.
 
 A definite next calculation can use the auxiliary effective action
 
@@ -167,4 +169,4 @@ The logarithmic order-\(1/N\) correction requires:
 * Field and vertex renormalization, or equivalently the corresponding complete vector four-point calculation, to separate \(\beta_\tau\) from singlet anomalous dimensions and to determine the running mass ratios.
 * The local components in every symmetry-allowed quartic channel, including a check of the density rank restriction.
 
-The five dressed vector topologies identified in the single-channel paper organize this calculation, but their matrix contractions must be redone. Extracting only the local \(AY\) logarithm while holding all other ratios fixed would not establish a fixed point. No noncommuting sample has yet been shown to solve the resulting coupled beta equations.
+The five dressed vector topologies identified in the single-channel paper organize this calculation, with their noncommuting contractions evaluated in the subsequent note. Extracting only the local \(AY\) logarithm while holding all other ratios fixed would not establish a fixed point. The new numerical zeros solve the coupled leading equations, but do not by themselves establish a finite-\(N\) CFT.

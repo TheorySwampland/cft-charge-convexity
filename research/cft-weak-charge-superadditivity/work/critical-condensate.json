@@ -1,0 +1,35 @@
+{
+  "scope": "Bounded leading-N paired rank-one, C-preserving condensate search only; not an exclusion of general vector condensates or a CFT spectrum calculation.",
+  "input_rg_trial": 5,
+  "seed": 935,
+  "coordinate_bound": 100,
+  "max_nfev": 400,
+  "density_block_eigenvalues": [
+    -21.569530579527974,
+    -0.262218731182804,
+    0.26221873118280925,
+    21.569530579527974
+  ],
+  "density_block_determinant": 31.98960005425169,
+  "search": [
+    {
+      "block": [
+        0,
+        2
+      ],
+      "starts": 24,
+      "converged_hits": 0,
+      "best_residual": 0.4324911595383303
+    },
+    {
+      "block": [
+        1,
+        3
+      ],
+      "starts": 24,
+      "converged_hits": 0,
+      "best_residual": 0.37282897762091466
+    }
+  ],
+  "solutions": []
+}
