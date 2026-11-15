@@ -1,0 +1,12 @@
+{
+  "pid": 68471,
+  "status": "completed",
+  "state_file": "critical-flip-homotopy.json",
+  "updated_utc": "2026-11-15T16:31:13.018641+00:00",
+  "sequence": 77,
+  "s": 0.3602925656142467,
+  "arclength": 20.142889436092357,
+  "exec_session_id": 72642,
+  "command": "uv run work/critical_flip_homotopy.py --max-steps 100 --max-seconds 300 --max-arclength 20",
+  "stop_reason": "arclength_limit"
+}

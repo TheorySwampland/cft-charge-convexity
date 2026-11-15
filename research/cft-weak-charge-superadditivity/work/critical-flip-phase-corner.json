@@ -1,0 +1,350 @@
+{
+  "scope": "Structural massless-block obstruction at a supplied nearly degenerate beta zero; no beta search or gapped matching.",
+  "source": "critical-flip-homotopy-matching.json zero_crossing",
+  "supplied_beta_residual": 3.232843932211663e-09,
+  "records": [
+    {
+      "label": "numerical_zero_crossing",
+      "point": [
+        0.0,
+        0.0,
+        0.0,
+        0.0016184660363451897,
+        -2.9405479353705744e-05,
+        0.0,
+        0.0,
+        0.0,
+        -6.9282032302755,
+        -5.191269134119381e-06,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        5.191269134341425e-06,
+        -8.051570876577152e-06,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -6.928203230275507,
+        0.0
+      ],
+      "gap": {
+        "mass_coordinate": [
+          2.1827396842403432e-41,
+          -0.0002575856644027185,
+          0.0,
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "initial_mass_coordinate": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "residual_norm": 5.421010862427522e-20,
+        "nfev": 3,
+        "status": 1,
+        "message": "`gtol` termination condition is satisfied.",
+        "coordinate_bound": 300.0,
+        "max_nfev": 400,
+        "critical_real_amplitude": 0.9999999999999996,
+        "jacobian_singular_values": [
+          1.0001311629982965,
+          1.0000012814473047,
+          1.0000000002131078,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9999999997875746,
+          0.9998735336168068
+        ]
+      },
+      "physical_mass_block": [
+        [
+          0.7071067811865474,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.7071067811865474,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.00018214057003560454,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          -0.00018214057003560454,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "physical_signed_mass": [
+        -0.7071067811865474,
+        -0.00018214057003560454,
+        -0.00018214057003560454,
+        0.0,
+        0.0,
+        0.7071067811865474
+      ],
+      "finite_rank_tolerance_1e-8": 20,
+      "active_dimension_from_rank_plus_critical": 22,
+      "species3_mass_norm": 0.0,
+      "original_definite_chamber": {
+        "candidate_mass_coordinate": [
+          -2.7970682867903243e-47,
+          -0.0002575868699122288,
+          -0.0,
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.0,
+          0.0,
+          -3.300840001653463e-10,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "x_block_eigenvalue": [
+          -0.00018214165586418892,
+          0.0,
+          0.7071067811865474
+        ],
+        "y_block_eigenvalue": [
+          -0.7071067811865474,
+          -0.00018214118905491916,
+          0.0
+        ],
+        "inside_original_definite_chamber": false,
+        "linear_gap_jacobian_minimum_singular_value": 0.10265779084358287,
+        "linear_gap_residual": 2.6288324711675466e-20,
+        "scope": "Within this definite TR+C chamber the gap is exactly linear. An invertible linear map with a candidate outside the chamber excludes a root in that chamber, not other chambers or symmetry-breaking branches."
+      },
+      "matching_status": "Not attempted: massless heavy species, outside gapped determinant and smooth-Hessian assumptions."
+    },
+    {
+      "label": "exact_product_corner",
+      "point": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -6.928203230275509,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -6.928203230275509,
+        0.0
+      ],
+      "gap": {
+        "mass_coordinate": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "initial_mass_coordinate": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "residual_norm": 0.0,
+        "nfev": 1,
+        "status": 1,
+        "message": "`gtol` termination condition is satisfied.",
+        "coordinate_bound": 300.0,
+        "max_nfev": 400,
+        "critical_real_amplitude": 0.9999999999999996,
+        "jacobian_singular_values": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "physical_mass_block": [
+        [
+          0.7071067811865474,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.7071067811865474,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "physical_signed_mass": [
+        -0.7071067811865474,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7071067811865474
+      ],
+      "finite_rank_tolerance_1e-8": 6,
+      "active_dimension_from_rank_plus_critical": 8,
+      "species3_mass_norm": 0.0,
+      "original_definite_chamber": {
+        "candidate_mass_coordinate": [
+          0.0,
+          0.0,
+          -0.0,
+          0.0,
+          0.0,
+          0.9999999999999998,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          -0.0
+        ],
+        "x_block_eigenvalue": [
+          0.0,
+          0.0,
+          0.7071067811865474
+        ],
+        "y_block_eigenvalue": [
+          -0.7071067811865474,
+          0.0,
+          0.0
+        ],
+        "inside_original_definite_chamber": false,
+        "linear_gap_jacobian_minimum_singular_value": 0.10265779084358367,
+        "linear_gap_residual": 0.0,
+        "scope": "Within this definite TR+C chamber the gap is exactly linear. An invertible linear map with a candidate outside the chamber excludes a root in that chamber, not other chambers or symmetry-breaking branches."
+      },
+      "matching_status": "Not attempted: massless heavy species, outside gapped determinant and smooth-Hessian assumptions."
+    }
+  ],
+  "exact_argument": "Species3 has complete Sym(2) local finite coupling Gplus=-sqrt(48)I and Gminus=+sqrt(48)I, no cross coupling and no critical source. Its gap implies Mplus=+sqrt(48)/(2pi)|Mplus| and Mminus=-sqrt(48)/(2pi)|Mminus|. Since sqrt(48)!=2pi, both masses vanish."
+}

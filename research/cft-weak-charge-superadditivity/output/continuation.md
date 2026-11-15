@@ -1,0 +1,50 @@
+# Continuation handoff
+
+Owner ended this batch at its compute limit on 2026-11-15 and requested recording, commit, push and a paused goal. The conjecture remains unresolved. This record authorizes no further exploration until Owner resumes. Read [ENTRY.md](../ENTRY.md) in full on resumption, then [status.md](status.md); exploration agents must not read AGENTS2.md or edit AGENTS.md.
+
+## Result
+
+The strongest new counterexample mechanisms remain conditional. A protected three-dimensional planar branch has a positive inverse-charge coefficient, but no completed finite-\(N\) CFT with that globally minimizing branch is established. A four-dimensional noncommuting heavy-mass matrix has a positive complete finite threshold on a globally minimizing classical helix, but its induced metric and UV fixed point are unresolved. Neither supplies an admissible counterexample.
+
+The strongest exact new subclass result proves an additive charge lattice for every allowed closed R-circle in four-dimensional \(\mathcal N=4\) \(SU(N)\) Yang–Mills, \(N\ge2\), at all couplings. Singular nonabelian linear hyperkähler quotients also admit an aligned classical maximizer, though geometry alone does not prove the general full-spectrum minimum.
+
+All derived results remain pending external review. The task prioritizes exploration and minimal independent review; do not rerun unchanged checks absent a concrete concern.
+
+## Terminal calculation
+
+| Calculation | Terminal state | Durable record |
+| --- | --- | --- |
+| Original 23-coordinate homotopy | 77 steps, arclength \(20.142889\), \(s=0.3602926\), full beta norm \(5231.04\); no zero | [Record](../work/critical-flip-homotopy.json), [note](../work/critical-flip-homotopy.md) |
+| Matching-preserving seed homotopy | Reached numerical residual \(3.23\times10^{-9}\) and an exactly identifiable product corner; its gap is not the desired massive branch | [Record](../work/critical-flip-homotopy-matching.json), [note](../work/critical-flip-homotopy-matching.md) |
+| Exact product-corner analysis | Four linear zero modes have a positive cubic radial polynomial; locally isolated at leading \(1/N\) | [Corner](../work/critical-flip-corner.md), [exact cubic certificate](../work/critical-flip-center.md) |
+| Original-path phase probes | \(b/N^2=+48.5235\) at a quarter probe, then \(-284.140\) at a half probe; both remain in the original gapped mass chamber | [Phase analysis](../work/critical-flip-phase.md) |
+| Exact 17-coordinate enhanced-flavor homotopy | 74 steps, arclength \(20.0979232\), \(s=0.00714184\), full beta norm \(53.7335152\); omitted beta components identically zero; no zero | [Record](../work/critical-flip-homotopy-flavor.json), [note](../work/critical-flip-homotopy-flavor.md) |
+| Correction from saved 17-coordinate terminal state | Nine accepted steps, full beta norm \(0.69228807\), largest coordinate \(500\); stopped at declared bound, no finite zero | [Record](../work/critical-flip-homotopy-flavor-continuation.json), [note](../work/critical-flip-homotopy-flavor-continuation.md) |
+| Inferred inverse-coupling boundary | One evaluation completed before the stop instruction: rank-four critical projector, full beta norm \(6.97\times10^{-14}\) | [Boundary record](../work/critical-flip-homotopy-flavor-limit.json); exact classification, Jacobian, physical gap and coefficient remain uncomputed |
+
+All these numerical processes are terminal. The original arclength records are preserved separately from the correction and boundary evaluation; the correction records its parent hash. Files named with a live suffix contain terminal process bookkeeping, not active jobs. Do not restart a solve because its old session or observation window has expired. The unit's temporary directory is preserved locally and untracked; no uncommitted scratch was moved or cleared.
+
+## Route state
+
+* **Charged-flip completion.** [RG sign geometry](../work/critical-rg-sign.md) gives eleven exact matching-preserving deformations and the closed seventeen-coordinate enhanced-flavor restriction. The smaller algebra is the doubled \(\operatorname{Sym}_4\oplus\operatorname{Sym}_2\) algebra. Its seed retains the positive coefficient \(B=0.00848880215\ldots\), with twenty-four active source directions. New points need their own gap, active-rank and auxiliary analysis. The [RG contraction theorem](../work/critical-rg-contraction.md) excludes a nonzero finite-quartic zero with norm at most \(4\sqrt2\) under its projector hypothesis. It does not settle strong coupling.
+* **Product corner.** The exact corner has only \(x_8=x_{21}=-\sqrt{48}\) nonzero in the existing chart. The free charge-two species and massless gap prevent transferring the positive seed's matching. [Finite-\(N\) protection](../work/critical-flip-corner-protection.md) records current-product identities, but the precise scaling-operator identification for two center directions remains open. Do not promote leading-\(1/N\) isolation to an all-orders theorem.
+* **Four-dimensional matrix matching.** [Complete matching](../work/kahler-matrix-loop-matching.md) includes bosons, fermions, the flavor connection, curvature and ordinary vacuum subtraction. At the bounded-charge geometry with \(\nu^2=48/49\), \(C=0.0056558659756\ldots>0\). The full classical bosonic energy is globally minimized by the light helix. The one-loop two-derivative metric has a logarithm and shape dependence; it precedes the finite term and cannot be discarded. Gauge-invariant weight-one singlet coordinates cannot be an interacting unitary SCFT. The optional finite quotient is only bundle geometry, without anomaly cancellation or a UV construction.
+* **Actual rational-beta candidate.** [Finite-rank calculation](../work/beta-moduli-finite-n.md) and [literature scope](../work/beta-moduli-literature.md) show that the \(SU(n)\) branch has six actual local complex moduli, not just the three clock/shift coordinates. At \(SU(3)\), \(\beta=1/3\), the one-loop shape-dependent metric makes the balanced flavor orbit quadratically maximal and therefore nonsaturated in the scalar logarithm. Other global maximizing orbits on the six-field branch remain unclassified. Large-rank \(U(N)\) flatness statements cannot replace this calculation.
+* **Hyperkähler route.** [Singular quotient theorem](../work/hyperkahler-stratum.md) treats orbit-type strata and their compact limiting points for linear quotients. It supplies a protected tower at the classical slope. [N4 Yang–Mills](../work/hyperkahler-stratum-n4.md) separately obtains full equality from a superalgebra lower bound, including all spins and parities.
+* **Crossing route.** [Charged coefficient](../work/current-charged-ray-coefficient.md) proves that the homogeneous scalar ray remains positive at all levels with arbitrary strength for external dimension four; dimension three has maximum strength nine. [Line positivity](../work/current-charged-ray-line.md) also holds at all levels. These are scalar four-point data, not full CFTs. At dimension four the current coefficient is \(M\), while the total spin-two coefficient is \(2M/3\); fixing the latter removes the apparent freedom. Mixed Ward identities and higher-spin constraints were not supplied.
+* **Earlier route retained.** Product-tail oscillations and the positive exponentially small local quantum-mechanical model remain obstructions to purely asymptotic or operator-theoretic shortcuts, not CFT counterexamples. The planar wrapping analogue has finite-rank trace and transverse-mass obstructions. The regular nonlinear winding completion and a quantitative charged spectral-moment estimate remain open. See the linked route records in [status.md](status.md).
+
+## Next step
+
+1. First assess the saved rank-four inverse-coupling boundary analytically. Identify the exact product or interacting theory, complete critical projector and active support. Solve its own gap before investing in a new beta search. If it is massless or has a cheaper protected tower, record that obstruction and redirect. A small numerical beta residual alone is insufficient.
+2. Pursue a fixed-point completion of the positive four-dimensional matrix threshold with the full induced metric. The rational-beta six-field geometry is a concrete remaining option, but the already excluded balanced orbit should not be re-explored as if flat.
+3. For a proof route, combine total stress normalization and mixed current/stress constraints with charged crossing. Scalar positivity alone is now explicitly insufficient in a broader range. In hyperkähler flavor theories, seek the missing full-spectrum lower bound rather than repeating geometric alignment.
+4. Keep the fixed-finite-\(N\) exponentially small correction question available as an independent route. A planar energy correction or protected normalization effect is not the required exact unprotected ground-energy correction.
+
+Every candidate must be one complete fixed CFT satisfying the input assumptions and must address the minimum over every spin, parity and other charge. Defeating arbitrarily large charge units across a family, or proving only an EFT branch spectrum, does not settle the target.
+
+## Validation
+
+The batch's new exact corner/cubic, RG contraction, matrix-loop and bounded-geometry calculations were executed by their owning routes. The finite-rank spectrum agreed with direct adjoint matrices for \(n=3,4,5\) to below \(8\times10^{-15}\); the six-modulus chart and singular SU3 quotient checks also passed. Commands and assumptions are in the corresponding notes and scripts. The homotopy and phase JSONs preserve completed numerical observations, not interval certificates.
+
+The wrap-up performs artifact parsing, local-link checks and whitespace checks only. Scientific checks already completed are not repeated. Commit and push include the durable work and terminal records, while local temporary material is preserved. The final agent audit found no running subagent; all numerical process handles are terminal. The goal is to be paused at Owner's request after synchronization.

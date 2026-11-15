@@ -1,0 +1,25 @@
+{
+  "scope": "Conditioning of two newly constructed points; no root search.",
+  "record": [
+    {
+      "name": "full_constant_matching_endpoint",
+      "dimension": 23,
+      "residual_norm": 9319.143248444741,
+      "jacobian_minimum_singular_value": 2.5797549086708487,
+      "jacobian_maximum_singular_value": 1892.8046460889434,
+      "condition_number": 733.7149121131672,
+      "newton_step_norm": 43.85926216802357,
+      "linear_residual_floor": 6.773420415488125e-12
+    },
+    {
+      "name": "enhanced_flavor_boundary",
+      "dimension": 17,
+      "residual_norm": 7523.762489082544,
+      "jacobian_minimum_singular_value": 0.2964256125784957,
+      "jacobian_maximum_singular_value": 1708.7918088139315,
+      "condition_number": 5764.656413964332,
+      "newton_step_norm": 92.26510144727798,
+      "linear_residual_floor": 6.296659473400222e-12
+    }
+  ]
+}

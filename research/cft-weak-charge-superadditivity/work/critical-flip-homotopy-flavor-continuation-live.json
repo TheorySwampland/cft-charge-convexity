@@ -1,0 +1,11 @@
+{
+  "pid": 82373,
+  "status": "completed",
+  "state_file": "critical-flip-homotopy-flavor-continuation.json",
+  "updated_utc": "2026-11-15T16:49:35.903368+00:00",
+  "sequence": 9,
+  "full_beta_residual": 0.6922880735251705,
+  "exec_session_id": 34224,
+  "command": "uv run work/critical-flip-homotopy-flavor-continuation.py",
+  "stop_reason": "coordinate_bound_approach"
+}

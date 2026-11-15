@@ -1,0 +1,12 @@
+{
+  "pid": 72931,
+  "status": "completed",
+  "state_file": "critical-flip-homotopy-matching.json",
+  "updated_utc": "2026-11-15T16:36:58.036760+00:00",
+  "sequence": 25,
+  "s": -0.00011398871517855565,
+  "arclength": 5.382718351461381,
+  "stop_reason": "zero_crossing_corrected",
+  "exec_session_id": 28722,
+  "command": "uv run work/critical_flip_homotopy.py --seed-point-file critical-rg-sign.json --name critical-flip-homotopy-matching --max-steps 100 --max-seconds 300 --max-arclength 20"
+}

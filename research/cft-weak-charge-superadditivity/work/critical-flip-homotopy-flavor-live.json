@@ -1,0 +1,12 @@
+{
+  "pid": 78508,
+  "status": "completed",
+  "state_file": "critical-flip-homotopy-flavor.json",
+  "updated_utc": "2026-11-15T16:45:58.147515+00:00",
+  "sequence": 74,
+  "s": 0.007141840964237151,
+  "arclength": 20.097923198079535,
+  "exec_session_id": 24541,
+  "command": "uv run work/critical-flip-homotopy-flavor.py --max-steps 100 --max-seconds 300 --max-arclength 20",
+  "stop_reason": "arclength_limit"
+}
