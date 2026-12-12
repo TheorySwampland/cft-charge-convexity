@@ -15,7 +15,7 @@ The weak charge conjecture asks for one theory-dependent positive integer $k$ su
     f((m+n)k)\ge f(mk)+f(nk)\qquad(m,n\ge1).
 \end{equation*}
 This includes the first multiple and arbitrarily unequal pairs.
-The stronger order-one requirement is ruled out by Sharon and Watanabe \arxiv{2301.08262v3}.
+The stronger $O(1)$ requirement is ruled out by Sharon and Watanabe \arxiv{2301.08262v3}.
 The weak question is stated in Cuomo, Rastelli and Sharon \arxiv{2406.19441v2}, §3.6.
 
 The paper proves this inequality and occupation for the invariant subspace of a mixed free Fock system under an arbitrary compact flavour group.
@@ -40,37 +40,37 @@ These two facts let us compare minima even when they come from different represe
 \newpage
 \notehead{How large a unit is needed}
 
-For any finite generating family of surviving labels, let $W$ consist of its distinct positive charges and $\widehat W$ of its distinct nonzero charge magnitudes.
+For any finite generating family of surviving labels, let $W$ consist of its distinct positive charges and $\widehat{W}$ of its distinct nonzero charge magnitudes.
 Both of the following units work.
 \begin{equation*}
     k=\max(1,|W|-1)\operatorname{lcm}(W),\qquad
-    \widehat k=\max(1,|\widehat W|-2)\operatorname{lcm}(\widehat W).
+    \widehat{k}=\max(1,|\widehat{W}|-2)\operatorname{lcm}(\widehat{W}).
 \end{equation*}
-The first count uses the diagonal case of the packing bound in Hà and Trung (\arxiv{1808.05899v2}, Theorem 4.1).
-The second uses lattice decomposition after setting aside opposite pairs.
-The existence of a suitable Veronese degree is classical.
+Hà and Trung (\arxiv{1808.05899v2}, Theorem 4.1) give a packing bound whose diagonal case yields the first count.
+The second uses classical lattice decomposition after setting aside opposite pairs.
 For a general compact group both formulas require the generators.
 For diagonal actions given by a finite abelian constraint and integer rows, bounded zero-sum enumeration produces them, after which one evaluates the charge on the kernel.
 
-Two tests explain the distinction between a sufficient and a least unit.
-Four conjugate fermion pairs with prescribed mode energies have $L=60$, but $f(60)=61$ and $f(120)=120$.
-Using absolute values gives a working unit of $120$.
-These towers test a discrete spectrum, without a claim of local CFT realization.
-In the other direction, a three-dimensional free complex scalar doublet and a Dirac doublet projected to flavour $SU(2)$ singlets give $W=\{1,2,3\}$ and $k=12$ for a natural generating set.
-Using absolute values gives $6$.
-The particle charges before projection are $1/2$ and $3/2$.
-The exact minimum satisfies
+Four conjugate fermion pairs can give $L=60$ but $f(60)=61$ and $f(120)=120$.
+The second rule gives a working unit of $120$.
+For each $t\ge 2$, there is one spectrum with $t+2$ pairs for which $ML$ works exactly when the positive integer $M$ is at least $t$.
+The construction assigns mode energies to the arithmetic examples of Muller and Paemurru (\arxiv{2510.03036v2}).
+This sharpness concerns multiples of $L$ in discrete spectra.
+It imposes no lower bound on arbitrary CFT units.
+
+A three-dimensional free complex scalar doublet and a Dirac doublet with particle charges $1/2$ and $3/2$ illustrate the opposite possibility.
+After projection to flavour $SU(2)$ singlets the two rules give $12$ and $6$ for a natural generating set, yet
 \begin{equation*}
     f(1)=f(2)=\tfrac{3}{2},\qquad f(4)=3,\qquad f(6)=4 .
 \end{equation*}
 These values rule out units one and two.
-When both multipliers are odd, the proof can compare different labels even if the original one cannot be split. This shows that three works for every pair.
+Comparing alternative labels when both multipliers are odd shows that three works for every pair.
 
 \notehead{Implication for interacting theories}
 
 For a faithful internal torus with local currents, the local fields invariant under the kernel of a primitive character $v$ form another theory.
 Its charge-$n$ minimum is the original minimum at the full vector $nv$.
-Thus a theorem valid for every admissible theory would also control every integral charge ray.
+The universal single-charge assertion is therefore equivalent to its version for every integral ray.
 Within one parent theory, fixing just one charge can give a lower minimum.
 
 The three-dimensional moduli-space bound of Popov and Sharon \arxiv{2607.28726v1} controls a constant term after minimizing over other charges.
@@ -80,6 +80,6 @@ The general interacting question remains open.
 
 \notehead{Verification}
 
-Lean covers integer splitting, diagonal invariant occupations, effective generators and signed convolution, including the failure at $60+60$.
+Lean covers integer splitting, diagonal invariant occupations, effective generators, signed convolution and the exact threshold for the fermion towers.
 The general compact-group proof, the least unit in the doublet example and the local fixed-point argument are on paper.
 There is no Comparator acceptance for the full CFT conjecture.

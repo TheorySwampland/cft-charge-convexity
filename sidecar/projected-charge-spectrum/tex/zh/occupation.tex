@@ -1,4 +1,4 @@
-\section{对角作用下荷单位的计算}\label{sec:occupation}
+\section{对角投影与荷单位的大小}\label{sec:occupation}
 
 计算 $k$ 时，要分清可以从何种数据出发。
 对一般紧群，式 \eqref{eq:unit} 从不变标签的一个有限生成系出发。
@@ -10,10 +10,10 @@
 有限种类集记作 $I=B\sqcup F$，现在每种粒子的味空间均为一维。
 允许 $j=1,2,\ldots$ 对应的能量 $e_{ij}$ 为任意非负非降序列。
 配置 $c$ 为每种玻色子选取模式的有限多重集，为每种费米子选取模式的有限子集。
-以 $x(c)\in\mathbb N_0^I$ 记录各自的大小，$H(c)$ 是按重数求和的能量。
-给定阿贝尔群 $A$ 和加法映射 $\chi\colon\mathbb N_0^I\to A$，要求
+以 $x(c)\in\mathbb{N}_0^I$ 记录各自的大小，$H(c)$ 是按重数求和的能量。
+给定阿贝尔群 $A$ 和加法映射 $\chi\colon\mathbb{N}_0^I\to A$，要求
 \begin{equation}\label{eq:kernel}
-    x(c)\in\Gamma=\ker\chi,\qquad Q\colon\Gamma\longrightarrow\mathbb Z
+    x(c)\in\Gamma=\ker\chi,\qquad Q\colon\Gamma\longrightarrow\mathbb{Z}
 \end{equation}
 其中 $Q$ 可加且取到某个正值。
 当紧阿贝尔群作对角作用时，取 $A$ 为它的特征群，$\chi(x)$ 为单粒子特征按重数 $x$ 所作的和。
@@ -41,7 +41,7 @@
     +\sum_{i\in F}\sum_{j=1}^{x_i}e_{ij}\right).
 \end{equation}
 由 $\Gamma$ 的任一有限生成系按 \eqref{eq:unit} 算得的单位均满足 \eqref{eq:weak}。
-若 $A=T\times\mathbb Z^d$ 且 $T$ 有限，则由坐标向量在 $\chi$ 下的像和 $T$ 的群运算便可算出一个生成系。
+若 $A=T\times\mathbb{Z}^d$ 且 $T$ 有限，则由坐标向量在 $\chi$ 下的像和 $T$ 的群运算便可算出一个生成系。
 进一步计算荷单位须能在该生成系上求出 $Q$ 的值。
 \end{theorem}
 
@@ -87,40 +87,43 @@
 在应用 \eqref{eq:unit} 之前精简生成系，有时比缩小中间枚举的上界更能改善所得荷单位。
 
 \begin{remark}[核上的荷]\phantomsection\label{rem:half}
-设玻色占据数为 $a,\bar a$，费米占据数为 $b,\bar b$，并令
+设玻色占据数为 $a,\bar{a}$，费米占据数为 $b,\bar{b}$，并令
 \begin{equation*}
-    a-\bar a+b-\bar b=0,\qquad
-    Q=\tfrac{1}{2}(a-\bar a-b+\bar b)=a-\bar a .
+    a-\bar{a}+b-\bar{b}=0,\qquad
+    Q=\tfrac{1}{2}(a-\bar{a}-b+\bar{b})=a-\bar{a} .
 \end{equation*}
-将 $a,b$ 中的一项与 $\bar a,\bar b$ 中的一项配对，所得四种配对生成整个核。
+将 $a,b$ 中的一项与 $\bar{a},\bar{b}$ 中的一项配对，所得四种配对生成整个核。
 按上述顺序，四个荷依次为 $0,1,-1,0$，所以 $k=1$。
 当 $q>0$ 时，逐坐标最小的占据为 $(q,0,0,q)$。
 最低能量是 $q$ 个第一模玻色子的能量加上共轭费米子的前 $q$ 个不同模的能量。
 每个单粒子本身都在核外。
 \end{remark}
 
-\input{zh/capacity.tex}
-
 \subsection{对各因子的荷取小后还能保留什么}
 
 有限乘积理论取对角圆周时，精确最低能量是一个加权下确界卷积。
 物理圆周须作忠实归一化，所以各因子圆周都忠实时，要先约去非零系数的最大公因数。
 下面的算术结论则允许系数有公因数。
-设 $a_i\in\mathbb Z$ 不全为零，$f_i\colon\mathbb Z\to[0,\infty)$ 是处处有限的偶函数，在零点为零，且在整个 $\mathbb N_0$ 上超可加。
+设 $a_i\in\mathbb{Z}$ 不全为零，$f_i\colon\mathbb{Z}\to[0,\infty)$ 是处处有限的偶函数，在零点为零，且在整个 $\mathbb{N}_0$ 上超可加。
 则
 \begin{equation}\label{eq:product}
-    F(q)=\inf_{\substack{x\in\mathbb Z^I\\ \sum_i a_i x_i=q}}\sum_i f_i(x_i)
+    F(q)=\inf_{\substack{x\in\mathbb{Z}^I\\ \sum_i a_i x_i=q}}\sum_i f_i(x_i)
 \end{equation}
 满足 \eqref{eq:weak}，其中在 \eqref{eq:unit} 中取 $W=\{|a_i|\mid a_i\ne 0\}$。
 乘数 $M$ 中也可以按重数计入所有非零系数。
 提升后的权正负成对，所以 \eqref{eq:absolute} 给出乘数 $\max(1,|W|-2)$，而 $L$ 不变。
 
-事实上，把 $x_i$ 写成 $p_i-n_i$，其中 $p_i,n_i\in\mathbb N_0$，并赋予这对占据数能量 $f_i(p_i)+f_i(n_i)$。
+事实上，把 $x_i$ 写成 $p_i-n_i$，其中 $p_i,n_i\in\mathbb{N}_0$，并赋予这对占据数能量 $f_i(p_i)+f_i(n_i)$。
 这样提升后的能量是超可加的。
 在非负半轴上，非负性和超可加性蕴含单调性。
 因此由偶性得到 $f_i(p_i-n_i)\le f_i(p_i)+f_i(n_i)$，取 $x_i$ 的正负部时等号成立。
 两个取小问题等价，可以在提升后的幺半群上应用定理~\ref{thm:split}。
 若直接对 $f_i$ 的任意带符号自变量使用 \eqref{eq:super}，则缺少依据。
+
+对于能量序列相同、荷为 $\pm a_i$ 的一对共轭自由粒子，固定净粒子数 $x_i$。
+成对移除粒子与反粒子不改变 $x_i$，也不增加能量。
+余下 $|x_i|$ 个粒子的能量，玻色情形下至少为 $|x_i|e_{i1}$，费米情形下至少为 $\sum_{j=1}^{|x_i|}e_{ij}$。
+式 \eqref{eq:config} 中的填充可以取到这些值，所以用它们作 $f_i$，\eqref{eq:product} 就精确给出了对两种符号的全部模式取小的结果。
 
 若只要求各因子在某个子格上超可加，结论就可能失效。
 考虑偶函数列 $h(0)=0$，对非零偶数 $t$ 取 $h(t)=t^2$，对奇数 $t$ 取 $h(t)=|t|+1$。
@@ -138,3 +141,6 @@
 故在每个正偶数 $q$ 处都有 $F(2q)<2F(q)$，而每个候选子格都含有正偶数。
 这一障碍只针对抽象数列。
 要在局域场论中实现它们还需额外结构。
+
+\input{zh/capacity.tex}
+\input{zh/tower.tex}

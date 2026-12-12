@@ -48,15 +48,20 @@
 % Keep section-based numbering on installations with only amsthm.
 \IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{
     \usepackage{amsthm}
+    \newtheoremstyle{paperclaim}{\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+    \newtheoremstyle{papernote}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{.}{ }{}
+    \theoremstyle{paperclaim}
     \newtheorem{definition}{Definition}[section]
     \newtheorem{lemma}[definition]{Lemma}
     \newtheorem{theorem}[definition]{Theorem}
     \newtheorem{statement}[definition]{Statement}
-    \theoremstyle{remark}
+    \theoremstyle{papernote}
     \newtheorem*{remark}{Remark}
     \newtheorem*{fact}{Fact}
-    \newenvironment{derivation}[1][Derivation]{\begin{proof}[#1]}{\end{proof}}
 }
+\ifdefined\derivation\else
+    \newenvironment{derivation}[1][Derivation]{\begin{proof}[#1]}{\end{proof}}
+\fi
 \ifChinese
     \patchcmd{\theorem}{{Theorem}}{{定理}}{}{\PackageError{article}{Theorem translation failed}{}}
     \patchcmd{\lemma}{{Lemma}}{{引理}}{}{\PackageError{article}{Lemma translation failed}{}}

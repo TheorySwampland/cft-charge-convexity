@@ -1,0 +1,69 @@
+\subsection{乘数的精确阈值}
+
+容量机制可以使同一个固定谱中的多个候选单位失效。
+下述结论比较的范围限定为最小公倍数的正整数倍。
+
+\begin{theorem}\label{thm:sharp}
+对每个整数 $t\ge 2$，都存在由 $t+2$ 对共轭费米子构成的系统，各对的正整数荷互不相同，最小公倍数为 $L$，每对的正负粒子能量序列相同，且对任意正整数 $M$，单位 $ML$ 可行当且仅当 $M\ge t$。
+这些能量序列为正、非降且趋于无穷。每个整数荷扇区都有态。对各共轭对的最低能量作带符号卷积时，阈值也相同。
+因此在这类谱中，若只问 $L$ 的正倍数中首个可行单位的一致上界，式 \eqref{eq:absolute} 的乘数已经最优。
+\end{theorem}
+
+\begin{proof}
+采用 Muller 与 Paemurru 的算术族 \cite[例~1.25、引理~8.5 及定理~8.7(b)]{MP}。
+下面重述同余论证，说明它如何决定额外的能量代价。
+取 $d_1=2$，按 $d_{i+1}=1+\prod_{j=1}^i d_j$ 递推至 $d_t$。
+记 $P=\prod_{i=1}^t d_i$，再添 $d_*=P-1$，令 $L=P(P-1)$。
+对 $i\in J=\{1,\ldots,t,*\}$，各 $d_i$ 两两互素，因为每个新项模所有先前的项都同余于 $1$ 或 $-1$。
+由递推式作望远镜求和，得 $\sum_{i=1}^t 1/d_i=1-1/P$。
+取荷与容量为
+\begin{equation*}
+    a_0=c_0=1,\qquad
+    a_i=L/d_i,\quad c_i=d_i-1\quad(i\in J).
+\end{equation*}
+这些荷互不相同，且每个因子 $d_i$ 都整除所有 $j\in J\setminus\{i\}$ 对应的 $a_j$，故最小公倍数是 $L$。
+另有 $\sum_{i\in J}a_i=L+1$ 和 $a\cdot c=tL$。
+
+令 $C=t d_*$，取 $p_*=1$，对 $i\ne *$ 取 $p_i=C$，并记 $h=c+(t-1)d_*\,\mathbf{e}_*$，其中 $\mathbf{e}_*$ 是特殊坐标的单位向量。
+两种符号都给第 $j\ge1$ 个模赋予能量
+\begin{equation*}
+    e_{ij}=C a_i+p_i\mathbf{1}_{\{j>c_i\}}+\max(0,j-h_i).
+\end{equation*}
+最后一项让能量序列趋于无穷。
+荷为一的种类及其共轭种类保证每个整数荷扇区都有态。
+对满足 $1\le s<2t$ 的整数 $s$，我们证明如下精确公式
+\begin{equation}\label{eq:penalty}
+    f(sL)-CsL=
+    \begin{cases}
+        (s-1)d_*+1,&1\le s<t,\\
+        (s-t)d_*,&t\le s<2t .
+    \end{cases}
+\end{equation}
+
+事实上，每个荷为 $q$ 的配置能量至少为 $Cq$。
+当 $1\le s<t$ 时，取 $s d_*$ 个特殊种类的正荷粒子。
+当 $s=t+b$ 且 $0\le b<t$ 时，取占据数 $c+b d_*\,\mathbf{e}_*$。
+从最低模起填充就实现了 \eqref{eq:penalty} 右侧的两个值，二者均严格小于 $C$。
+
+任何超出 $Cq$ 不足 $C$ 的竞争配置都没有反粒子，因为一个反粒子就使额外代价至少增加 $2C$。
+对 $i\ne *$，其正荷占据数满足 $x_i\le c_i$。
+若 $x_0=0$，将 $a\cdot x=sL$ 模 $d_i$，利用 $a_i$ 在模 $d_i$ 下可逆，得到对每个 $i\in J$ 都有 $d_i\mid x_i$。
+因此只剩特殊种类，额外代价至少为 $(s-1)d_*+1$。
+若 $x_0=1$，则对 $x-c$ 作同样的论证。
+于是对 $1\le i\le t$ 有 $x_i=c_i$，且 $x_*=c_*+b d_*$，其中 $b\ge0$。
+这就要求 $s=t+b$，额外代价至少为 $b d_*$。
+两种情形合起来证明了 \eqref{eq:penalty}。
+
+对任一 $1\le M<t$，取 $u=M\lfloor(t-1)/M\rfloor$ 为严格小于 $t$ 的最大 $M$ 倍数。
+于是 $0<u<t\le u+M\le 2u$，故 \eqref{eq:penalty} 对每个这样的 $M$ 给出相同的严格违背量
+\begin{equation}\label{eq:defect}
+    2f(uL)-f(2uL)=(t-2)d_*+2>0 .
+\end{equation}
+这在同一固定谱上给出了两个相等的 $ML$ 正倍数，它们违反所需不等式。
+反之，在 \eqref{eq:absolute} 的论证中取 $\widehat{r}=t+2$，可知所有整数 $M\ge t$ 都适用。
+由 \eqref{eq:product} 中的共轭对归约，它与卷积的最低值相同。
+\end{proof}
+
+这一算术障碍在加权 Veronese 问题中已有先例。
+这里用一组固定的模能量把它转化为 \eqref{eq:penalty} 中的两段最低谱。
+这一构造既未给出 $L\mathbb{Z}$ 以外任意单位的下界，也未妨碍 CFT 中可行单位的存在。

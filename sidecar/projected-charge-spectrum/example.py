@@ -1,4 +1,4 @@
-"""Finite checks of the mixed SU(2) doublet and the four fermion towers.
+"""Finite checks of the mixed SU(2) doublet and conjugate fermion towers.
 
 The character calculation counts each colour, oscillator and antiparticle.
 No statistical signs are inserted in the trace. The label calculation uses
@@ -8,7 +8,7 @@ only the reduced formula. Energies and charges are doubled in the character.
 from collections import defaultdict
 from fractions import Fraction
 from itertools import accumulate, product
-from math import comb, lcm
+from math import comb, lcm, prod
 
 CUTOFF = 24  # twice the largest energy kept
 
@@ -99,6 +99,49 @@ def four_towers():
     print(f"Four towers: f({unit}) = {best[unit]}, f({2 * unit}) = {best[2 * unit]}.")
 
 
+def penalty_branches(t):
+    """Enumerate all configurations of excess strictly below C, without modular tests."""
+    denominators = [2]
+    for _ in range(t - 1):
+        denominators.append(prod(denominators) + 1)
+    denominators.append(prod(denominators) - 1)
+    special = denominators[-1]
+    unit = prod(denominators)
+    rate = t * special
+    weights = [1] + [unit // d for d in denominators]
+    caps = [1] + [d - 1 for d in denominators]
+    assert lcm(*weights) == unit and len(set(weights)) == t + 2
+    costs = {0: 0}
+    for i, (w, c) in enumerate(zip(weights, caps)):
+        p = 1 if i == t + 1 else rate
+        h = c + (t - 1) * special if i == t + 1 else c
+        for sign in (-1, 1):
+            choices = {0: 0}
+            extra = 0
+            j = 0
+            while extra < rate:
+                j += 1
+                energy = rate * w + p * (j > c) + max(0, j - h)
+                extra += energy - rate * sign * w
+                if extra < rate:
+                    choices[sign * j * w] = extra
+            current = {}
+            for q, u in costs.items():
+                for b, v in choices.items():
+                    if u + v < rate:
+                        current[q + b] = min(current.get(q + b, rate), u + v)
+            costs = current
+    found = [costs[s * unit] for s in range(1, 2 * t)]
+    expected = [(s - 1) * special + 1 if s < t else (s - t) * special
+                for s in range(1, 2 * t)]
+    assert found == expected
+    for multiplier in range(1, t):
+        u = multiplier * ((t - 1) // multiplier)
+        assert 0 < u < t <= 2 * u
+        assert 2 * costs[u * unit] - costs[2 * u * unit] == (t - 2) * special + 2
+    print(f"{t+2} pairs, L = {unit}, excess at positive multiples through {2*t-1}: {found}.")
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run with Python assertions enabled")
@@ -118,6 +161,8 @@ def main():
         print(f"{q:2d}  {str(Fraction(d, 2)):>4}   {counts[q]}")
     print(f"Matched all minima through energy {CUTOFF // 2} and checked {checks} ordered pairs.")
     four_towers()
+    for t in (2, 3):
+        penalty_branches(t)
 
 
 if __name__ == "__main__":

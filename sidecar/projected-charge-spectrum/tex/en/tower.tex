@@ -1,0 +1,69 @@
+\subsection{An exact threshold for the multiplier}
+
+The capacity mechanism can defeat several candidate units in one fixed spectrum.
+The restriction to multiples of the least common multiple in the following statement is essential to its meaning.
+
+\begin{theorem}\label{thm:sharp}
+For each integer $t\ge 2$ there is a system of $t+2$ conjugate fermion pairs, with distinct positive integer charges of least common multiple $L$ and identical energy lists for opposite signs, such that a unit $ML$ with $M$ a positive integer works if and only if $M\ge t$.
+The lists are positive, nondecreasing and divergent. Every integer charge is occupied. The same threshold holds for the signed convolution of the pair minima.
+Thus the multiplier in \eqref{eq:absolute} is sharp as a uniform bound on the first working multiple of $L$ in this class of spectra.
+\end{theorem}
+
+\begin{proof}
+We use the arithmetic family of Muller and Paemurru \cite[Example~1.25, Lemma~8.5 and Theorem~8.7(b)]{MP}.
+We recall the congruence argument to show how it determines the energy penalty.
+Take $d_1=2$ and $d_{i+1}=1+\prod_{j=1}^i d_j$ up to $d_t$.
+Write $P=\prod_{i=1}^t d_i$, append $d_*=P-1$ and put $L=P(P-1)$.
+The $d_i$ for $i\in J=\{1,\ldots,t,*\}$ are pairwise coprime, since each new entry is congruent to $1$ or $-1$ modulo all earlier entries.
+The recurrence telescopes to $\sum_{i=1}^t 1/d_i=1-1/P$.
+Use the charges and capacities
+\begin{equation*}
+    a_0=c_0=1,\qquad
+    a_i=L/d_i,\quad c_i=d_i-1\quad(i\in J).
+\end{equation*}
+The charges are distinct, with least common multiple $L$ since each factor $d_i$ divides every $a_j$ for $j\in J\setminus\{i\}$.
+Also $\sum_{i\in J}a_i=L+1$ and $a\cdot c=tL$.
+
+Let $C=t d_*$, set $p_*=1$ and $p_i=C$ for $i\ne *$, and take $h=c+(t-1)d_*\,\mathbf{e}_*$, where $\mathbf{e}_*$ is the special coordinate vector.
+For both signs give mode $j\ge1$ energy
+\begin{equation*}
+    e_{ij}=C a_i+p_i\mathbf{1}_{\{j>c_i\}}+\max(0,j-h_i).
+\end{equation*}
+The last term provides a divergent tail.
+The charge-one species and its conjugate populate every integer sector.
+For integers $s$ with $1\le s<2t$, we claim the exact formula
+\begin{equation}\label{eq:penalty}
+    f(sL)-CsL=
+    \begin{cases}
+        (s-1)d_*+1,&1\le s<t,\\
+        (s-t)d_*,&t\le s<2t .
+    \end{cases}
+\end{equation}
+
+Indeed every configuration at charge $q$ has energy at least $Cq$.
+For $1\le s<t$ take $s d_*$ particles of the special positive species.
+For $s=t+b$ with $0\le b<t$, take the counts $c+b d_*\,\mathbf{e}_*$.
+Filling the initial modes gives the right-hand sides of \eqref{eq:penalty}, both strictly below $C$.
+
+Any competitor with excess less than $C$ has no antiparticles, since even one adds at least $2C$ to the excess.
+Its positive counts $x_i$ satisfy $x_i\le c_i$ for $i\ne *$.
+If $x_0=0$, reduction of $a\cdot x=sL$ modulo $d_i$ gives $d_i\mid x_i$ for every $i\in J$, because $a_i$ is invertible modulo $d_i$.
+Only the special species remains, and it pays at least $(s-1)d_*+1$.
+If $x_0=1$, apply the same argument to $x-c$.
+Then $x_i=c_i$ for $1\le i\le t$ and $x_*=c_*+b d_*$ with $b\ge0$.
+This forces $s=t+b$ and costs at least $b d_*$ in excess.
+These cases prove \eqref{eq:penalty}.
+
+For any $1\le M<t$, let $u=M\lfloor(t-1)/M\rfloor$ be its largest multiple strictly below $t$.
+Then $0<u<t\le u+M\le 2u$, so \eqref{eq:penalty} gives the same strict defect for every such $M$,
+\begin{equation}\label{eq:defect}
+    2f(uL)-f(2uL)=(t-2)d_*+2>0 .
+\end{equation}
+This is a violating pair of equal positive multiples of $ML$ in one fixed spectrum.
+Conversely every integer $M\ge t$ works by the argument of \eqref{eq:absolute} with $\widehat{r}=t+2$.
+Equality with the convolution follows from the conjugate-pair reduction in \eqref{eq:product}.
+\end{proof}
+
+The arithmetic obstruction already occurs in the weighted Veronese problem.
+Here a fixed choice of mode energies translates it into the two branches of \eqref{eq:penalty}.
+The construction gives neither a lower bound on arbitrary units outside $L\mathbb{Z}$ nor an obstruction to the existence of a unit in a CFT.

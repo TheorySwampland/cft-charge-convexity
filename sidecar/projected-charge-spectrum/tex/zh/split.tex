@@ -7,7 +7,7 @@
 
 \begin{theorem}[整数装箱的谱推论]\label{thm:split}
 设交换加法幺半群 $\Gamma$ 由 $g_1,\ldots,g_s$ 生成。
-设加法映射 $Q\colon\Gamma\to\mathbb Z$ 取到某个正值。
+设加法映射 $Q\colon\Gamma\to\mathbb{Z}$ 取到某个正值。
 假设 $E\colon\Gamma\to[0,\infty)$ 处处有限且满足
 \begin{equation}\label{eq:super}
     E(x+y)\ge E(x)+E(y).
@@ -19,7 +19,7 @@
     L=\operatorname{lcm}(W),\quad M=\max(1,r-1),\quad k=ML .
 \end{equation}
 则每个非空纤维上都能取到最小值，且荷单位 $k$ 满足 \eqref{eq:weak}。
-更具体地，每个荷为 $(m+n)k$ 的 $x$ 都能写成 $y+z$，其中 $Q(y)=mk$，$Q(z)=nk$。
+更具体地，对所有正整数 $m,n$，每个荷为 $(m+n)k$ 的 $x$ 都能写成 $y+z$，其中 $Q(y)=mk$，$Q(z)=nk$。
 \end{theorem}
 
 \begin{proof}
@@ -49,7 +49,7 @@
 \end{equation*}
 取下确界即得所需不等式，这一步无需假设最小值取到。
 
-为证明最小值取到，借助 $a\mapsto\sum_j a_jg_j$ 把非空纤维拉回指数向量空间 $\mathbb N_0^s$。
+为证明最小值取到，借助 $a\mapsto\sum_j a_jg_j$ 把非空纤维拉回指数向量空间 $\mathbb{N}_0^s$。
 由非负性和 \eqref{eq:super}，拉回的能量对逐坐标偏序单调不减。
 极小向量只有有限个，且每个向量都支配某个极小向量。
 后一断言可由坐标和递减得到，前一断言即 Dickson 引理。
@@ -67,7 +67,7 @@
 某个拆分单位的存在性也可由经典的 Veronese 引理 \cite{Stacks} 推出。
 在生成元坐标中，总荷非负的指数向量是非负正交象限内一个有理多面锥的格点。
 由 Gordan 引理 \cite{Bruns} 可知它们有限生成，其像 $\Gamma_{\ge 0}$ 也有限生成。
-把幺半群代数 $\mathbb C[\Gamma_{\ge 0}]$ 按荷分次。
+把幺半群代数 $\mathbb{C}[\Gamma_{\ge 0}]$ 按荷分次。
 取充分可除的次数，所得 Veronese 子代数在零次环上由一次元生成。
 比较单项式基就能把总次数拆开，零次因子可放在任一侧。
 再取一个适当倍数即可保证扇区非空。
@@ -78,6 +78,8 @@
 事实上，$r\ge 3$ 时，从该单纯形的 $(m+n)M'$ 倍伸缩中的任一格点，可取出至少 $(m+n)M'-(r-2)\ge mM'$ 个原单纯形的格点，余量仍在相应倍数的伸缩中。
 一个点或一条格线段的情形可直接分解。
 零权始终可以另放。
+Muller 与 Paemurru \cite[定理~1.24 和推论~5.5]{MP} 直接给出了加权 Veronese 结论，还允许约化到更短的等价权向量。
+另一种用直角单纯形的处理见文献 \cite[第~4 节]{ABL}。
 
 有负权时，这一比较会改变。
 沿用文献 \cite[例~5.13]{HKU} 的数值，取一个 $21$、两个 $14$ 和六个 $6$，总权为 $85$，再添一个 $-1$。
@@ -94,31 +96,32 @@
 这样从同一格点论证可得另一个实用的单位。
 令
 \begin{equation}\label{eq:absolute}
-    \widehat W=\{|Q(g_j)|\mid Q(g_j)\ne 0\},\qquad
-    \widehat r=|\widehat W|,\qquad
-    \widehat k=\max(1,\widehat r-2)\operatorname{lcm}(\widehat W).
+    \widehat{W}=\{|Q(g_j)|\mid Q(g_j)\ne 0\},\qquad
+    \widehat{r}=|\widehat{W}|,\qquad
+    \widehat{k}=\max(1,\widehat{r}-2)\operatorname{lcm}(\widehat{W}).
 \end{equation}
-定理~\ref{thm:split} 的全部结论对 $\widehat k$ 也成立。
-事实上，记 $\widehat L=\operatorname{lcm}(\widehat W)$，$\widehat M=\max(1,\widehat r-2)$。
-任选荷为 $(m+n)\widehat k$ 的标签的一个分解，先取出零荷项，再尽量把绝对值相等、符号相反的项配成对取出。
+定理~\ref{thm:split} 的全部结论对 $\widehat{k}$ 也成立。
+事实上，记 $\widehat{L}=\operatorname{lcm}(\widehat{W})$，$\widehat{M}=\max(1,\widehat{r}-2)$。
+任选荷为 $(m+n)\widehat{k}$ 的标签的一个分解，先取出零荷项，再尽量把绝对值相等、符号相反的项配成对取出。
 把这些原项都留给第二部分。
-若仍有负荷项，则剩下的不同正权至多有 $\widehat r-1$ 个。
-此时在整块计数 \eqref{eq:packing} 中取 $\widehat L,\widehat M$ 即可。
+若仍有负荷项，则剩下的不同正权至多有 $\widehat{r}-1$ 个。
+此时在整块计数 \eqref{eq:packing} 中取 $\widehat{L},\widehat{M}$ 即可。
 若没有负荷项，则用前述单纯形论证，对未出现的绝对值补上零计数。
 
-为使论证自足，下面也给出纯正权步骤的初等余数证明。
-若若干正项的权在 $\widehat W$ 中，总权为 $t\widehat L$，其中 $t\ge\max(1,\widehat r-1)$，就能从中取出权为 $\widehat L$ 的一组。
+为使论证自足，下面用余数证明文献 \cite[推论~5.5]{MP} 中的纯正权取块步骤。
+设一组正项的权均在 $\widehat{W}$ 中，总权为 $t\widehat{L}$，其中整数 $t\ge\max(1,\widehat{r}-1)$，则能从中取出权为 $\widehat{L}$ 的一组。
 以 $c_w$ 记各权的项数。
-除非已有同权整块，否则每个 $w$ 都满足 $wc_w<\widehat L$。
-此时 $t=\widehat r-1$ 且每个计数都为正。
-差额 $a_w=\widehat L-wc_w$ 严格介于零与 $\widehat L$ 之间，和为 $\widehat L$。
+除非已有同权整块，否则每个 $w$ 都满足 $wc_w<\widehat{L}$。
+此时 $t=\widehat{r}-1$ 且每个计数都为正。
+差额 $a_w=\widehat{L}-wc_w$ 严格介于零与 $\widehat{L}$ 之间，和为 $\widehat{L}$。
 从 $b=a$ 开始。
-若对所有 $w$ 都有 $b_w\le\widehat L-a_w$，就取各权的 $b_w/w$ 个原项。
-否则把 $b$ 换成 $b+a$ 各分量模 $\widehat L$ 的最小非负余数。
-取模前总和为 $2\widehat L$，且有一个分量严格超过 $\widehat L$。
-取模恰好减去一个 $\widehat L$，故总和仍为 $\widehat L$。
+若对所有 $w$ 都有 $b_w\le\widehat{L}-a_w$，就取各权的 $b_w/w$ 个原项。
+否则把 $b$ 换成 $b+a$ 各分量模 $\widehat{L}$ 的最小非负余数。
+取模前总和为 $2\widehat{L}$，且有一个分量严格超过 $\widehat{L}$。
+取模恰好减去一个 $\widehat{L}$，故总和仍为 $\widehat{L}$。
 每个 $b_w$ 也始终是 $w$ 的倍数。
-这一过程必定终止，因为若到达 $\widehat L a$，其余数将全为零。
-可以接连取出 $m\widehat M$ 块，因为最后一次取块前仍有 $t=n\widehat M+1\ge\widehat r-1$。
+这一过程必定终止，因为若到达 $\widehat{L} a$，其余数将全为零。
+可以接连取出 $m\widehat{M}$ 块，因为最后一次取块前仍有 $t=n\widehat{M}+1\ge\widehat{r}-1$。
+同一论证适用于每个满足 $\widehat{M}\ge\max(1,\widehat{r}-2)$ 的整数。
 这也解释了原权重正负成对时乘数为何能够减小。
 若某些绝对值只在负荷中出现，新的最小公倍数可能更大，因此两个公式各有适用之处。

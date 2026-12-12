@@ -3,8 +3,9 @@ We prove exact charge superadditivity on a sublattice for the invariant space of
 A Schur decomposition separates the singlet constraint from the minimum cost of occupying the modes.
 An auxiliary commutative domain allows the representation labels to be added even when a product of fermion fields would vanish.
 If a finite generating family of labels has $r$ distinct positive charges with least common multiple $L$, the unit $\max(1,r-1)L$ works for every pair of positive multiples.
-Including the magnitudes of negative charges gives a second bound, with multiplier $\max(1,\widehat r-2)$ for $\widehat r$ distinct nonzero magnitudes and their own least common multiple.
+Including the magnitudes of negative charges gives a second bound, with multiplier $\max(1,\widehat{r}-2)$ for $\widehat{r}$ distinct nonzero magnitudes and their own least common multiple.
 For diagonal actions we compute a unit from finite congruences, integer equations and the charge on their common kernel.
+For conjugate fermion towers the second multiplier is sharp among multiples of the least common multiple.
 In a three-dimensional $SU(2)$ example the least unit is three.
 We also show that the universal single-charge conjecture is equivalent, across the class of local theories, to the corresponding assertion on every integral torus ray.
 The general interacting case remains open.
@@ -34,13 +35,13 @@ The circle $U(\theta)=\exp(\mathrm{i}\theta Q)$ is strongly continuous and faith
 It preserves the vacuum, fermion parity and OPE and commutes with the ordinary conformal group.
 Its period is $2\pi$, so the charges are integers with greatest common divisor one.
 
-For the charge space $\mathcal H_q$, let $f(q)$ be the least eigenvalue of $D$ on $\mathcal H_q$, or $+\infty$ if it is empty.
+For the charge space $\mathcal{H}_q$, let $f(q)$ be the least eigenvalue of $D$ on $\mathcal{H}_q$, or $+\infty$ if it is empty.
 We minimize over all spins, fermion parities and other charges, including descendants and any local disorder operators of the theory.
 The conjecture asks for a single integer $k>0$ depending on the pair such that
 \begin{equation}\label{eq:weak}
     f(nk)<\infty,\qquad
     f((m+n)k)\ge f(mk)+f(nk)
-    \qquad(m,n\in\mathbb Z_{>0}).
+    \qquad(m,n\in\mathbb{Z}_{>0}).
 \end{equation}
 The theory is fixed before $k$ is chosen.
 There is no uniform bound on $k$ in the assertion, and no error or large-charge qualification in the inequality.
@@ -61,9 +62,11 @@ Second, the admissible tuples of diagrams and charges form the support of a fini
 We can therefore split a label of a minimizing state without having to factor that state.
 The underlying integer packing and the qualitative existence of suitable Veronese degrees are classical.
 Section~\ref{sec:split} gives the details and attribution.
-Section~\ref{sec:occupation} constructs generators in the diagonal case, and Section~\ref{sec:doublet} shows why the smallest spectral unit may need a different argument.
+Section~\ref{sec:occupation} constructs generators in the diagonal case.
+It also turns a known obstruction to lattice decomposition into simultaneous failures of smaller multiples in one fermion spectrum (Theorem~\ref{thm:sharp}).
+Section~\ref{sec:doublet} shows why finding the smallest spectral unit may need a different argument.
 
-The original proposal of Aharony and Palti \cite{AP} included an order-one requirement.
+The original proposal of Aharony and Palti \cite{AP} required $k$ to be of order one, $k=O(1)$ across parametric families.
 Sharon and Watanabe \cite{SW} refuted that requirement in a family of theories.
 Their construction also uses an extra charge projection and a change of normalization.
 Several ingredients have concrete precedents.

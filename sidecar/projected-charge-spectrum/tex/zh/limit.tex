@@ -9,7 +9,7 @@
 同样，定理~\ref{thm:ray} 对全称命题的改写识别了一个谱，却没有给出其中不同能量的比较。
 
 另一条路线需要在某个等差数列上控制真实最低能量的展开。
-给定 $b\in\mathbb Z_{>0}$，若 $f(nb)=cn+C+\varepsilon_n$，其中 $\varepsilon_n\to 0$ 且 $C<0$，取 $N$ 使每个 $j\ge N$ 都有 $|\varepsilon_j|<|C|/4$。
+给定 $b\in\mathbb{Z}_{>0}$，若 $f(nb)=cn+C+\varepsilon_n$，其中 $\varepsilon_n\to 0$ 且 $C<0$，取 $N$ 使每个 $j\ge N$ 都有 $|\varepsilon_j|<|C|/4$。
 则对 $k=Nb$，式 \eqref{eq:weak} 中两边之差对所有 $m,n$ 一致地至少为 $|C|/4$。
 若 $C=0$，这一论证就无法定号。
 Popov 与 Sharon 的模空间结果 \cite[第~3.2--3.4 节]{PS} 在其三维有效理论中证明，只固定一个荷并对其他荷取小时，常数项非正。
@@ -22,11 +22,12 @@ Cohen 等人 \cite{CFGMR} 展示了在不合适的等差数列上持续违反不
 
 随文 Lean 工程覆盖定理~\ref{thm:split}、定理~\ref{thm:kernel} 的占据谱与枚举结论，以及在配置 Hilbert 空间上的对角特征作用。
 最后一步识别整个联合点谱，包括\hyperref[rem:half]{母空间带半整数权的归一化例子}。
-带符号卷积 \eqref{eq:product} 的形式化证明使用按重数计非零系数的乘数。
-证明复用了有界计数选择、有限群零和长度界和对角算子引理，随文源码对照列明版本与许可。
+带符号卷积 \eqref{eq:product} 的形式化证明既给出了按重数计非零系数的乘数，也给出了按不同绝对值计数的公式 \eqref{eq:absolute}。
+后一个公式也已在标签和对角投影的结论中形式化。
+证明复用了有界计数选择、有限群零和长度界、Sylvester 分数恒等式和对角算子引理，随文源码对照列明版本与许可。
 
-第~\ref{sec:capacity} 节中 $60+60$ 处严格失效的例子也已形式化。
-引理~\ref{lem:uniform} 的逆向论证另在纸面上给出。
+在 $60+60$ 处严格失效的例子与定理~\ref{thm:sharp} 也已形式化，包括 \eqref{eq:penalty} 及 \eqref{eq:defect}。
+引理~\ref{lem:uniform} 的必要性论证另在纸面上给出。
 定理~\ref{thm:compact} 的表示论论证、定理~\ref{thm:doublet} 的最小单位计算以及第~\ref{sec:ray} 节的局域场论证均为纸面证明。
 本文未声称完整 CFT 命题已通过 Comparator 验收。
 当固定的相互作用理论没有自由占据描述时，是否总能找到满足 \eqref{eq:weak} 的精确比较，仍是待解问题。
