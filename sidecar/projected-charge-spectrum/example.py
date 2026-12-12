@@ -142,6 +142,42 @@ def penalty_branches(t):
     print(f"{t+2} pairs, L = {unit}, excess at positive multiples through {2*t-1}: {found}.")
 
 
+def unpaired(t):
+    """Minimize in the signed example with a single negative species."""
+    d = []
+    for _ in range(t + 1):
+        d.append(prod(d) + 1)
+    unit = prod(d)
+    weights = [-1] + [unit // b for b in d]
+    caps = [1] + [b - 1 for b in d]
+    limits = caps.copy()
+    limits[1] += (t - 1) * d[0]
+    budget = 1 + sum(limits)
+    cutoff = budget * t * d[0]
+    best = {0: 0}
+    for i, (w, c, h) in enumerate(zip(weights, caps, limits)):
+        penalty = budget if i == 1 else cutoff
+        updated = {}
+        n, price = 0, 0
+        while price < cutoff:
+            for q, u in best.items():
+                if u + price < cutoff:
+                    updated[q + n * w] = min(updated.get(q + n * w, cutoff), u + price)
+            n += 1
+            price += 1 + penalty * (n > c) + max(0, n - h)
+        best = updated
+    values = [best[s * unit] for s in range(1, 2 * t)]
+    for s, value in enumerate(values, 1):
+        if s < t:
+            assert value >= budget * ((s - 1) * d[0] + 1)
+        else:
+            assert value < budget * ((s - t) * d[0] + 1)
+    for multiplier in range(1, t):
+        u = multiplier * ((t - 1) // multiplier)
+        assert best[2 * u * unit] < best[u * unit]
+    print(f"Unpaired, L = {unit}, minima at positive multiples through {2*t-1}: {values}.")
+
+
 def main():
     if not __debug__:
         raise RuntimeError("Run with Python assertions enabled")
@@ -163,6 +199,7 @@ def main():
     four_towers()
     for t in (2, 3):
         penalty_branches(t)
+        unpaired(t)
 
 
 if __name__ == "__main__":

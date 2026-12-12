@@ -20,6 +20,27 @@ The combined sector costs less than one, whereas every realization of $mk$ costs
 This contradicts \eqref{eq:weak}.
 \end{proof}
 
+\begin{remark}[The least unit uniform over independent lists]
+The same condition tests a unit simultaneously for all assignments of statistics and all nonnegative nondecreasing energy lists.
+Sufficiency uses only the superadditive cost.
+Necessity already follows by testing fermions as in Lemma~\ref{lem:uniform}.
+
+Here is the resulting finite test, using only the earlier zero-sum bound.
+Given a finite generating set $G$ of the kernel, form sums $x$ of at most $k$ terms from $G$, allowing repetitions.
+Whenever $Q(x)$ is a positive multiple of $k$, require an allowed $y\le x$ with $Q(y)=k$.
+Test the whole coordinate box under $x$, since a successful $y$ need not be a subsum of the chosen expression.
+
+Indeed, in any expression of positive total charge divisible by $k$, partition the occurrences into minimal zero sums modulo $k$.
+Each part has at most $k$ terms and at least one part has positive charge.
+The test extracts $y$ from that part, and subtraction leaves an allowed complement.
+Iterating proves every required split.
+Occupation follows by applying extraction to $k$ copies of any positive label and then repeating the resulting charge-$k$ label.
+Conversely, a uniform unit gives the tested property by Lemma~\ref{lem:uniform}, with $y=x$ when $Q(x)=k$.
+With effective equations and charge evaluation one can thus search from one up to \eqref{eq:unit} for the least uniform unit.
+It is independent of the generating set.
+The least unit for a single energy list may be smaller.
+\end{remark}
+
 One can see a strict failure of the bare least common multiple even with identical particle and antiparticle lists.
 Take four conjugate fermion pairs of charges $\pm a_i$, where
 \begin{equation}\label{eq:capacity}

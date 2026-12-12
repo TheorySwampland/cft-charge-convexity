@@ -66,4 +66,50 @@ Equality with the convolution follows from the conjugate-pair reduction in \eqre
 
 The arithmetic obstruction already occurs in the weighted Veronese problem.
 Here a fixed choice of mode energies translates it into the two branches of \eqref{eq:penalty}.
-The construction gives neither a lower bound on arbitrary units outside $L\mathbb{Z}$ nor an obstruction to the existence of a unit in a CFT.
+For the fixed spectrum in Theorem~\ref{thm:sharp}, we make no claim about units outside $L\mathbb{Z}$.
+
+\begin{remark}[Uniformity when opposite charges share a list]
+For the weights of Theorem~\ref{thm:sharp}, the units valid for \emph{all} choices of paired fermion lists are exactly $ML$ with integer $M\ge t$.
+To see the extra necessity, suppose $k$ is uniform and fix an index $i$.
+Use the energies in \eqref{eq:capacity} with this weight table, capacity $k$ at $i$ and zero at every other index.
+Then $f(q)\ge q$ at positive charges, and $f(a_i k)=a_i k$ by filling the first $k$ positive modes at $i$.
+Superadditivity gives $a_i f(k)\le f(a_i k)$, so $f(k)=k$.
+Only positive particles at $i$ can attain equality.
+Thus $a_i\mid k$ for every $i$ and $L\mid k$.
+The same classification holds uniformly over all factor functions satisfying the hypotheses of \eqref{eq:product}, since that class includes the paired fermions and admits the same upper bound.
+Outside $L\mathbb{Z}$ the obstructing list can depend on $k$.
+These assertions concern discrete spectra and do not prescribe a smallest CFT unit.
+\end{remark}
+
+\subsection{The role of an unpaired negative charge}
+
+The multiplier $r-1$ in \eqref{eq:unit} is likewise sharp when only positive generator values are counted, for every $r\ge3$.
+This comparison is for abstract spectra allowing unequal particle content at opposite charges.
+Use the positive weights of \cite[Theorem~8.8]{MP}, taking the first $t+1$ denominators of the same recurrence, now with $t\ge2$, $L=\prod_{i=1}^{t+1}d_i$, $a_i=L/d_i$ and $c_i=d_i-1$.
+They have $r=t+1$ distinct values with least common multiple $L$.
+The identity $\sum_{i=1}^{t+1}1/d_i=1-1/L$ gives a positive mass $tL+1$ at capacity.
+Add one species with $a_0=-1$ and $c_0=1$, so $a\cdot c=tL$.
+For $t=2$ these are precisely the signed weights of Section~\ref{sec:split}.
+Every integer charge occurs by using a positive species and subtracting units.
+
+Take all species fermionic and set
+\begin{align*}
+    h&=c+(t-1)d_1\mathbf{e}_1,\qquad H=1+\sum_i h_i,\\
+    e_{ij}&=1+p_i\mathbf{1}_{\{j>c_i\}}+\max(0,j-h_i),\qquad
+    p_1=H,\quad p_i=Ht d_1\ \ (i\ne 1).
+\end{align*}
+For integers $0<u<t$, $0\le b<t$ we have
+\begin{equation*}
+    f(uL)\ge H((u-1)d_1+1),\qquad
+    f((t+b)L)<H(bd_1+1).
+\end{equation*}
+Indeed a cost below the first bound would force $x_i\le c_i$ for $i\ne 1$ and $x_1\le c_1+(u-1)d_1$.
+If $x_0=0$, reduction modulo $d_i$ forces each $x_i$ with $i>0$ to be a multiple of $d_i$, giving at most $(u-1)L$.
+If $x_0=1$, applying the same reasoning to $x-c$ gives charge at least $tL$.
+The second bound follows by filling $c+b d_1\mathbf{e}_1$, which costs fewer than $H$ units before the surcharge $Hbd_1$.
+
+For any integer $1\le M<t$, take $u=M\lfloor(t-1)/M\rfloor$ as before.
+Then $0\le 2u-t\le u-1$, so choosing $b=2u-t$ yields $f(2uL)<f(uL)$.
+All $ML$ with $M\ge t$ work by \eqref{eq:packing}.
+If one also asks for uniformity over the energy lists, applying the one-block test to $k$ particles of any positive species forces $a_i\mid k$ for each $i>0$.
+In particular the stronger obstruction made possible by an unpaired negative species is separate from the conjugate case.

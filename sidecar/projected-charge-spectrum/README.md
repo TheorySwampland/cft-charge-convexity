@@ -2,19 +2,20 @@
 
 **投影自由谱与子格荷超可加性**
 
-Theorem 3.2 gives exact superadditivity on a charge sublattice for the invariants of a mixed free Fock spectrum under any compact flavour group satisfying the stated hypotheses. Theorem 4.3 identifies the optimal uniform multiplier of the least common multiple for paired fermion towers. Theorem 5.1 finds the least unit, three, for one nonabelian free-field projection. Theorem 6.3 changes the local theory to realize a prescribed torus ray. The universal interacting CFT question remains open.
+Theorem 3.2 gives exact superadditivity on a charge sublattice for the invariants of a mixed free Fock spectrum under any compact flavour group satisfying the stated hypotheses. Section 4 computes the least unit uniform over independent energy lists in the diagonal model. Theorem 4.3 and its unpaired counterpart determine sharp multipliers of the relevant least common multiples. Theorem 5.1 identifies three as the least unit for one nonabelian free-field projection. Theorem 6.3 changes the local theory to realize a prescribed torus ray. The universal interacting CFT question remains open.
 
-定理 3.2 处理允许任意紧味群、不同荷权和玻费混合占据的完整不变谱。定理 4.3 在共轭费米能级塔中求出以最小公倍数为基准的一致最优乘数。定理 5.1 对一个非阿贝尔自由场投影求出所有正整数中最小的可行单位三。定理 6.3 通过改变局域理论实现指定联合荷射线。一般相互作用 CFT 的全称命题仍未解决。
+定理 3.2 处理允许任意紧味群、不同荷权和玻费混合占据的完整不变谱。第 4 节在对角模型中求出对独立选取的能量序列一致适用的最小单位。定理 4.3 及其后的不成对情形分别给出以相应最小公倍数为基准的最优乘数。定理 5.1 对一个非阿贝尔自由场投影求出所有正整数中最小的可行单位三。定理 6.3 通过改变局域理论实现指定联合荷射线。一般相互作用 CFT 的全称命题仍未解决。
 
 ## Reading guide · 阅读入口
 
 | Material | 中文 | English |
 | --- | --- | --- |
-| Article with bibliography · 论文全文及参考文献 | [PDF · 17 页](output/pdf/paper-zh.pdf) · [TeX](tex/paper-zh.tex) | [PDF · 18 pages](output/pdf/paper-en.pdf) · [TeX](tex/paper-en.tex) |
+| Article with bibliography · 论文全文及参考文献 | [PDF · 18 页](output/pdf/paper-zh.pdf) · [TeX](tex/paper-zh.tex) | [PDF · 19 pages](output/pdf/paper-en.pdf) · [TeX](tex/paper-en.tex) |
 | Significance · 重要性说明 | [PDF · 2 页](output/pdf/significance-zh.pdf) · [TeX](tex/significance-zh.tex) | [PDF · 2 pages](output/pdf/significance-en.pdf) · [TeX](tex/significance-en.tex) |
 | Formalization statement · 形式化陈述 | [中文](lean/result.zh.md) | [English](lean/result.en.md) |
+| Minimum uniform unit · 一致最小单位 | [中文](lean/uniform.zh.md) | [English](lean/uniform.en.md) |
 
-* [Statement and proof map · 结论与证据](MAP.md) links the article numbers to the actual Lean declarations and separates the paper arguments from the compiled results. The fixed-point argument and the nonabelian spectrum are proved in the article. The diagonal projection, signed convolution and exact multiplier threshold are also covered by the supplied Lean development. There is no Comparator acceptance for problem 93.
+* [Statement and proof map · 结论与证据](MAP.md) links the article numbers to the actual Lean declarations and separates the paper arguments from the compiled results. The fixed-point argument and the nonabelian spectrum are proved in the article. The supplied Lean development also covers diagonal projection, the least uniform unit for presented kernels, signed convolution and the two multiplier thresholds. There is no Comparator acceptance for problem 93.
 * [Prior work and corrections · 查重与勘误](PRIOR.md) identifies the original question, fixed versions, physical precedents, known lattice-point results and reused proofs. The article states all assumptions needed from the private question. The public formulation of the weak inequality is [§3.6 of Cuomo, Rastelli and Sharon](https://arxiv.org/html/2406.19441v2#S3.SS6).
 * [Independent Lean project · 独立工程](lean/README.md) contains the source, toolchain and dependency pins, [original build evidence](lean/audit/build.txt), [audit output](lean/audit/lean.txt) and [licence record](lean/vendor/README.md). The detailed source statements use their own numbering.
 
@@ -32,9 +33,9 @@ uv run --no-project python -B example.py
 (cd output/pdf && shasum -a 256 -c SHA256SUMS)
 ```
 
-The [integrity check](check.py) compares the sources and saved evidence with the supplied digests, checks paired equations, citations and references, and inspects the text layer, links, embedded fonts and PDF metadata. It does not run Lean. The [finite calculation](example.py) takes the weight-zero minus weight-two coefficient of the ordinary Fock character through energy 12 and independently minimizes the reduced cost. It also checks the signed four-pair minimum at 60 and 120, and the two penalty branches for four and five pairs. These checks use integer arithmetic and exact fractions.
+The [integrity check](check.py) compares the sources and saved evidence with the supplied digests, checks paired equations, citations and references, and inspects the text layer, links, embedded fonts and PDF metadata. It does not run Lean. The [finite calculation](example.py) takes the weight-zero minus weight-two coefficient of the ordinary Fock character through energy 12 and independently minimizes the reduced cost. It also checks the signed four-pair minimum at 60 and 120, both penalty branches for four and five pairs, and the unpaired examples at least common multiples 42 and 1806. These checks use integer arithmetic and exact fractions.
 
-以上命令只检查文件、PDF 和算例，不调用 Lean。双重态算例在能量 12 以内覆盖荷 $-12$ 至 $12$ 的最低谱。四对费米子另有 $f(60)=61$、$f(120)=120$ 的直接计算。对阈值族，四对和五对时的前两段额外代价分别为 $(1,0,5)$ 和 $(1,42,0,41,82)$。完整量词由论文证明，有限数值仅用于交叉检查。
+以上命令只检查文件、PDF 和算例，不调用 Lean。双重态算例在能量 12 以内覆盖荷 $-12$ 至 $12$ 的最低谱。四对费米子另有 $f(60)=61$、$f(120)=120$ 的直接计算。对阈值族，四对和五对时的前两段额外代价分别为 $(1,0,5)$ 和 $(1,42,0,41,82)$。含单个负荷种类时，最小公倍数为 42 和 1806 的两个例子也都出现了严格下降。完整量词由论文证明，有限数值仅用于交叉检查。
 
 ## Typesetting · 排版
 
@@ -60,9 +61,9 @@ The optional log check verifies that the inputs match the latexmk file database 
 
 ## Review record · 审阅记录
 
-The review PDFs were built from the paired XeLaTeX sources. The final logs for all four documents contained no missing characters, unresolved citations or references, overfull or underfull boxes, or package warnings. All 17 numbered equations and 22 bibliography items agree between the two main editions. The Chinese article also built in a separate test without the optional theorem package or user configuration. The [full archive list](SHA256SUMS) identifies the distributed files apart from the list itself.
+The review PDFs were built from the paired XeLaTeX sources. The final logs for all four documents contained no missing characters, unresolved citations or references, overfull or underfull boxes, or package warnings. All 17 numbered equations and 22 bibliography items agree between the two main editions. A second build of all four documents without the optional theorem package or user configuration produced identical page counts and identical text under PDF extraction. The [full archive list](SHA256SUMS) identifies the distributed files apart from the list itself.
 
-交付前的校验涵盖四份 PDF、嵌入字体、匿名元数据、双语陈列公式与编号、书目及本目录中的相对链接。按随附版本恢复时，可先在根目录运行 `shasum -a 256 -c SHA256SUMS` 核对整套文件，再对照第 3、4、5、6 节的结论范围。未在制作审阅副本时重新运行 Lean 或 Comparator。
+交付前的校验涵盖四份 PDF、嵌入字体、匿名元数据、46 处双语陈列公式与编号、书目及本目录中的相对链接。独立环境不加载可选的定理宏包与用户配置，四份文件重建后的页数和提取文本均与审阅版一致。按随附版本恢复时，可先在根目录运行 `shasum -a 256 -c SHA256SUMS` 核对整套文件，再对照第 3、4、5、6 节的结论范围。未在制作审阅副本时重新运行 Lean 或 Comparator。
 
 ## Use of the material · 使用范围
 

@@ -30,13 +30,15 @@ Theoretical Physics Research Atlas, problem 93, *Weak charge superadditivity in 
 | [Cox, Haase, Hibi and Higashitani, v2, Lemma 3.3](https://arxiv.org/pdf/1211.5755v2#page=11) and [Muller and Paemurru, v2, Theorem 1.24](https://arxiv.org/pdf/2510.03036v2#page=7) | Positive-weight extraction and the multiplier based on the number of different magnitudes. The latter work also permits shorter equivalent weight vectors |
 | [Heinzer, Kim and Ulrich, Example 5.13](https://www.math.purdue.edu/~heinzer/preprints/comb23.pdf#page=21) | The weights 21, 14 and 6 and counts 1, 2 and 6. Appending a negative unit tests a signed split |
 | [Muller and Paemurru, v2, table on p. 45](https://arxiv.org/pdf/2510.03036v2#page=45) | Both the weights (2, 12, 15, 20) and counts (1, 4, 2, 2) occur there. The occupation construction chooses energies that force the exact values 61 and 120 |
-| [Muller and Paemurru, v2, Lemma 8.5 and Theorem 8.7](https://arxiv.org/pdf/2510.03036v2#page=40) and [Adeyemo, Bunnett and Levicán-Santibáñez, v1, §4](https://arxiv.org/pdf/2510.05076v1#page=18) | The first includes the product-plus-one recursion followed by product-minus-one and the augmented obstruction (8.2)–(8.3). The second treats related extremal rectangular simplices |
+| [Muller and Paemurru, v2, Lemma 8.5 and Theorem 8.7](https://arxiv.org/pdf/2510.03036v2#page=40) and [Adeyemo, Bunnett and Levicán-Santibáñez, v1, §4](https://arxiv.org/pdf/2510.05076v1#page=18) | The first includes the product-plus-one recursion followed by product-minus-one and the augmented obstruction (8.2)–(8.3). The second treats related extremal rectangular simplices. The unpaired example uses the positive arithmetic of [Muller and Paemurru, Theorem 8.8](https://arxiv.org/pdf/2510.03036v2#page=41) |
 | [Plagne and Tringali, v2](https://arxiv.org/abs/1405.4363v2) | Sharper interval zero-sum estimates are available. The paper uses a simple finite enumeration bound |
 | [Sam, §6.4.1](https://mathweb.ucsd.edu/~ssam/old/22W-202B/notes.pdf#page=59), [Fulton and Harris](https://doi.org/10.1007/978-1-4612-0979-9) and [Avdeev and Petukhov, v3, §3](https://arxiv.org/pdf/1711.09801v3#page=8) | Cauchy and dual Cauchy decomposition, highest weights and the branching-monoid background |
 
 对最近的加权 Veronese 工作，采用 Muller 与 Paemurru 第二版的正式陈述及证明。第 40 页定理 8.7 前的一句过渡文字中两个参数的顺序与正式条件不符。此处按例 1.25、引理 8.5 和定理 8.7(b) 的条件，并在正文独立写出所需同余计算。因而没有把经典格点界、其最优性、相关权向量或扩容后的拆分障碍计作新的谱结果。
 
 在带符号情形，先搁置绝对值相等的异号项，若尚有负权则正权种类数至少少一，若全正则直接用已知格点界。真正需要另证的是标签支撑、费米前缀和及全谱最低值之间的等式。尤其是算术障碍要在同一谱中造成能量差，须指定模代价并排除所有更便宜的配置。把某个附加条件下的问题化成有限检验，本身也不能回答一般 CFT 的问题。
+
+The finite uniform test in §4 is a direct use of the cyclic zero-sum length bound and enumeration of a coordinate box. It takes a fixed kernel and charge as input. It concerns all independent choices of mode energies, and it allows all choices of statistics. The separate paired condition ties the lists for opposite signs together. In particular, testing an axis at a specially chosen capacity can rule out a unit for the uniform question while using a different spectrum for each candidate. No priority is assigned to finitization or to the integer decomposition statement.
 
 ## Formal sources · 形式化来源
 

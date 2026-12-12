@@ -6,11 +6,11 @@ This is a standalone Lean project. The mathematical article can be read without 
 
 ## Recorded evidence · 现有证据
 
-* The supplied revision `b2baf00c4c4a01453068ca4f4d474d913a443ab4` records a successful [incremental build](audit/build.txt) and [audit](audit/lean.txt). The inventory covers 844 declarations in 30 project modules. The audit prints 60 declaration types and 69 named axiom reports. It includes the two exact minimum formulas, the defect and the multiplier threshold on a single fixed spectrum.
+* The supplied revision `7391981292ad284694132e6e622af849b16a138d` records a successful [incremental build](audit/build.txt) and [audit](audit/lean.txt). The inventory covers 1,021 declarations in 40 project modules. The audit prints 86 declaration types and 95 named axiom reports. The proof includes the two exact minimum formulas, the defect, the paired and unpaired multiplier thresholds and the least uniform unit. See also the [uniform statement](uniform.en.md) and [一致荷单位](uniform.zh.md).
 * The earlier core revision `e3dd66422d5942794019bee62df887914703312a` records a successful `lake build +Occupation` and `lake env lean -j1 Audit.lean`. Its [transcript](audit/core.txt) prints 45 declaration types and 52 explicit axiom queries, with expanded predicates and four evaluations. The inventory covered 617 declarations from 25 project modules. Both inventories permitted only the transitive axiom dependencies `propext`, `Classical.choice` and `Quot.sound`.
-* All 31 Lean files, the locked configuration, third-party material, statements, scripts and transcripts match the supplied revision byte for byte. This independent guide replaces the environment-specific project README. The only adjusted entry in the 49-file manifest is the digest of this guide. The [source map](map.md) refers to the [English](result.en.md) and [Chinese](result.zh.md) statements of the formalization. Their local numbering is independent of the journal article.
+* All 41 Lean files, the locked configuration, third-party material, statements, scripts and transcripts match the supplied revision byte for byte. This independent guide replaces the environment-specific project README. The only adjusted entry in the 61-file manifest is the digest of this guide. The [source map](map.md) refers to the [English](result.en.md) and [Chinese](result.zh.md) statements of the formalization. Their local numbering is independent of the journal article.
 * File digests can identify these sources and this output. Reading a saved transcript or matching a digest does not re-elaborate a proof. No new Lean execution was performed to prepare this review copy. There is no Comparator acceptance of the full CFT statement.
-* 当前版本的构建和公理输出都已随附，30 个工程模块、844 个声明。更早的 25 模块记录只用于追溯首次验收的范围。31 个 Lean 文件、依赖、许可、脚本和原始日志均与固定提交逐字节一致，本说明为独立使用改写，校验表只更新了本文件对应的一行。
+* 当前版本的构建和公理输出都已随附，40 个工程模块、1,021 个声明。更早的 25 模块记录只用于追溯首次验收的范围。41 个 Lean 文件、依赖、许可、脚本和原始日志均与固定提交逐字节一致，本说明为独立使用改写，校验表只更新了本文件对应的一行。
 * 对角作用在配置的复平方可和空间上实现，不变子空间、闭线性张成、正交投影和联合点谱均有形式化定义。一般紧群的 Schur 分解、局域流与 OPE、环面射线归约及非阿贝尔双重态的最小单位均在论文中另证。
 
 ## Reproduction · 独立复现
@@ -30,7 +30,7 @@ lake build +Occupation
 lake env lean -j1 Audit.lean
 ```
 
-The cache command is optional when the exact dependencies have already been built. The [optional cache helper](script/cache.py) can use an existing locally compiled Mathlib tree after checking its pinned revisions. Check the exit status of each command and compare the printed declarations, axiom dependencies, inventory and evaluations with the supplied evidence. The four numerical evaluations are examples and do not serve as proof hypotheses. No local package override, compiled object, personal configuration, Git history or Atlas checkout is required.
+The cache command is optional when the exact dependencies have already been built. The [optional cache helper](script/cache.py) can use an existing locally compiled Mathlib tree after checking its pinned revisions. Check the exit status of each command and compare the printed declarations, axiom dependencies, inventory and evaluations with the supplied evidence. The eight numerical evaluations are examples and do not serve as proof hypotheses. No local package override, compiled object, personal configuration, Git history or Atlas checkout is required.
 
 上述命令是供独立环境使用的复现入口。先核对文件，再在干净副本内按锁定版本构建并运行审计。核对退出状态、声明类型、传递公理、模块清单和示例值。审计文件不进入证明的导入链。
 

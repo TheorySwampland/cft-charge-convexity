@@ -49,14 +49,16 @@ Both of the following units work.
 Hà and Trung (\arxiv{1808.05899v2}, Theorem 4.1) give a packing bound whose diagonal case yields the first count.
 The second uses classical lattice decomposition after setting aside opposite pairs.
 For a general compact group both formulas require the generators.
-For diagonal actions given by a finite abelian constraint and integer rows, bounded zero-sum enumeration produces them, after which one evaluates the charge on the kernel.
+For a finite abelian constraint and integer equations one can enumerate the generators and evaluate their charges.
+A further finite test finds the least unit uniform over all independent lists of mode energies.
 
 Four conjugate fermion pairs can give $L=60$ but $f(60)=61$ and $f(120)=120$.
 The second rule gives a working unit of $120$.
 For each integer $t\ge 2$, there is one spectrum with $t+2$ pairs for which $ML$ works exactly when the positive integer $M$ is at least $t$.
 The construction assigns mode energies to the arithmetic examples of Muller and Paemurru (\arxiv{2510.03036v2}).
-This sharpness concerns multiples of $L$ in discrete spectra.
-It imposes no lower bound on arbitrary CFT units.
+For these weights, validity for every paired energy list also forces $L$ to divide the unit.
+An unpaired negative species can force the first multiplier $r-1$ with $r=|W|\ge 3$.
+Neither example gives a lower bound on arbitrary CFT units.
 
 A three-dimensional free complex scalar doublet and a Dirac doublet with particle charges $1/2$ and $3/2$ illustrate the opposite possibility.
 After projection to flavour $SU(2)$ singlets the two rules give $12$ and $6$ for a natural generating set, yet
@@ -80,6 +82,6 @@ The general interacting question remains open.
 
 \notehead{Verification}
 
-Lean covers integer splitting, diagonal invariant occupations, effective generators, signed convolution and the exact threshold for the fermion towers.
+Lean covers splitting, diagonal invariant occupations, least uniform units, signed convolution and the exact thresholds for the fermion towers.
 The general compact-group proof, the least unit in the doublet example and the local fixed-point argument are on paper.
 There is no Comparator acceptance for the full CFT conjecture.
