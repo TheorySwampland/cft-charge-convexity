@@ -4,7 +4,7 @@ This read-only script never runs a TeX engine, Lean, Lake or a proof checker.
 """
 import argparse
 from collections import Counter
-from hashlib import sha256
+from hashlib import md5, sha256
 from pathlib import Path
 import re
 import subprocess
@@ -47,6 +47,21 @@ def math_displays(source):
             for x in blocks]
 
 
+def tex_inputs(stem):
+    """Collect literal TeX inputs, recursively, under the supplied source tree."""
+    paths = set()
+    pending = [f"{stem}.tex"]
+    while pending:
+        name = pending.pop()
+        if name in paths:
+            continue
+        path = TEX / name
+        require(path.resolve().is_relative_to(TEX) and path.is_file(), f"Bad input {name}")
+        paths.add(name)
+        pending += re.findall(r"\\input\{([^}]+)\}", path.read_text())
+    return paths
+
+
 def check_sources():
     files = [{p.name for p in (TEX / lang).glob("*.tex")} for lang in LANGUAGES]
     require(files[0] == files[1], "Unpaired TeX source")
@@ -75,6 +90,10 @@ def check_sources():
             require(all((TEX / x).is_file() for x in paths), "Missing TeX input")
             trees.append([Path(x).name for x in paths])
         require(trees[0] == trees[1], f"Reading order differs in {name}")
+    used_files = set().union(*(tex_inputs(f"{kind}-{lang}") for kind in KINDS for lang in LANGUAGES))
+    all_files = {str(p.relative_to(TEX)) for folder in (TEX, TEX / "en", TEX / "zh")
+                 for p in folder.glob("*.tex")}
+    require(used_files == all_files, "Unreferenced TeX source")
     print(f"TeX: {len(files[0])} paired sources, {count} paired displays, {len(bib)} bibliography entries.")
 
 
@@ -89,7 +108,7 @@ def check_pdf(path, kind, lang):
     pages = int(re.search(r"(?m)^Pages:\s+(\d+)", info).group(1))
     require(pages > 0 and (kind == "paper" or pages == 2), f"Page count at {path.name}")
     require(not re.search(r"(?m)^Author:[ \t]*\S", info), f"Author metadata in {path.name}")
-    require("Creator:         XeLaTeX" in info or re.search(r"Creator:\s+XeLaTeX", info),
+    require(re.search(r"Creator:\s+XeLaTeX", info),
             f"Unexpected PDF creator at {path.name}")
     require(all(x.startswith("https://") for x in links), f"Unexpected link scheme at {path.name}")
     text = run("pdftotext", "-layout", str(path), "-")
@@ -109,6 +128,20 @@ def check_pdf(path, kind, lang):
     return set(links)
 
 
+def check_links():
+    count = 0
+    for file in [*ROOT.glob("*.md"), *(ROOT / "lean").rglob("*.md")]:
+        if ".lake" in file.parts:
+            continue
+        for target in re.findall(r"\]\(([^()#\s]+)(?:#[^)]+)?\)", file.read_text()):
+            if target.startswith("https://"):
+                continue
+            dest = (file.parent / target).resolve()
+            require(dest.is_relative_to(ROOT) and dest.exists(), f"Unresolved link {target} in {file}")
+            count += 1
+    print(f"Documentation: {count} local links resolve.")
+
+
 def check_logs():
     for kind in KINDS:
         pairs = []
@@ -121,6 +154,15 @@ def check_logs():
                 log, flags=re.M
             )
             require(not bad and "Output written on" in log, f"Review log for {stem}: {bad[:5]}")
+            # latexmk stores MD5 values for detecting stale inputs.
+            db = (TEX / ".aux" / (stem + ".fdb_latexmk")).read_text()
+            records = re.findall(r'^ +"([^"]+\.tex)" [0-9.]+ [0-9]+ ([a-f0-9]{32})', db, re.M)
+            hashes = {Path(x).resolve() if Path(x).is_absolute() else (TEX / x).resolve(): h
+                      for x, h in records}
+            for name in tex_inputs(stem):
+                path = (TEX / name).resolve()
+                require(hashes.get(path) == md5(path.read_bytes()).hexdigest(),
+                        f"Unrecorded or changed input for {stem}: {name}")
             aux = (TEX / ".aux" / (stem + ".aux")).read_text()
             pairs.append((
                 re.findall(r"^\\newlabel\{([^}]+)\}\{\{([^}]*)\}", aux, re.M),
@@ -135,6 +177,7 @@ def main():
     parser.add_argument("--logs", action="store_true", help="also inspect local tex/.aux output")
     args = parser.parse_args()
     check_sources()
+    check_links()
     if args.logs:
         check_logs()
     lean = digest_set(ROOT / "lean/audit/SHA256", ROOT / "lean")
