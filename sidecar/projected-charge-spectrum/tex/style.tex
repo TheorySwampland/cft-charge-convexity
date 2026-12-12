@@ -1,0 +1,130 @@
+% XeLaTeX layout shared by the paper and its significance note.
+\usepackage[a4paper,top=27mm,bottom=26mm,left=28.5mm,right=28.5mm,headheight=17pt,headsep=7.5mm,footskip=12mm]{geometry}
+\usepackage{fontspec}
+\defaultfontfeatures{Ligatures=TeX}
+\setmainfont{STIXTwoText-Regular.otf}[
+    BoldFont=STIXTwoText-Bold.otf,
+    ItalicFont=STIXTwoText-Italic.otf,
+    BoldItalicFont=STIXTwoText-BoldItalic.otf]
+\setsansfont{LibertinusSans-Regular.otf}[
+    BoldFont=LibertinusSans-Bold.otf,
+    ItalicFont=LibertinusSans-Italic.otf]
+\setmonofont{Inconsolatazi4-Regular.otf}[BoldFont=Inconsolatazi4-Bold.otf]
+\ifChinese
+    \usepackage{xeCJK}
+    \setCJKmainfont{FandolSong-Regular.otf}[
+        BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf,
+        BoldItalicFont=FandolHei-Bold.otf,Script=Default]
+    \setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf,Script=Default]
+    \setCJKmonofont{FandolFang-Regular.otf}[Script=Default]
+    \xeCJKsetup{PunctStyle=kaiming,CheckSingle=true}
+    \renewcommand{\refname}{参考文献}
+\fi
+\newcommand{\localtext}[2]{\ifChinese#1\else#2\fi}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage{booktabs,tabularx}
+\usepackage{needspace}
+\usepackage{etoolbox}
+\usepackage{xcolor}
+\definecolor{navy}{HTML}{163348}
+\definecolor{teal}{HTML}{006962}
+\definecolor{slate}{HTML}{435969}
+\definecolor{hairline}{HTML}{A8BBC1}
+\usepackage{fancyhdr,titlesec}
+\usepackage[protrusion=true,expansion=false]{microtype}
+\usepackage[unicode,bookmarksnumbered=true,colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal]{hyperref}
+\usepackage{bookmark}
+\hypersetup{
+    pdftitle={\DocumentTitle},
+    pdfauthor={},
+    pdfsubject={\DocumentSubject},
+    pdfcreator={XeLaTeX},
+    pdfkeywords={},
+    pdfdisplaydoctitle=true}
+\ifChinese\hypersetup{pdflang=zh-CN}\else\hypersetup{pdflang=en}\fi
+
+% Keep section-based numbering on installations with only amsthm.
+\IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{
+    \usepackage{amsthm}
+    \newtheorem{definition}{Definition}[section]
+    \newtheorem{lemma}[definition]{Lemma}
+    \newtheorem{theorem}[definition]{Theorem}
+    \newtheorem{statement}[definition]{Statement}
+    \theoremstyle{remark}
+    \newtheorem*{remark}{Remark}
+    \newtheorem*{fact}{Fact}
+    \newenvironment{derivation}[1][Derivation]{\begin{proof}[#1]}{\end{proof}}
+}
+\ifChinese
+    \patchcmd{\theorem}{{Theorem}}{{定理}}{}{\PackageError{article}{Theorem translation failed}{}}
+    \patchcmd{\lemma}{{Lemma}}{{引理}}{}{\PackageError{article}{Lemma translation failed}{}}
+    \patchcmd{\definition}{{Definition}}{{定义}}{}{\PackageError{article}{Definition translation failed}{}}
+    \patchcmd{\remark}{{Remark}}{{注}}{}{\PackageError{article}{Remark translation failed}{}}
+    \patchcmd{\fact}{{Fact}}{{事实}}{}{\PackageError{article}{Fact translation failed}{}}
+    \patchcmd{\statement}{{Statement}}{{命题}}{}{\PackageError{article}{Statement translation failed}{}}
+    \renewcommand{\proofname}{证明}
+\fi
+\newcommand{\keepclaim}{\par\addvspace{4pt}\Needspace{4\baselineskip}}
+\AddToHook{env/lemma/before}{\keepclaim}
+\AddToHook{env/definition/before}{\keepclaim}
+\AddToHook{env/theorem/before}{\keepclaim}
+\AddToHook{env/remark/before}{\keepclaim}
+\AddToHook{env/proof/before}{\Needspace{3\baselineskip}}
+\renewcommand{\qedsymbol}{\textcolor{teal}{\rule{0.64em}{0.64em}}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.3pt plus 0.8pt minus 0.5pt}
+\setlength{\emergencystretch}{1.4em}
+\ifChinese\linespread{1.235}\else\linespread{1.065}\fi
+\AtBeginDocument{
+    \setlength{\abovedisplayskip}{6.5pt plus 2pt minus 1pt}
+    \setlength{\belowdisplayskip}{6.5pt plus 2pt minus 1pt}
+    \setlength{\abovedisplayshortskip}{3pt plus 1pt}
+    \setlength{\belowdisplayshortskip}{5pt plus 2pt minus 1pt}
+    \setlength{\jot}{3.5pt}
+}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=8000
+\allowdisplaybreaks[1]
+\titleformat{\section}{\color{navy}\Large\bfseries}{\textcolor{teal}{\thesection}}{0.65em}{}
+\titleformat{\subsection}{\color{navy}\large\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{14pt plus 2pt minus 2pt}{5pt}
+\titlespacing*{\subsection}{0pt}{8pt plus 1pt minus 1pt}{3.5pt}
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{2}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\newcommand{\RunningTitle}{\localtext{投影自由谱}{Projected free spectra}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{slate}\RunningTitle}
+\fancyhead[R]{\small\sffamily\color{teal}\nouppercase{\leftmark}}
+\fancyfoot[C]{\small\color{navy}\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\headrule}{\color{hairline}\hrule width \headwidth height \headrulewidth\vskip-\headrulewidth}
+\fancypagestyle{firstpage}{
+    \fancyhf{}
+    \fancyfoot[C]{\small\color{navy}\thepage}
+    \renewcommand{\headrulewidth}{0pt}
+}
+\newcommand{\articleheading}[1]{%
+    \thispagestyle{firstpage}%
+    \pdfbookmark[0]{\DocumentTitle}{article}%
+    \begingroup
+    \centering
+    {\color{navy}\bfseries\fontsize{21}{25}\selectfont #1\par}
+    \vspace{3pt}%
+    {\color{teal}\rule{25mm}{0.9pt}\par}
+    \endgroup
+    \vspace{4pt}%
+}
+\newenvironment{abstracttext}{
+    \begin{list}{}{\setlength{\leftmargin}{1.4em}\setlength{\rightmargin}{1.4em}%
+        \setlength{\topsep}{0pt}\setlength{\parsep}{3pt}}
+    \item[]\small\textbf{\color{teal}\localtext{摘要}{Abstract}}\enspace\ignorespaces
+}{\end{list}\vspace{3pt}}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\notehead}[1]{\subsection*{#1}}
+\newcommand{\topicline}[1]{{\sffamily\bfseries\color{teal}#1}\par}

@@ -1,0 +1,44 @@
+\subsection{When splitting is necessary}\label{sec:capacity}
+
+For a fixed spectrum, failure to split a label is inconclusive.
+There is a converse if one asks a unit to work uniformly over all fermionic energy lists.
+
+\begin{lemma}\label{lem:uniform}
+Fix the kernel and charge in \eqref{eq:kernel} and a unit $k$ whose positive multiples are occupied.
+Suppose every species is fermionic, with its own independently variable list of positive nondecreasing mode energies tending to infinity.
+Then \eqref{eq:weak} holds for every such choice if and only if every $x\in\Gamma$ of charge $(m+n)k$ splits in $\Gamma$ into charges $mk,nk$ for every positive $m,n$.
+\end{lemma}
+
+\begin{proof}
+Sufficiency follows from the superadditive prefix cost.
+If a split fails for $x$, no $y\in\Gamma$ of charge $mk$ can satisfy $y\le x$ componentwise, since then $x-y$ would supply the complement.
+Choose $\delta>0$ with $\delta\sum_i x_i<1$ and give species $i$ the list
+\begin{equation*}
+    e_{ij}=\delta+\max(0,j-x_i),\qquad j\ge 1 .
+\end{equation*}
+The combined sector costs less than one, whereas every realization of $mk$ costs at least one.
+This contradicts \eqref{eq:weak}.
+\end{proof}
+
+One can see a strict failure of the bare least common multiple even with identical particle and antiparticle lists.
+Take four conjugate fermion pairs of charges $\pm a_i$, where
+\begin{equation}\label{eq:capacity}
+    a=(2,12,15,20),\qquad c=(1,4,2,2),\qquad
+    e_{ij}=a_i+\max(0,j-c_i),\quad j\ge 1 .
+\end{equation}
+There is no further projection.
+Every configuration costs at least its charge $q$.
+Equality requires only positive particles and at most $c_i$ of each kind, and filling those low modes proves sufficiency.
+Thus $f(120)=120$, attained by $c$.
+For equality at $60$, we would need $2x+12y+15z+20w=60$ with nonnegative counts bounded by $c$.
+Parity and reduction modulo four force $(x,z)=(0,0)$ or $(1,2)$.
+Then $3y+5w$ must equal $15$ or $7$, respectively, impossible for $y\le4,w\le2$.
+Integrality gives $f(60)\ge61$, and five particles of charge $12$ attain it.
+Consequently
+\begin{equation*}
+    f(120)=120<122=2f(60).
+\end{equation*}
+The unit $L=60$ fails, while \eqref{eq:unit} gives $180$ and \eqref{eq:absolute} already gives $120$.
+Thus $120$ is the first working multiple of $L$.
+These designed towers are a discrete Fock spectrum.
+A realization by local conformal fields is not assumed.

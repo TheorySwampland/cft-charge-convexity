@@ -1,0 +1,124 @@
+\section{带荷标签的拆分}\label{sec:split}
+
+若能用两个低能态构造试探态，只能给最低能量一个上界。
+所需的不等式方向相反。
+我们从总荷扇区的一个标签出发，把它拆开，比较两部分的能量。
+只要知道每个标签的最低能量，就可以暂时略去该标签内的简并。
+
+\begin{theorem}[整数装箱的谱推论]\label{thm:split}
+设交换加法幺半群 $\Gamma$ 由 $g_1,\ldots,g_s$ 生成。
+设加法映射 $Q\colon\Gamma\to\mathbb Z$ 取到某个正值。
+假设 $E\colon\Gamma\to[0,\infty)$ 处处有限且满足
+\begin{equation}\label{eq:super}
+    E(x+y)\ge E(x)+E(y).
+\end{equation}
+记 $f(q)=\inf_{Q(x)=q}E(x)$，空集的下确界取 $+\infty$。
+令
+\begin{equation}\label{eq:unit}
+    W=\{Q(g_j)\mid Q(g_j)>0\},\quad r=|W|,\quad
+    L=\operatorname{lcm}(W),\quad M=\max(1,r-1),\quad k=ML .
+\end{equation}
+则每个非空纤维上都能取到最小值，且荷单位 $k$ 满足 \eqref{eq:weak}。
+更具体地，每个荷为 $(m+n)k$ 的 $x$ 都能写成 $y+z$，其中 $Q(y)=mk$，$Q(z)=nk$。
+\end{theorem}
+
+\begin{proof}
+为 $x$ 任选一个生成元分解，把其中每次出现的项分开标记。
+非正荷之和不可能为正，故必有正荷生成元。
+任取 $w\in W$，把对应的一个生成元相加 $nk/w$ 次即可实现荷 $nk$。
+
+现设 $Q(x)=(m+n)k$。
+把所有正荷项按荷值 $w$ 分组，记每组的项数为 $c_w$。
+每组以 $L/w$ 项为一整块，尽量取出互不重叠的整块。
+整块总数 $B$ 满足
+\begin{equation}\label{eq:packing}
+    (m+n)M\ \le\ \sum_{w\in W}\frac{w c_w}{L}
+    \ <\ B+r,\qquad
+    B=\sum_{w\in W}\left\lfloor\frac{c_w}{L/w}\right\rfloor .
+\end{equation}
+第一个不等式允许负荷项造成任意大小的正荷超额。
+第二个不等式利用了每种不同权重的余项都不足一块。
+因此 $B\ge(m+n)M-r+1\ge mM$，即使 $n=1$ 也成立。
+任取 $mM$ 块，把块中的原项相加得到 $y$。
+把其余各项连同所有非正荷项相加得到 $z$。
+整个过程没有互换任何同荷但不同的标签。
+无论生成元之间有何关系，在原幺半群中都成立 $x=y+z$。
+由 \eqref{eq:super} 得
+\begin{equation*}
+    E(x)\ge E(y)+E(z)\ge f(mk)+f(nk).
+\end{equation*}
+取下确界即得所需不等式，这一步无需假设最小值取到。
+
+为证明最小值取到，借助 $a\mapsto\sum_j a_jg_j$ 把非空纤维拉回指数向量空间 $\mathbb N_0^s$。
+由非负性和 \eqref{eq:super}，拉回的能量对逐坐标偏序单调不减。
+极小向量只有有限个，且每个向量都支配某个极小向量。
+后一断言可由坐标和递减得到，前一断言即 Dickson 引理。
+事实上，非负整数的无穷序列中，或有某个值无穷次重复，或能依次选出严格递增的无穷子列。
+对有限个坐标逐一取非降无穷子列，就排除了无穷多个不同极小向量的可能。
+只须在这些极小向量上取最小值。
+\end{proof}
+
+\subsection{整数分解所给出的界}
+
+式 \eqref{eq:packing} 的严格不等式是 Hà 与 Trung 装箱界的对角情形 \cite[定理~4.1]{HT}。
+对角元取 $L/w$，容量取 $c_w$，所比较的正是分数装箱和整数装箱的最优值。
+以上初等证明也允许 $L$ 取任意公倍数，$M$ 取任意满足 $M\ge\max(1,r-1)$ 的整数。
+
+某个拆分单位的存在性也可由经典的 Veronese 引理 \cite{Stacks} 推出。
+在生成元坐标中，总荷非负的指数向量是非负正交象限内一个有理多面锥的格点。
+由 Gordan 引理 \cite{Bruns} 可知它们有限生成，其像 $\Gamma_{\ge 0}$ 也有限生成。
+把幺半群代数 $\mathbb C[\Gamma_{\ge 0}]$ 按荷分次。
+取充分可除的次数，所得 Veronese 子代数在零次环上由一次元生成。
+比较单项式基就能把总次数拆开，零次因子可放在任一侧。
+再取一个适当倍数即可保证扇区非空。
+式 \eqref{eq:unit} 的作用是从原始的带符号数据直接算出一个充分的单位。
+
+若只有正权，单纯形 $\{c\ge 0\mid \sum_w w c_w=L\}$ 的顶点都是格点，维数为 $r-1$。
+文献 \cite[引理~3.3]{CHHH} 的格点分解给出更小的乘数 $M'=\max(1,r-2)$。
+事实上，$r\ge 3$ 时，从该单纯形的 $(m+n)M'$ 倍伸缩中的任一格点，可取出至少 $(m+n)M'-(r-2)\ge mM'$ 个原单纯形的格点，余量仍在相应倍数的伸缩中。
+一个点或一条格线段的情形可直接分解。
+零权始终可以另放。
+
+有负权时，这一比较会改变。
+沿用文献 \cite[例~5.13]{HKU} 的数值，取一个 $21$、两个 $14$ 和六个 $6$，总权为 $85$，再添一个 $-1$。
+总权为 $2L$，其中 $L=42$。
+若能拆成两个和为 $42$ 的部分，至少一侧只有正项。
+分别模 $2,3,7$ 可知这一侧 $21,14,6$ 的项数须分别为 $2,3,7$ 的倍数。
+于是三者均为零，矛盾。
+这排除了把较小乘数作为带符号情形的普遍拆分规则。
+谱本身仍可能有更好的荷单位，第~\ref{sec:doublet} 节将给出例子。
+
+\subsection{同时利用两种符号的另一种选择}
+
+若一个荷和它的相反数同时出现，就可以把这对总荷为零的项暂时搁置。
+这样从同一格点论证可得另一个实用的单位。
+令
+\begin{equation}\label{eq:absolute}
+    \widehat W=\{|Q(g_j)|\mid Q(g_j)\ne 0\},\qquad
+    \widehat r=|\widehat W|,\qquad
+    \widehat k=\max(1,\widehat r-2)\operatorname{lcm}(\widehat W).
+\end{equation}
+定理~\ref{thm:split} 的全部结论对 $\widehat k$ 也成立。
+事实上，记 $\widehat L=\operatorname{lcm}(\widehat W)$，$\widehat M=\max(1,\widehat r-2)$。
+任选荷为 $(m+n)\widehat k$ 的标签的一个分解，先取出零荷项，再尽量把绝对值相等、符号相反的项配成对取出。
+把这些原项都留给第二部分。
+若仍有负荷项，则剩下的不同正权至多有 $\widehat r-1$ 个。
+此时在整块计数 \eqref{eq:packing} 中取 $\widehat L,\widehat M$ 即可。
+若没有负荷项，则用前述单纯形论证，对未出现的绝对值补上零计数。
+
+为使论证自足，下面也给出纯正权步骤的初等余数证明。
+若若干正项的权在 $\widehat W$ 中，总权为 $t\widehat L$，其中 $t\ge\max(1,\widehat r-1)$，就能从中取出权为 $\widehat L$ 的一组。
+以 $c_w$ 记各权的项数。
+除非已有同权整块，否则每个 $w$ 都满足 $wc_w<\widehat L$。
+此时 $t=\widehat r-1$ 且每个计数都为正。
+差额 $a_w=\widehat L-wc_w$ 严格介于零与 $\widehat L$ 之间，和为 $\widehat L$。
+从 $b=a$ 开始。
+若对所有 $w$ 都有 $b_w\le\widehat L-a_w$，就取各权的 $b_w/w$ 个原项。
+否则把 $b$ 换成 $b+a$ 各分量模 $\widehat L$ 的最小非负余数。
+取模前总和为 $2\widehat L$，且有一个分量严格超过 $\widehat L$。
+取模恰好减去一个 $\widehat L$，故总和仍为 $\widehat L$。
+每个 $b_w$ 也始终是 $w$ 的倍数。
+这一过程必定终止，因为若到达 $\widehat L a$，其余数将全为零。
+可以接连取出 $m\widehat M$ 块，因为最后一次取块前仍有 $t=n\widehat M+1\ge\widehat r-1$。
+这也解释了原权重正负成对时乘数为何能够减小。
+若某些绝对值只在负荷中出现，新的最小公倍数可能更大，因此两个公式各有适用之处。

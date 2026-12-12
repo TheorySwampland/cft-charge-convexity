@@ -1,0 +1,209 @@
+\section{Projection by a compact group}
+\label{sec:compact}
+
+A compact group acting on several species can impose a joint constraint on their flavour representations.
+To apply Theorem~\ref{thm:split}, we need labels that retain enough information to impose this constraint and admit an addition law compatible with the energy bound.
+We use a partition for each species.
+The distinction between Bose and Fermi statistics enters through the cost of filling a row of that partition.
+
+\begin{definition}
+Let $B$ and $F$ be disjoint finite index sets for the bosonic and fermionic species.
+For each $i\in B\cup F$, let $V_i$ be a complex Hilbert space of dimension $0<r_i<\infty$.
+Let $M_i$ be a mode space with an orthonormal basis of one-particle energy eigenvectors, indexed in order of increasing energy with multiplicity,
+\begin{equation*}
+    0<e_{i1}\le e_{i2}\le\cdots\longrightarrow\infty.
+\end{equation*}
+Write $M_i^{\mathrm{alg}}$ for the algebraic span of this basis.
+Let $\mathcal{F}$ be the Hilbert completion of
+\begin{equation*}
+    \mathcal{F}_{\mathrm{alg}}
+    =
+    \bigotimes_{i\in B}\operatorname{Sym}(V_i\otimes M_i^{\mathrm{alg}})
+    \otimes
+    \bigotimes_{i\in F}\bigwedge(V_i\otimes M_i^{\mathrm{alg}}).
+\end{equation*}
+The energy $D$ is the sum of the one-particle energies, with vacuum energy zero.
+
+A compact group $K$ acts through a continuous unitary representation on each $V_i$.
+A continuous one-parameter subgroup $g(t)$ of $\prod_i U(V_i)$ normalizes the joint image of $K$ in this product.
+Both actions are trivial on the mode spaces.
+On the invariant space $\mathcal{H}=\mathcal{F}^{K}$ we require $g(2\pi)$ to act as the identity, allowing a nontrivial action on the parent space $\mathcal{F}$.
+Let $\mathcal{H}_q$ be the subspace on which $g(t)$ acts by $e^{\mathrm{i}qt}$, and assume $\mathcal{H}_q\ne 0$ for some $q>0$.
+Define $f(q)$ to be the infimum of the energy spectrum in $\mathcal{H}_q$, with $f(q)=+\infty$ for an empty sector.
+\end{definition}
+
+Let $\lambda=(\lambda_i)_i$ range over tuples of partitions, with the rows of $\lambda_i$ padded by zeros so that $\lambda_{i1}\ge\cdots\ge\lambda_{ir_i}\ge 0$.
+We add partitions row by row.
+With $\mathbf{S}$ denoting the Schur functor, put
+\begin{equation*}
+    R_\lambda=\bigotimes_i\mathbf{S}_{\lambda_i}V_i,
+    \qquad
+    \Gamma=\{(\lambda,q)\mid q\in\mathbb{Z},\ (R_\lambda^{K})_q\ne 0\}.
+\end{equation*}
+The normalizer condition makes $R_\lambda^{K}$ stable under $g(t)$, so the weight space in this definition is well defined even when $g(t)$ does not commute with $K$.
+
+\begin{theorem}
+\label{thm:compact}
+For the projected Fock space above, $\Gamma$ is a finitely generated commutative additive monoid.
+For any finite generating family $(\gamma_j,w_j)$ of $\Gamma$, set
+\begin{equation*}
+    W=\{w_j\mid w_j>0\},\qquad
+    r=|W|,\qquad
+    L=\operatorname{lcm}(W),\qquad
+    k=\max(1,r-1)L.
+\end{equation*}
+Then $W$ is nonempty and for all positive integers $m,n$,
+\begin{equation*}
+    f(nk)<\infty,
+    \qquad
+    f((m+n)k)\ge f(mk)+f(nk).
+\end{equation*}
+\end{theorem}
+
+\subsection{Minimum energy of a partition}
+
+The ordinary and dual Cauchy decompositions \cite[\S\,6.4.1]{Sam} give
+\begin{align*}
+    \mathcal{F}_{\mathrm{alg}}
+    &=\bigoplus_{\lambda}R_\lambda\otimes N_\lambda,\\
+    N_\lambda
+    &=
+    \bigotimes_{i\in B}\mathbf{S}_{\lambda_i}M_i^{\mathrm{alg}}
+    \otimes
+    \bigotimes_{i\in F}\mathbf{S}_{\lambda_i^{\mathsf{T}}}M_i^{\mathrm{alg}}.
+\end{align*}
+Here $\lambda_i^{\mathsf{T}}$ denotes the transposed diagram.
+Indeed, one can first keep only finitely many modes of each species and apply the finite-dimensional identities in each particle number.
+The decompositions are natural under inclusions of mode spaces, giving the displayed formula on the increasing union.
+Every $N_\lambda$ is nonzero since each mode space has room for arbitrarily many rows, including those of a transposed diagram.
+
+Both $K$ and $g(t)$ act on the first tensor factor in each summand, while $D$ acts on the second.
+Consequently $g(2\pi)$ acts trivially on every $R_\lambda^{K}$, as can be seen by tensoring with any nonzero vector of $N_\lambda$.
+All weights on these invariant spaces are therefore integers.
+Moreover, a fixed upper bound on the energy limits both the number of particles and the set of modes available to them.
+Indeed, the least one-particle energy over all species is strictly positive and only finitely many modes lie below any given bound.
+Thus every bounded energy range involves a finite-dimensional space already present before completion.
+
+\begin{lemma}
+The least energy on $N_\lambda$ is
+\begin{equation}
+    \label{eq:energy}
+    E(\lambda)=
+    \sum_{i\in B}\sum_{a=1}^{r_i}\lambda_{ia} e_{ia}
+    +\sum_{i\in F}\sum_{a=1}^{r_i}\sum_{b=1}^{\lambda_{ia}}e_{ib}.
+\end{equation}
+This function is superadditive under rowwise addition, and the exact minimum in each nonempty charge sector is
+\begin{equation}
+    \label{eq:minimum}
+    f(q)=\min_{(\lambda,q)\in\Gamma} E(\lambda).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+In a finite mode space, the weight monomials of a Schur character are enumerated by semistandard tableaux \cite{FultonHarris}.
+For the diagonal torus in the ordered mode basis, each occurrence of the entry $b$ contributes the energy $e_{ib}$.
+Entries increase strictly down columns, so every box of row $a$ contains an entry at least $a$.
+Filling each row with its own row number obeys the weak increase along rows and attains all these lower bounds simultaneously.
+For each fixed diagram this filling is available once the number of retained modes reaches the height of the diagram.
+
+For a boson the resulting contribution from row $a$ is $\lambda_{ia}e_{ia}$.
+For a fermion that row becomes a column of height $\lambda_{ia}$ in the transposed diagram.
+Its entries in the minimizing tableau are $1,\ldots,\lambda_{ia}$, which gives the second sum in \eqref{eq:energy}.
+This argument allows degeneracy at any energy.
+The bosonic term is linear in the row lengths.
+For any two fermionic row lengths $u,v\in\mathbb{N}_0$ we have
+\begin{equation*}
+    \sum_{b=1}^{u+v}e_{ib}
+    =\sum_{b=1}^{u}e_{ib}+\sum_{b=1}^{v}e_{i,u+b}
+    \ge\sum_{b=1}^{u}e_{ib}+\sum_{b=1}^{v}e_{ib}.
+\end{equation*}
+Summing over rows and species gives $E(\lambda+\mu)\ge E(\lambda)+E(\mu)$.
+
+Every label in $\Gamma$ supplies a nonzero vector of $(R_\lambda^{K})_q$ that can be tensored with a minimizing mode vector.
+Conversely, every summand contributing to charge $q$ has such a label and has energy at least $E(\lambda)$.
+Finite dimensionality below an energy cutoff ensures attainment in every occupied sector.
+This proves \eqref{eq:minimum} with all spins, parities and other charges included in the minimization.
+\end{proof}
+
+For example, two fermions of species $i$ with $r_i\ge 2$ can have flavour partition $(2)$ or $(1,1)$.
+The symmetric flavour representation forces the two particles into distinct modes, at a minimum cost of $e_{i1}+e_{i2}$.
+The alternating flavour representation allows both particles to occupy the lowest mode, at a cost of $2e_{i1}$.
+Which of these alternatives survives projection depends on how the corresponding flavour representation combines with those of the other species to give a $K$-invariant vector of the required charge.
+
+\subsection{An auxiliary invariant algebra}
+
+The exterior product can annihilate a repeated factor.
+To realize sums of labels by nonzero products, we introduce a commutative domain for the flavour representations of both statistics.
+The energy cost of fermionic exclusion has already been accounted for in \eqref{eq:energy}.
+
+For each $i$ take $P_i=\mathbb{C}^{r_i}$ and let $U_i$ be the upper unitriangular subgroup of $\operatorname{GL}(P_i)$.
+Set
+\begin{equation*}
+    A=\left(\bigotimes_i\operatorname{Sym}(V_i\otimes P_i)\right)^{\prod_i U_i}.
+\end{equation*}
+As a subalgebra of a polynomial ring, $A$ is a domain.
+The auxiliary diagonal tori normalize the $U_i$ and grade $A$ by their weights.
+Apply the ordinary Cauchy decomposition to every factor.
+In $\mathbf{S}_{\lambda_i}P_i$ the $U_i$-fixed space is the one-dimensional highest weight line of weight $\lambda_i$ \cite{FultonHarris}.
+Hence, as representations of $G=\prod_i\operatorname{GL}(V_i)$, the graded pieces satisfy
+\begin{equation*}
+    A_\lambda\simeq R_\lambda,
+    \qquad
+    A_\lambda A_\mu\subseteq A_{\lambda+\mu}.
+\end{equation*}
+The multiplication rule follows by adding torus weights.
+
+\begin{lemma}
+The algebra $A^K$ has a finite family of nonzero generators $h_j$ homogeneous in both the partition tuple and the circle weight.
+Writing $(\gamma_j,w_j)$ for their degrees, we have
+\begin{equation*}
+    \Gamma=\sum_j\mathbb{N}_0(\gamma_j,w_j).
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+First consider the subalgebra of $A$ generated by the pieces for which a single partition is a column $(1^a)$ and all other partitions are empty.
+There are finitely many such pieces, each finite dimensional, since $1\le a\le r_i$ for species $i$.
+The subalgebra is $G$-stable.
+Each partition is the rowwise sum of its columns, so a product of nonzero elements from the corresponding column pieces belongs to $A_\lambda$ for any prescribed tuple $\lambda$.
+This product is nonzero because $A$ is a domain.
+As an external tensor product of irreducible Schur representations, $A_\lambda$ is irreducible under $G$ \cite{FultonHarris}.
+The subalgebra therefore contains all of $A_\lambda$ for every $\lambda$, proving finite generation of $A$.
+
+Grade $A$ also by the total number of boxes, with degree-zero part $\mathbb{C}$.
+Let $I$ be the ideal of $A$ generated by all homogeneous $K$-invariants of positive total degree.
+Since $A$ is Noetherian, finitely many of these invariants suffice to generate $I$.
+Decompose each of them first by the auxiliary torus weights and then by the action of $g(t)$.
+The first decomposition commutes with $K$, and the second takes place inside $A_\lambda^K\simeq R_\lambda^K$ by the normalizer condition.
+We have already seen that all the resulting circle weights are integral.
+The nonzero components $h_1,\ldots,h_s$ still generate $I$, since they lie in $I$ and their sums recover the original generators.
+
+For a homogeneous invariant $h$ of total degree $d>0$, write $h=\sum_j b_jh_j$ in $A$, taking the part of total degree $d$ on the right.
+Every nonzero coefficient then has total degree strictly less than $d$.
+Averaging over normalized Haar measure on $K$ gives
+\begin{equation*}
+    h=\sum_j\left(\int_K x\cdot b_j\,\mathrm{d}x\right)h_j .
+\end{equation*}
+Each average belongs to the invariant part of the same finite-dimensional total degree space as $b_j$.
+Induction on $d$ now gives $A^K=\mathbb{C}[h_1,\ldots,h_s]$.
+
+By the graded identification above, the degrees with nonzero component in $A^K$ are precisely the elements of $\Gamma$.
+Every such component contains at least one monomial in the $h_j$, by taking that component in a polynomial expression for any of its nonzero elements.
+Conversely, every monomial in the $h_j$ is nonzero since $A^K$ is a domain.
+Its degree is the sum of the degrees of its factors, proving the claimed equality.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:compact}]
+The preceding lemma gives finite generation under addition of rows and charges.
+On $\Gamma$ take $Q(\lambda,q)=q$ and assign the finite nonnegative energy $E(\lambda)$ of \eqref{eq:energy}.
+The charge is additive and the energy is superadditive.
+By \eqref{eq:minimum} the fibre infimum is exactly $f(q)$, and the assumed positive charge occurs among the labels.
+Theorem~\ref{thm:split} now yields both conclusions for the stated $k$, counting each distinct positive generator charge once in $W$.
+\end{proof}
+
+\begin{remark}
+The same proof gives the alternative unit $\widehat k$ of \eqref{eq:absolute}.
+The group $K$ need not be connected, and the choice of generators need not minimize either unit.
+To transfer the conclusion to a radial spectrum, one needs an identification of the complete radial space with $\mathcal{F}^K$ intertwining both the energy and the circle action.
+Agreement of the energy spectra alone leaves the charge fibres undetermined.
+\end{remark}

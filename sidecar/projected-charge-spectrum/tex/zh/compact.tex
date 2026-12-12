@@ -1,0 +1,209 @@
+\section{紧群投影}
+\label{sec:compact}
+
+紧群同时作用于多个种类时，可以对它们的味表示施加联合约束。
+为应用定理~\ref{thm:split}，所选标签须保留足以实施这一约束的信息，并带有与能量界相容的加法。
+我们给每个种类配一个分区。
+玻色统计与费米统计的区别体现在填满分区中一行所需的能量上。
+
+\begin{definition}
+设 $B$ 和 $F$ 分别为玻色种类和费米种类的有限指标集，二者不交。
+对每个 $i\in B\cup F$，取复 Hilbert 空间 $V_i$，其维数为 $0<r_i<\infty$。
+设模空间 $M_i$ 有一组由单粒子能量本征向量构成的标准正交基，按能量从低到高编号并计入重数，
+\begin{equation*}
+    0<e_{i1}\le e_{i2}\le\cdots\longrightarrow\infty.
+\end{equation*}
+记这组基的代数张成为 $M_i^{\mathrm{alg}}$。
+令 $\mathcal{F}$ 为下列空间的 Hilbert 完备化，
+\begin{equation*}
+    \mathcal{F}_{\mathrm{alg}}
+    =
+    \bigotimes_{i\in B}\operatorname{Sym}(V_i\otimes M_i^{\mathrm{alg}})
+    \otimes
+    \bigotimes_{i\in F}\bigwedge(V_i\otimes M_i^{\mathrm{alg}}).
+\end{equation*}
+能量 $D$ 为单粒子能量之和，真空能量为零。
+
+紧群 $K$ 通过连续酉表示作用于各 $V_i$。
+$\prod_i U(V_i)$ 的连续单参数子群 $g(t)$ 使 $K$ 在此乘积群中的联合像在共轭下保持不变。
+这两个作用在模空间上均平凡。
+要求 $g(2\pi)$ 在不变空间 $\mathcal{H}=\mathcal{F}^{K}$ 上作用为恒等，允许它在母空间 $\mathcal{F}$ 上作用非平凡。
+记 $g(t)$ 按 $e^{\mathrm{i}qt}$ 作用的子空间为 $\mathcal{H}_q$，并假设有某个 $q>0$ 使 $\mathcal{H}_q\ne 0$。
+定义 $f(q)$ 为 $\mathcal{H}_q$ 中能谱的下确界，空扇区取 $f(q)=+\infty$。
+\end{definition}
+
+令 $\lambda=(\lambda_i)_i$ 遍历分区组，各 $\lambda_i$ 补零行至 $\lambda_{i1}\ge\cdots\ge\lambda_{ir_i}\ge 0$。
+分区逐行相加。
+以 $\mathbf{S}$ 表示 Schur 函子，记
+\begin{equation*}
+    R_\lambda=\bigotimes_i\mathbf{S}_{\lambda_i}V_i,
+    \qquad
+    \Gamma=\{(\lambda,q)\mid q\in\mathbb{Z},\ (R_\lambda^{K})_q\ne 0\}.
+\end{equation*}
+正规化子条件保证 $R_\lambda^{K}$ 在 $g(t)$ 下稳定，故即便 $g(t)$ 与 $K$ 不对易，定义中的权空间仍有意义。
+
+\begin{theorem}
+\label{thm:compact}
+对于上述投影后的 Fock 空间，$\Gamma$ 是有限生成的交换加法幺半群。
+任取 $\Gamma$ 的一组有限生成元 $(\gamma_j,w_j)$，令
+\begin{equation*}
+    W=\{w_j\mid w_j>0\},\qquad
+    r=|W|,\qquad
+    L=\operatorname{lcm}(W),\qquad
+    k=\max(1,r-1)L.
+\end{equation*}
+则 $W$ 非空，且对所有正整数 $m,n$ 都有
+\begin{equation*}
+    f(nk)<\infty,
+    \qquad
+    f((m+n)k)\ge f(mk)+f(nk).
+\end{equation*}
+\end{theorem}
+
+\subsection{分区的最低能量}
+
+由普通 Cauchy 分解和对偶 Cauchy 分解 \cite[\S\,6.4.1]{Sam} 得到
+\begin{align*}
+    \mathcal{F}_{\mathrm{alg}}
+    &=\bigoplus_{\lambda}R_\lambda\otimes N_\lambda,\\
+    N_\lambda
+    &=
+    \bigotimes_{i\in B}\mathbf{S}_{\lambda_i}M_i^{\mathrm{alg}}
+    \otimes
+    \bigotimes_{i\in F}\mathbf{S}_{\lambda_i^{\mathsf{T}}}M_i^{\mathrm{alg}}.
+\end{align*}
+这里 $\lambda_i^{\mathsf{T}}$ 表示转置图。
+具体而言，可以先对各个种类只保留有限多个模，在每个粒子数下应用有限维恒等式。
+分解对于模空间的包含映射具有自然性，故在递增并上得到上式。
+每个模空间都能容纳任意多行，包括转置图的各行，因而每个 $N_\lambda$ 都非零。
+
+在每个直和项中，$K$ 和 $g(t)$ 均作用于第一个张量因子，$D$ 则作用于第二个因子。
+因此 $g(2\pi)$ 在每个 $R_\lambda^{K}$ 上作用平凡，这一点只需与 $N_\lambda$ 中任意非零向量作张量积即可看出。
+故这些不变空间上的权全为整数。
+此外，固定能量上界既限制粒子数，也限制可用的模。
+这是因为所有种类中最低的单粒子能量严格为正，且任意给定上界以下只有有限多个模。
+因此每个有界能量区间对应的空间都是有限维的，在完备化前就已包含在代数空间中。
+
+\begin{lemma}
+$N_\lambda$ 上的最低能量为
+\begin{equation}
+    \label{eq:energy}
+    E(\lambda)=
+    \sum_{i\in B}\sum_{a=1}^{r_i}\lambda_{ia} e_{ia}
+    +\sum_{i\in F}\sum_{a=1}^{r_i}\sum_{b=1}^{\lambda_{ia}}e_{ib}.
+\end{equation}
+该函数对于逐行相加具有超可加性，且每个非空荷扇区的精确最低能量为
+\begin{equation}
+    \label{eq:minimum}
+    f(q)=\min_{(\lambda,q)\in\Gamma} E(\lambda).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+在有限维模空间上，Schur 特征标的权单项式由半标准杨表枚举 \cite{FultonHarris}。
+对于按能量排序的模基所确定的对角环面，表中每出现一次数字 $b$ 就贡献能量 $e_{ib}$。
+表中各列自上而下严格递增，故第 $a$ 行每一格中的数字都至少为 $a$。
+在每行中全部填入该行行号，既满足每行弱递增的要求，又能同时达到所有下界。
+对于每个给定的图，只要保留的模数达到图的高度，就能实现这种填法。
+
+对玻色子，第 $a$ 行由此贡献 $\lambda_{ia}e_{ia}$。
+对费米子，原图中的这一行在转置图中成为高度为 $\lambda_{ia}$ 的一列。
+使能量最小的杨表在这一列依次填入 $1,\ldots,\lambda_{ia}$，由此得到式~\eqref{eq:energy} 的第二项。
+这一论证允许任一能级出现简并。
+玻色项对行长是线性的。
+对费米种类的任意两个行长 $u,v\in\mathbb{N}_0$ 有
+\begin{equation*}
+    \sum_{b=1}^{u+v}e_{ib}
+    =\sum_{b=1}^{u}e_{ib}+\sum_{b=1}^{v}e_{i,u+b}
+    \ge\sum_{b=1}^{u}e_{ib}+\sum_{b=1}^{v}e_{ib}.
+\end{equation*}
+对所有行和种类求和即得 $E(\lambda+\mu)\ge E(\lambda)+E(\mu)$。
+
+$\Gamma$ 中的每个标签都给出 $(R_\lambda^{K})_q$ 中的一个非零向量，可与能量最低的模向量作张量积。
+反之，每个对荷 $q$ 有贡献的直和项都具有这样的标签，其能量至少为 $E(\lambda)$。
+能量截断以下空间的有限维性保证每个有态的扇区都能取到最低能量。
+由此得到式~\eqref{eq:minimum}，取最小值时包括全部自旋、奇偶性和其他荷。
+\end{proof}
+
+例如，当 $r_i\ge 2$ 时，种类 $i$ 的两个费米子可以具有味分区 $(2)$ 或 $(1,1)$。
+对称味表示迫使两个粒子占据不同的模，最低能量为 $e_{i1}+e_{i2}$。
+反对称味表示允许两个粒子同时占据最低模，能量为 $2e_{i1}$。
+投影后哪些情形得以保留，取决于相应的味表示能否与其他种类的味表示组合出具有指定荷的 $K$ 不变向量。
+
+\subsection{辅助不变量代数}
+
+同一因子重复作外积时，乘积可能为零。
+为了用非零乘积实现标签之和，我们对两种统计的味表示统一引入一个交换整域。
+式~\eqref{eq:energy} 已经计入了费米排斥带来的能量代价。
+
+对每个 $i$ 取 $P_i=\mathbb{C}^{r_i}$，令 $U_i$ 为 $\operatorname{GL}(P_i)$ 中对角元全为一的上三角矩阵群。
+令
+\begin{equation*}
+    A=\left(\bigotimes_i\operatorname{Sym}(V_i\otimes P_i)\right)^{\prod_i U_i}.
+\end{equation*}
+作为多项式环的子代数，$A$ 是整域。
+辅助空间的对角环面位于各 $U_i$ 的正规化子中，其权给出 $A$ 的分次。
+对每个因子应用普通 Cauchy 分解。
+在 $\mathbf{S}_{\lambda_i}P_i$ 中，$U_i$ 不变子空间是权为 $\lambda_i$ 的一维最高权线 \cite{FultonHarris}。
+因此，将各分次分量视为 $G=\prod_i\operatorname{GL}(V_i)$ 的表示，有
+\begin{equation*}
+    A_\lambda\simeq R_\lambda,
+    \qquad
+    A_\lambda A_\mu\subseteq A_{\lambda+\mu}.
+\end{equation*}
+乘法规则由环面权相加得到。
+
+\begin{lemma}
+代数 $A^K$ 有一组有限的非零生成元 $h_j$，它们对分区组和圆周权均齐次。
+记其分次为 $(\gamma_j,w_j)$，则
+\begin{equation*}
+    \Gamma=\sum_j\mathbb{N}_0(\gamma_j,w_j).
+\end{equation*}
+\end{lemma}
+
+\begin{proof}
+先考虑 $A$ 中由如下分次分量生成的子代数，其中仅有一个分区为单列 $(1^a)$，其余分区皆空。
+对于种类 $i$ 有 $1\le a\le r_i$，故这类分量只有有限多个，且每个都是有限维的。
+该子代数在 $G$ 下稳定。
+每个分区都是其各列的逐行和，故给定任意分区组 $\lambda$，从对应的各单列分量中取非零元素相乘，乘积就属于 $A_\lambda$。
+由于 $A$ 是整域，这一乘积非零。
+作为不可约 Schur 表示的外张量积，$A_\lambda$ 在 $G$ 下不可约 \cite{FultonHarris}。
+由此对每个 $\lambda$，该子代数都包含 $A_\lambda$ 的全部元素，故 $A$ 有限生成。
+
+再按总格数给 $A$ 分次，零次部分为 $\mathbb{C}$。
+令 $I$ 为 $A$ 中由所有总次为正的齐次 $K$ 不变量生成的理想。
+由于 $A$ 是 Noether 环，其中有限多个不变量就足以生成 $I$。
+先按辅助环面的权，再按 $g(t)$ 的作用分解这些不变量。
+第一步分解与 $K$ 的作用对易，正规化子条件则保证第二步分解在 $A_\lambda^K\simeq R_\lambda^K$ 内进行。
+前面已证所得圆周权全为整数。
+所得非零分量 $h_1,\ldots,h_s$ 仍生成 $I$，因为它们都属于 $I$，且求和可以还原原有生成元。
+
+对总次为 $d>0$ 的齐次不变量 $h$，在 $A$ 中写出 $h=\sum_j b_jh_j$，并在右侧取总次为 $d$ 的分量。
+于是每个非零系数的总次都严格小于 $d$。
+用 $K$ 上的归一化 Haar 测度取平均得到
+\begin{equation*}
+    h=\sum_j\left(\int_K x\cdot b_j\,\mathrm{d}x\right)h_j .
+\end{equation*}
+每个平均值都属于 $b_j$ 所在的有限维总次分量的不变子空间。
+对 $d$ 归纳即得 $A^K=\mathbb{C}[h_1,\ldots,h_s]$。
+
+由上述分次识别，$A^K$ 中分量非零的分次恰为 $\Gamma$ 的元素。
+任取其中的非零元素，将其写成 $h_j$ 的多项式并取相应分量，便知该分量中至少有一个这样的单项式。
+反之，$A^K$ 是整域，故每个由 $h_j$ 构成的单项式都非零。
+其分次是各因子分次之和，从而得到所述等式。
+\end{proof}
+
+\begin{proof}[定理~\ref{thm:compact} 的证明]
+上一引理给出了按行长和荷相加时的有限生成性。
+在 $\Gamma$ 上取 $Q(\lambda,q)=q$，并赋予式~\eqref{eq:energy} 中有限且非负的能量 $E(\lambda)$。
+荷具有可加性，能量具有超可加性。
+由式~\eqref{eq:minimum}，纤维上的下确界恰为 $f(q)$，且假设中出现的正荷也出现在标签中。
+于是定理~\ref{thm:split} 给出所述 $k$ 的两项结论，其中 $W$ 对每个不同的生成元正荷只计一次。
+\end{proof}
+
+\begin{remark}
+同一证明也给出 \eqref{eq:absolute} 中的另一个单位 $\widehat k$。
+群 $K$ 无须连通，所选生成系也无须使任何一个单位最小。
+要将结论用于径向谱，须将完整径向空间与 $\mathcal{F}^K$ 等同，且这一识别须同时交织能量和圆周作用。
+仅有能谱一致仍无法确定各荷纤维。
+\end{remark}

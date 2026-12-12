@@ -1,0 +1,32 @@
+\section{Where the comparison stops}\label{sec:limit}
+
+A faithful circle and clustering determine charge support.
+They say little about the lowest energy in a product of separated fields.
+The free proof needs both a supply of additive invariant labels and the exact formula \eqref{eq:minimum} with cost \eqref{eq:energy}.
+For example, \eqref{eq:energy} still gives the cheapest way to arrange the free modes if one keeps the same flavour representations and adds an interaction to the Hamiltonian.
+It then measures only the free part.
+Matrix elements of the interaction can mix labels, and a variational calculation in a chosen family cannot supply the required lower bound on the full minimum.
+Similarly, the universal reformulation of Theorem~\ref{thm:ray} identifies a spectrum, without providing a comparison between different energies in it.
+
+A different route uses a controlled expansion of the actual minimum on a progression.
+For $b\in\mathbb Z_{>0}$, if $f(nb)=cn+C+\varepsilon_n$ with $\varepsilon_n\to 0$ and $C<0$, choose $N$ so that $|\varepsilon_j|<|C|/4$ for every $j\ge N$.
+The difference in \eqref{eq:weak} for $k=Nb$ is then at least $|C|/4$, uniformly in $m,n$.
+At $C=0$ this argument gives no sign.
+The moduli-space result of Popov and Sharon \cite[\S\S\,3.2--3.4]{PS} bounds the constant by zero for a single charge minimized over the others in their three-dimensional effective theory.
+Their fixed-ray example concerns a different minimization.
+Cohen et al.\ \cite{CFGMR} exhibit persistent violations on unsuitable progressions and explore effective mechanisms.
+The existence of a specified complete parent and control of its exact minimum over all local states remain essential in either use of such a mechanism.
+The multiple-symmetry index question in \cite{PaltiSharon} also has different quantifiers from Theorem~\ref{thm:ray}.
+
+\subsection{Scope of the formal proof}
+
+The accompanying Lean development covers Theorem~\ref{thm:split}, the occupation and enumeration results of Theorem~\ref{thm:kernel}, and the diagonal character realization on the Hilbert space of configurations.
+The last step identifies the full joint point spectrum, including the \hyperref[rem:half]{example with half-integral parent weights}.
+The signed convolution \eqref{eq:product} is proved with the multiplier counting nonzero coefficients with multiplicity.
+The proofs reuse bounded count selection, a finite-group zero-sum bound and diagonal operator lemmas, with exact versions and licences in the accompanying source map.
+
+The explicit failure at $60+60$ in Section~\ref{sec:capacity} has also been formalized.
+The converse in Lemma~\ref{lem:uniform} is a separate paper argument.
+The representation-theoretic argument for Theorem~\ref{thm:compact}, the least-unit calculation in Theorem~\ref{thm:doublet}, and the local-field arguments of Section~\ref{sec:ray} are proofs on paper.
+No full-CFT Comparator acceptance is claimed.
+The remaining question is whether a fixed interacting theory always admits an exact comparison such as \eqref{eq:weak} when there is no free occupation description.
