@@ -1,3 +1,0 @@
-✔ [5679/5682] Built Occupation.Signed.Optimal (854ms)
-✔ [5681/5682] Built Occupation (845ms)
-Build completed successfully (5682 jobs).
