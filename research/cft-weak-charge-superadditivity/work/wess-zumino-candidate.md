@@ -16,7 +16,7 @@ Take real scalar superfields \(A,X_1,X_2,Y\), with canonical kinetic terms, and
 W=\kappa\left[\frac u6 A^3+\frac v2 A(X_1^2+X_2^2)+\frac w2 AY^2\right].
 \]
 
-The continuous internal circle rotates \(X_1+iX_2\) with charge one and leaves \(A,Y\) neutral. There is an independent reflection \(Y\mapsto-Y\). Assign the discrete R/time-reversal transformation so that \(A\) is odd and \(X_1,X_2,Y\) are even. The superpotential is then odd, as required for a three-dimensional \(\mathcal N=1\) invariant action. The use of such a symmetry to constrain the effective superpotential follows the mechanism discussed in [Gaiotto–Komargodski–Wu, Section 2](https://arxiv.org/html/1804.02018v2#S2), also reviewed in [the supplied moduli-space paper, Appendix B](../input/arxiv-2406.19441v2/source/draft.tex).
+The continuous internal circle rotates \(X_1+iX_2\) with charge one and leaves \(A,Y\) neutral. There is an independent reflection \(Y\mapsto-Y\). Assign the discrete R/time-reversal transformation so that \(A\) is odd and \(X_1,X_2,Y\) are even. The superpotential is then odd, as required for a three-dimensional \(\mathcal N=1\) invariant action. The use of such a symmetry to constrain the effective superpotential follows the mechanism discussed in [Gaiotto–Komargodski–Wu, Section 2](https://arxiv.org/html/1804.02018v2#S2), also reviewed in [the supplied moduli-space paper, Appendix B](../input/arxiv-2406.19441v2/README.md).
 
 Within this symmetry class the three displayed terms exhaust cubic superpotentials. A linear term proportional to \(A\) is also symmetry-allowed and must be tuned when seeking the conformal point. The calculations below concern the cubic coupling space and do not count all relevant deformations.
 

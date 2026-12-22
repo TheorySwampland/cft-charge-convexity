@@ -63,7 +63,7 @@ The occupied-sector clause is therefore automatic under the full assumptions of 
 
 The proof uses only existence and nonzero norm. The state \(AB_R\Omega\) is generally a superposition of arbitrarily many radial energies, and the argument gives no bound on \(f(a+b)\) in terms of \(f(a),f(b)\).
 
-For the reference conventions, see [Kravchuk–Qiao–Rychkov, source](../input/arxiv-2104.02090v2/source/paper2.tex), equation labeled `Wightman:cluster` for smeared Wightman clustering, and the discussion leading to `OPEplanar` and `OPEhilbert` for separating-plane/sphere OPE states and radial Hilbert convergence. The graded extension needed here is an assumption of the problem itself.
+For the reference conventions, see [Kravchuk–Qiao–Rychkov, source](../input/arxiv-2104.02090v2/README.md), equation labeled `Wightman:cluster` for smeared Wightman clustering, and the discussion leading to `OPEplanar` and `OPEhilbert` for separating-plane/sphere OPE states and radial Hilbert convergence. The graded extension needed here is an assumption of the problem itself.
 
 ## Finite-slope obstruction
 

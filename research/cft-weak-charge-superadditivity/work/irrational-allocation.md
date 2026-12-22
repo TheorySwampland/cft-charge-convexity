@@ -4,7 +4,7 @@ Status: geometric and classical variational results, 2026-11-15; pending externa
 
 **The integer-constrained classical minimum calculated here is not a quantum spectrum.** Saturated transverse blocks contain zero-frequency modes, whose quantization cannot be replaced by selecting the nearest integer allocation in a classical energy function. Their fluctuations, other spatial modes, higher-derivative terms, and matching to a CFT can contribute at order \(Q^{-1}\), which dominates the classical rounding effect. No sign for the complete quantum correction or admissible CFT realization is established.
 
-The fluctuation conventions are those of [the saturated-moduli note](moduli-saturation.md), derived from [Popov–Sharon, Section 3 and the locally symmetric target appendix](../input/arxiv-2607.28726v1/source/draft.tex). The scalar saturation condition is
+The fluctuation conventions are those of [the saturated-moduli note](moduli-saturation.md), derived from [Popov–Sharon, Section 3 and the locally symmetric target appendix](../input/arxiv-2607.28726v1/README.md). The scalar saturation condition is
 
 \[
 M\ge0,\qquad A^T=-A,\qquad M-A^2=\frac14 I.

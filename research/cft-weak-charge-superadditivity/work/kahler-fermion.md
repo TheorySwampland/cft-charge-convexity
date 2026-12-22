@@ -14,7 +14,7 @@ ds^2=-dt^2+d\Omega_3^2
 
 obtained by the conformal map used in radial quantization. The background R-gauge field is zero; this is not the R-twisted Hamiltonian used for the supersymmetric index or supersymmetric Casimir energy. The component action is the conformally coupled sigma model. On a bosonic moduli background its leading chiral auxiliaries vanish, and no superpotential Hessian gives a fermion mass.
 
-The scalar conformal potential has canonical mass \(m_4=1\). Weyl covariance gives the usual massless spinor kinetic operator on the cylinder; it does not add a Majorana mass proportional to the sphere curvature. Higher-derivative operators and anomaly-matching terms are outside this leading quadratic action. This convention is consistent with the general massless-fermion action and shifted towers in [Cuomo–Rastelli–Sharon, equations `eq:Sfermions` through `eq_EFT_fermions_disp_rel`](../input/arxiv-2406.19441v2/source/draft.tex).
+The scalar conformal potential has canonical mass \(m_4=1\). Weyl covariance gives the usual massless spinor kinetic operator on the cylinder; it does not add a Majorana mass proportional to the sphere curvature. Higher-derivative operators and anomaly-matching terms are outside this leading quadratic action. This convention is consistent with the general massless-fermion action and shifted towers in [Cuomo–Rastelli–Sharon, equations `eq:Sfermions` through `eq_EFT_fermions_disp_rel`](../input/arxiv-2406.19441v2/README.md).
 
 An internal R-circle requires a separate treatment of the superpartners' R-charge shift relative to their scalar coordinates. The tangent flavor action used here cannot silently be substituted for that action.
 

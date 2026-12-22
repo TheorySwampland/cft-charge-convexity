@@ -6,7 +6,7 @@ The four-dimensional scalar logarithm is nonpositive even when gyroscopic mixing
 
 ## Quadratic system
 
-Use a canonically normalized real scalar fluctuation vector with antisymmetric matrix \(A\) and symmetric matrix \(M\), in the conventions of [the supplied projected-moduli analysis](../input/arxiv-2607.28726v1/source/draft.tex). For a spatial Laplacian eigenvalue \(\lambda\), its equations are
+Use a canonically normalized real scalar fluctuation vector with antisymmetric matrix \(A\) and symmetric matrix \(M\), in the conventions of [the supplied projected-moduli analysis](../input/arxiv-2607.28726v1/README.md). For a spatial Laplacian eigenvalue \(\lambda\), its equations are
 
 \[
 \ddot X+2A\dot X+(\lambda I+M)X=0,
@@ -99,7 +99,7 @@ On \(S^3\), \(n=\ell+1\), the scalar multiplicity is exactly \(n^2\), and \(B=M-
 -\frac{\operatorname{tr}B^2}{16n}+O(n^{-3})\right].
 \]
 
-After the local power divergences are matched, the coefficient of \(\log\Lambda\) is \(-\operatorname{tr}B^2/16\). The moduli EFT cutoff scales as \(\Lambda\propto Q^{1/2}\), as in [Cuomo–Rastelli–Sharon, Section 2, equation `eq_EFT_Casimir_result`](../input/arxiv-2406.19441v2/source/draft.tex). Hence the scalar contribution to the coefficient of \(\log Q\) is
+After the local power divergences are matched, the coefficient of \(\log\Lambda\) is \(-\operatorname{tr}B^2/16\). The moduli EFT cutoff scales as \(\Lambda\propto Q^{1/2}\), as in [Cuomo–Rastelli–Sharon, Section 2, equation `eq_EFT_Casimir_result`](../input/arxiv-2406.19441v2/README.md). Hence the scalar contribution to the coefficient of \(\log Q\) is
 
 \[
 \boxed{\alpha_{\log}^{\rm scalar}

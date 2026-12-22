@@ -4,7 +4,7 @@ The projected three-dimensional moduli EFT bound has a sharp equality condition:
 
 ## Quadratic saturation
 
-Use the canonical transverse matrices of [Popov–Sharon, Section 3](../input/arxiv-2607.28726v1/source/draft.tex), with the projected minimum satisfying \(M\geq0\). Their variational comparison gives
+Use the canonical transverse matrices of [Popov–Sharon, Section 3](../input/arxiv-2607.28726v1/README.md), with the projected minimum satisfying \(M\geq0\). Their variational comparison gives
 
 \[
 \alpha_0^{\mathrm{scalar}}
@@ -79,7 +79,7 @@ c_1\widehat R_{\mu\nu}\widehat R^{\mu\nu}
 \right].
 \]
 
-This is a subfamily of the higher-derivative moduli actions described in [Cuomo–Rastelli–Sharon, Section 2](../input/arxiv-2406.19441v2/source/draft.tex), equation `eq_EFT_4derivatives`. All three coefficients are dimensionless. A positive common small factor may multiply them. The EFT is used only around large nonzero \(r\); no assertion about the singular point \(r=0\) is made.
+This is a subfamily of the higher-derivative moduli actions described in [Cuomo–Rastelli–Sharon, Section 2](../input/arxiv-2406.19441v2/README.md), equation `eq_EFT_4derivatives`. All three coefficients are dimensionless. A positive common small factor may multiply them. The EFT is used only around large nonzero \(r\); no assertion about the singular point \(r=0\) is made.
 
 ### Fixed-charge energy
 
